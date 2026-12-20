@@ -1,0 +1,4 @@
+# Runtime dependencies (packaged with the Lambda functions). Versions are the ones tested in the spike.
+strands-agents==1.69.0
+pydantic==2.14.4
+boto3==1.44.18

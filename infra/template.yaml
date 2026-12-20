@@ -1,0 +1,339 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: Project Nutrition. Tables, login, API and Lambdas (ADR-0007, 0008, 0009, 0013). Not deployed.
+
+# Region: us-east-1 (ADR-0012). Still to add in later tasks: S3 and CloudFront (ADR-0010), budget alert (Task 30).
+# Any real "sam deploy" must pass the live-account confirmation check first.
+#
+# How requests flow:
+#   browser -> API Gateway (checks the login token) -> ApiFunction (quick requests, no model access)
+#   ApiFunction -> WorkerFunction (background, calls the models, runs 1 to 3 minutes)
+#   Browser polls GET /jobs/{id} until the job is done (ADR-0007).
+# Secrets Manager: not used. Nothing in this app needs a stored secret; models are reached with the role below.
+
+Parameters:
+  PlannerModelId:
+    Type: String
+    Default: us.anthropic.claude-sonnet-4-5-20250929-v1:0
+    Description: Bedrock inference profile for the Meal Planner (ADR-0004)
+  FastModelId:
+    Type: String
+    Default: us.anthropic.claude-haiku-4-5-20251001-v1:0
+    Description: Bedrock inference profile for the Ingredient and Recipe agents (ADR-0004)
+  FrontendOrigin:
+    Type: String
+    Default: http://localhost:5173
+    Description: Address of the website allowed to call the API (CORS). Set to the CloudFront address after hosting is added.
+  WorkerReservedConcurrency:
+    Type: Number
+    Default: 2
+    Description: >
+      How many plans may be built at the same time. The model limit is about 10 requests per minute for the whole
+      account, and one plan makes about 10 requests. Use 0 to switch the cap off (for accounts with a low Lambda limit).
+    MinValue: 0
+  DynamoDbEndpoint:
+    Type: String
+    Default: ""
+    Description: For testing on this computer only (sam local). Leave empty when deploying.
+
+Conditions:
+  CapWorkerConcurrency: !Not [!Equals [!Ref WorkerReservedConcurrency, 0]]
+
+Globals:
+  Function:
+    Runtime: python3.13
+    Architectures: [arm64]
+    Environment:
+      Variables:
+        PROFILES_TABLE: !Ref ProfilesTable
+        PLANS_TABLE: !Ref PlansTable
+        JOBS_TABLE: !Ref JobsTable
+        RUN_LOG_TABLE: !Ref RunLogTable
+        BEDROCK_MODEL_PLANNER: !Ref PlannerModelId
+        BEDROCK_MODEL_FAST: !Ref FastModelId
+        LOCAL_DYNAMODB_ENDPOINT: !Ref DynamoDbEndpoint   # empty when deployed; used only by sam local
+
+Resources:
+  # ------------------------------------------------------------------ data (ADR-0008)
+  # Profiles, Plans and the user pool are kept if the stack is deleted, so user data is not lost by accident.
+  ProfilesTable:
+    Type: AWS::DynamoDB::Table
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - { AttributeName: userId, AttributeType: S }
+        - { AttributeName: profileId, AttributeType: S }
+      KeySchema:
+        - { AttributeName: userId, KeyType: HASH }
+        - { AttributeName: profileId, KeyType: RANGE }
+      SSESpecification: { SSEEnabled: true }
+      PointInTimeRecoverySpecification: { PointInTimeRecoveryEnabled: true }
+
+  PlansTable:
+    Type: AWS::DynamoDB::Table
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - { AttributeName: userId, AttributeType: S }
+        - { AttributeName: planId, AttributeType: S }
+      KeySchema:
+        - { AttributeName: userId, KeyType: HASH }
+        - { AttributeName: planId, KeyType: RANGE }
+      SSESpecification: { SSEEnabled: true }
+      PointInTimeRecoverySpecification: { PointInTimeRecoveryEnabled: true }
+
+  JobsTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - { AttributeName: jobId, AttributeType: S }
+      KeySchema:
+        - { AttributeName: jobId, KeyType: HASH }
+      TimeToLiveSpecification: { AttributeName: expiresAt, Enabled: true }
+      SSESpecification: { SSEEnabled: true }
+
+  RunLogTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - { AttributeName: jobId, AttributeType: S }
+        - { AttributeName: seq, AttributeType: S }
+      KeySchema:
+        - { AttributeName: jobId, KeyType: HASH }
+        - { AttributeName: seq, KeyType: RANGE }
+      TimeToLiveSpecification: { AttributeName: expiresAt, Enabled: true }
+      SSESpecification: { SSEEnabled: true }
+
+  # ------------------------------------------------------------------ login (ADR-0009)
+  UserPool:
+    Type: AWS::Cognito::UserPool
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      UserPoolName: !Sub "${AWS::StackName}-users"
+      UsernameAttributes: [email]                 # sign in with the email address
+      AutoVerifiedAttributes: [email]             # the user confirms the email with a code (FR-ACC-01)
+      UsernameConfiguration: { CaseSensitive: false }   # "A@x.com" and "a@x.com" are the same account (FR-ACC-05)
+      MfaConfiguration: "OFF"
+      AdminCreateUserConfig: { AllowAdminCreateUserOnly: false }
+      AccountRecoverySetting:                     # password reset by email is out of scope for v1
+        RecoveryMechanisms:
+          - { Name: admin_only, Priority: 1 }
+      EmailConfiguration: { EmailSendingAccount: COGNITO_DEFAULT }
+      Policies:
+        PasswordPolicy:
+          MinimumLength: 10
+          RequireLowercase: true
+          RequireUppercase: true
+          RequireNumbers: true
+          RequireSymbols: false
+          TemporaryPasswordValidityDays: 1
+      Schema:
+        - { Name: email, AttributeDataType: String, Required: true, Mutable: true }
+
+  UserPoolClient:
+    Type: AWS::Cognito::UserPoolClient
+    Properties:
+      UserPoolId: !Ref UserPool
+      ClientName: !Sub "${AWS::StackName}-web"
+      GenerateSecret: false                       # a browser app cannot keep a secret
+      ExplicitAuthFlows: [ALLOW_USER_SRP_AUTH, ALLOW_REFRESH_TOKEN_AUTH]   # the password never leaves the browser in clear text
+      PreventUserExistenceErrors: ENABLED
+      EnableTokenRevocation: true
+      AccessTokenValidity: 60
+      IdTokenValidity: 60
+      RefreshTokenValidity: 7
+      TokenValidityUnits: { AccessToken: minutes, IdToken: minutes, RefreshToken: days }
+
+  # ------------------------------------------------------------------ API (HTTPS only, token required on every route)
+  HttpApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      CorsConfiguration:
+        AllowOrigins: [!Ref FrontendOrigin]
+        AllowMethods: [GET, POST, PUT, DELETE, OPTIONS]
+        AllowHeaders: [authorization, content-type]
+        MaxAge: 600
+      DefaultRouteSettings:                       # also protects the model budget from a runaway client
+        ThrottlingBurstLimit: 20
+        ThrottlingRateLimit: 10
+      Auth:
+        DefaultAuthorizer: CognitoJwt
+        Authorizers:
+          CognitoJwt:
+            IdentitySource: $request.header.Authorization
+            JwtConfiguration:
+              issuer: !Sub "https://cognito-idp.${AWS::Region}.amazonaws.com/${UserPool}"
+              audience: [!Ref UserPoolClient]
+
+  # ------------------------------------------------------------------ API Lambda: quick requests, no model access
+  ApiFunction:
+    Type: AWS::Serverless::Function
+    Metadata: { BuildMethod: makefile }
+    Properties:
+      CodeUri: ../backend/
+      Handler: project_nutrition.handlers.api.handler
+      Role: !GetAtt ApiRole.Arn
+      Timeout: 29                                 # API Gateway stops waiting after 30 s
+      MemorySize: 512
+      LoggingConfig: { LogGroup: !Ref ApiLogGroup }
+      Environment:
+        Variables:
+          WORKER_FUNCTION_NAME: !Ref WorkerFunction
+      Events:
+        # Real methods are authorized. OPTIONS must NOT be listed: the API's
+        # automatic CORS preflight answer (no auth) then handles it, and the
+        # browser accepts it. With Method: ANY the JWT authorizer also ran on
+        # the preflight and answered 401, which the browser reads as a CORS
+        # failure (seen live on the first deploy: every call fell back to
+        # demo data).
+        GetRoute:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref HttpApi
+            Path: /{proxy+}
+            Method: GET
+        PostRoute:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref HttpApi
+            Path: /{proxy+}
+            Method: POST
+        PutRoute:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref HttpApi
+            Path: /{proxy+}
+            Method: PUT
+        DeleteRoute:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref HttpApi
+            Path: /{proxy+}
+            Method: DELETE
+
+  ApiLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties: { RetentionInDays: 30 }
+
+  ApiRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - { Effect: Allow, Principal: { Service: lambda.amazonaws.com }, Action: sts:AssumeRole }
+      Policies:
+        - PolicyName: api-access
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Sid: OwnLogs
+                Effect: Allow
+                Action: [logs:CreateLogStream, logs:PutLogEvents]
+                Resource: !Sub "${ApiLogGroup.Arn}:*"
+              - Sid: ProfilesAndPlans
+                Effect: Allow
+                Action: [dynamodb:GetItem, dynamodb:PutItem, dynamodb:DeleteItem, dynamodb:Query]
+                Resource:
+                  - !GetAtt ProfilesTable.Arn
+                  - !GetAtt PlansTable.Arn
+              - Sid: Jobs
+                Effect: Allow
+                Action: [dynamodb:GetItem, dynamodb:PutItem, dynamodb:UpdateItem]
+                Resource: !GetAtt JobsTable.Arn
+              - Sid: StartWorker
+                Effect: Allow
+                Action: lambda:InvokeFunction
+                Resource: !GetAtt WorkerFunction.Arn
+
+  # ------------------------------------------------------------------ Worker Lambda: builds plans in the background
+  WorkerFunction:
+    Type: AWS::Serverless::Function
+    Metadata: { BuildMethod: makefile }
+    Properties:
+      CodeUri: ../backend/
+      Handler: project_nutrition.handlers.worker.handler
+      Role: !GetAtt WorkerRole.Arn
+      Timeout: 300                                # a plan takes about 70 s; the rest is room for retries when the model is busy
+      MemorySize: 1024
+      ReservedConcurrentExecutions: !If [CapWorkerConcurrency, !Ref WorkerReservedConcurrency, !Ref "AWS::NoValue"]
+      LoggingConfig: { LogGroup: !Ref WorkerLogGroup }
+      EventInvokeConfig:
+        MaximumRetryAttempts: 0                   # a failed run is reported to the user, not silently run again (cost)
+
+  WorkerLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties: { RetentionInDays: 30 }
+
+  WorkerRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - { Effect: Allow, Principal: { Service: lambda.amazonaws.com }, Action: sts:AssumeRole }
+      Policies:
+        - PolicyName: worker-access
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Sid: OwnLogs
+                Effect: Allow
+                Action: [logs:CreateLogStream, logs:PutLogEvents]
+                Resource: !Sub "${WorkerLogGroup.Arn}:*"
+              - Sid: ReadProfiles
+                Effect: Allow
+                Action: dynamodb:GetItem
+                Resource: !GetAtt ProfilesTable.Arn
+              - Sid: SavePlans
+                Effect: Allow
+                Action: [dynamodb:GetItem, dynamodb:PutItem]
+                Resource: !GetAtt PlansTable.Arn
+              - Sid: UpdateJobs
+                Effect: Allow
+                Action: [dynamodb:GetItem, dynamodb:UpdateItem]
+                Resource: !GetAtt JobsTable.Arn
+              - Sid: WriteRunLog
+                Effect: Allow
+                Action: [dynamodb:PutItem, dynamodb:BatchWriteItem]
+                Resource: !GetAtt RunLogTable.Arn
+              # The models are reached through a cross-region inference profile (us.*). Calls need the profile itself
+              # and the model in each region the profile may use; the condition lets the model be used only through
+              # that profile. Only these two models, no other.
+              - Sid: UseOurTwoInferenceProfiles
+                Effect: Allow
+                Action: [bedrock:InvokeModel, bedrock:InvokeModelWithResponseStream]
+                Resource:
+                  - !Sub "arn:${AWS::Partition}:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/${PlannerModelId}"
+                  - !Sub "arn:${AWS::Partition}:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/${FastModelId}"
+              - Sid: UseOurTwoModelsOnlyThroughThoseProfiles
+                Effect: Allow
+                Action: [bedrock:InvokeModel, bedrock:InvokeModelWithResponseStream]
+                Resource:
+                  - !Sub
+                    - "arn:${AWS::Partition}:bedrock:*::foundation-model/${Model}"
+                    - { Model: !Select [1, !Split ["us.", !Ref PlannerModelId]] }
+                  - !Sub
+                    - "arn:${AWS::Partition}:bedrock:*::foundation-model/${Model}"
+                    - { Model: !Select [1, !Split ["us.", !Ref FastModelId]] }
+                Condition:
+                  StringLike:
+                    "bedrock:InferenceProfileArn":
+                      - !Sub "arn:${AWS::Partition}:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/${PlannerModelId}"
+                      - !Sub "arn:${AWS::Partition}:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/${FastModelId}"
+
+Outputs:
+  ApiUrl: { Value: !Sub "https://${HttpApi}.execute-api.${AWS::Region}.${AWS::URLSuffix}" }
+  UserPoolId: { Value: !Ref UserPool }
+  UserPoolClientId: { Value: !Ref UserPoolClient }
+  ProfilesTableName: { Value: !Ref ProfilesTable }
+  PlansTableName: { Value: !Ref PlansTable }
+  JobsTableName: { Value: !Ref JobsTable }
+  RunLogTableName: { Value: !Ref RunLogTable }

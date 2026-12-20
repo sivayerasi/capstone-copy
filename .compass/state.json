@@ -1,0 +1,31 @@
+{
+  "current_phase": "build",
+  "phases": {
+    "explore": {
+      "sprints": [
+        {
+          "hypothesis": "We believe a Strands agent pipeline on Bedrock (Sonnet planner, Haiku ingredient/recipe) can produce a valid, allergy-safe 7-day plan, shopping list and recipes in about 2 minutes.",
+          "success_signal": "Sonnet and Haiku respond in us-east-1; planner JSON passes schema; full run for sample family takes <= 2 min",
+          "kill_criteria": "Model access/quota blocked; full run > 5 min even with parallel recipes; cost per plan too high for budget",
+          "riskiest_assumption": "Bedrock model access and latency",
+          "start_time": "2026-12-03T11:20:38Z",
+          "duration_hours": 4,
+          "status": "graduated"
+        }
+      ]
+    },
+    "decide": {
+      "status": "complete"
+    },
+    "build": {
+      "status": "active",
+      "scaffold_generated": true,
+      "scaffold_archetype": "serverless web app + agents (existing skeleton completed)",
+      "tasks_generated": true,
+      "task_count": 32
+    }
+  },
+  "user_notes": [
+    "User asked to be re-taught Pydantic (BaseModel, Field, ConfigDict, field_validator, model_validator, model_validate, ValidationError) in simple words later. Remind them when convenient."
+  ]
+}

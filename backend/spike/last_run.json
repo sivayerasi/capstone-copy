@@ -1,0 +1,1353 @@
+{
+ "plan": {
+  "dishes": [
+   {
+    "day": 1,
+    "slot": "breakfast",
+    "name": "Idli with Sambar and Coconut Chutney",
+    "key_ingredients": [
+     "rice",
+     "urad dal",
+     "vegetables",
+     "coconut",
+     "tamarind"
+    ],
+    "est_cost_inr": 120.0
+   },
+   {
+    "day": 1,
+    "slot": "lunch",
+    "name": "Sambar Rice with Potato Curry and Curd",
+    "key_ingredients": [
+     "rice",
+     "toor dal",
+     "vegetables",
+     "potato",
+     "yogurt"
+    ],
+    "est_cost_inr": 150.0
+   },
+   {
+    "day": 1,
+    "slot": "snack",
+    "name": "Masala Vada with Tea",
+    "key_ingredients": [
+     "chana dal",
+     "onion",
+     "curry leaves",
+     "green chili"
+    ],
+    "est_cost_inr": 80.0
+   },
+   {
+    "day": 1,
+    "slot": "dinner",
+    "name": "Chapati with Brinjal Curry and Rasam",
+    "key_ingredients": [
+     "wheat flour",
+     "brinjal",
+     "tomato",
+     "tamarind",
+     "spices"
+    ],
+    "est_cost_inr": 130.0
+   },
+   {
+    "day": 2,
+    "slot": "breakfast",
+    "name": "Pongal with Vada and Chutney",
+    "key_ingredients": [
+     "rice",
+     "moong dal",
+     "black pepper",
+     "cumin",
+     "ginger"
+    ],
+    "est_cost_inr": 130.0
+   },
+   {
+    "day": 2,
+    "slot": "lunch",
+    "name": "Curd Rice with Mango Pickle and Papad",
+    "key_ingredients": [
+     "rice",
+     "yogurt",
+     "cucumber",
+     "mango pickle",
+     "papad"
+    ],
+    "est_cost_inr": 100.0
+   },
+   {
+    "day": 2,
+    "slot": "snack",
+    "name": "Banana Bajji with Chutney",
+    "key_ingredients": [
+     "banana",
+     "gram flour",
+     "rice flour",
+     "coconut"
+    ],
+    "est_cost_inr": 70.0
+   },
+   {
+    "day": 2,
+    "slot": "dinner",
+    "name": "Dosa with Potato Masala and Sambar",
+    "key_ingredients": [
+     "rice",
+     "urad dal",
+     "potato",
+     "onion",
+     "toor dal"
+    ],
+    "est_cost_inr": 140.0
+   },
+   {
+    "day": 3,
+    "slot": "breakfast",
+    "name": "Upma with Coconut Chutney",
+    "key_ingredients": [
+     "semolina",
+     "onion",
+     "curry leaves",
+     "coconut",
+     "mustard seeds"
+    ],
+    "est_cost_inr": 90.0
+   },
+   {
+    "day": 3,
+    "slot": "lunch",
+    "name": "Lemon Rice with Vegetable Kootu and Appalam",
+    "key_ingredients": [
+     "rice",
+     "lemon",
+     "mixed vegetables",
+     "moong dal",
+     "papad"
+    ],
+    "est_cost_inr": 130.0
+   },
+   {
+    "day": 3,
+    "slot": "snack",
+    "name": "Murukku with Filter Coffee",
+    "key_ingredients": [
+     "rice flour",
+     "urad dal flour",
+     "butter",
+     "cumin",
+     "coffee"
+    ],
+    "est_cost_inr": 75.0
+   },
+   {
+    "day": 3,
+    "slot": "dinner",
+    "name": "Chapati with Drumstick Sambar and Cabbage Poriyal",
+    "key_ingredients": [
+     "wheat flour",
+     "drumstick",
+     "toor dal",
+     "cabbage",
+     "coconut"
+    ],
+    "est_cost_inr": 140.0
+   },
+   {
+    "day": 4,
+    "slot": "breakfast",
+    "name": "Pesarattu with Ginger Chutney",
+    "key_ingredients": [
+     "moong dal",
+     "rice",
+     "ginger",
+     "green chili",
+     "onion"
+    ],
+    "est_cost_inr": 110.0
+   },
+   {
+    "day": 4,
+    "slot": "lunch",
+    "name": "Tamarind Rice with Potato Fry and Raita",
+    "key_ingredients": [
+     "rice",
+     "tamarind",
+     "potato",
+     "yogurt",
+     "cucumber"
+    ],
+    "est_cost_inr": 125.0
+   },
+   {
+    "day": 4,
+    "slot": "snack",
+    "name": "Bonda with Coconut Chutney",
+    "key_ingredients": [
+     "potato",
+     "gram flour",
+     "onion",
+     "coconut",
+     "curry leaves"
+    ],
+    "est_cost_inr": 80.0
+   },
+   {
+    "day": 4,
+    "slot": "dinner",
+    "name": "Rice with Tomato Rasam and Beans Poriyal",
+    "key_ingredients": [
+     "rice",
+     "tomato",
+     "tamarind",
+     "green beans",
+     "coconut"
+    ],
+    "est_cost_inr": 130.0
+   },
+   {
+    "day": 5,
+    "slot": "breakfast",
+    "name": "Rava Dosa with Sambar",
+    "key_ingredients": [
+     "semolina",
+     "rice flour",
+     "onion",
+     "toor dal",
+     "vegetables"
+    ],
+    "est_cost_inr": 120.0
+   },
+   {
+    "day": 5,
+    "slot": "lunch",
+    "name": "Bisi Bele Bath with Raita and Papad",
+    "key_ingredients": [
+     "rice",
+     "toor dal",
+     "vegetables",
+     "tamarind",
+     "yogurt"
+    ],
+    "est_cost_inr": 145.0
+   },
+   {
+    "day": 5,
+    "slot": "snack",
+    "name": "Sundal with Tea",
+    "key_ingredients": [
+     "chickpeas",
+     "coconut",
+     "curry leaves",
+     "mustard seeds"
+    ],
+    "est_cost_inr": 65.0
+   },
+   {
+    "day": 5,
+    "slot": "dinner",
+    "name": "Chapati with Mixed Vegetable Curry and Dal",
+    "key_ingredients": [
+     "wheat flour",
+     "mixed vegetables",
+     "toor dal",
+     "onion",
+     "tomato"
+    ],
+    "est_cost_inr": 135.0
+   },
+   {
+    "day": 6,
+    "slot": "breakfast",
+    "name": "Idli with Sambar and Coconut Chutney",
+    "key_ingredients": [
+     "rice",
+     "urad dal",
+     "vegetables",
+     "coconut",
+     "tamarind"
+    ],
+    "est_cost_inr": 120.0
+   },
+   {
+    "day": 6,
+    "slot": "lunch",
+    "name": "Vegetable Pulao with Raita and Appalam",
+    "key_ingredients": [
+     "basmati rice",
+     "mixed vegetables",
+     "yogurt",
+     "spices",
+     "papad"
+    ],
+    "est_cost_inr": 150.0
+   },
+   {
+    "day": 6,
+    "slot": "snack",
+    "name": "Ribbon Pakoda with Filter Coffee",
+    "key_ingredients": [
+     "rice flour",
+     "gram flour",
+     "butter",
+     "cumin",
+     "coffee"
+    ],
+    "est_cost_inr": 70.0
+   },
+   {
+    "day": 6,
+    "slot": "dinner",
+    "name": "Dosa with Potato Masala and Sambar",
+    "key_ingredients": [
+     "rice",
+     "urad dal",
+     "potato",
+     "onion",
+     "toor dal"
+    ],
+    "est_cost_inr": 140.0
+   },
+   {
+    "day": 7,
+    "slot": "breakfast",
+    "name": "Puri with Potato Masala",
+    "key_ingredients": [
+     "wheat flour",
+     "potato",
+     "onion",
+     "tomato",
+     "spices"
+    ],
+    "est_cost_inr": 125.0
+   },
+   {
+    "day": 7,
+    "slot": "lunch",
+    "name": "Sambar Rice with Carrot Poriyal and Curd",
+    "key_ingredients": [
+     "rice",
+     "toor dal",
+     "vegetables",
+     "carrot",
+     "yogurt"
+    ],
+    "est_cost_inr": 140.0
+   },
+   {
+    "day": 7,
+    "slot": "snack",
+    "name": "Masala Vada with Tea",
+    "key_ingredients": [
+     "chana dal",
+     "onion",
+     "curry leaves",
+     "green chili"
+    ],
+    "est_cost_inr": 80.0
+   },
+   {
+    "day": 7,
+    "slot": "dinner",
+    "name": "Chapati with Pumpkin Kootu and Rasam",
+    "key_ingredients": [
+     "wheat flour",
+     "pumpkin",
+     "moong dal",
+     "tomato",
+     "tamarind"
+    ],
+    "est_cost_inr": 130.0
+   }
+  ]
+ },
+ "shopping": {
+  "items": [
+   {
+    "name": "Rice",
+    "quantity": 5.0,
+    "unit": "kg",
+    "category": "Grains and Pulses",
+    "price_inr": 250.0
+   },
+   {
+    "name": "Basmati Rice",
+    "quantity": 1.0,
+    "unit": "kg",
+    "category": "Grains and Pulses",
+    "price_inr": 120.0
+   },
+   {
+    "name": "Wheat Flour",
+    "quantity": 2.0,
+    "unit": "kg",
+    "category": "Grains and Pulses",
+    "price_inr": 80.0
+   },
+   {
+    "name": "Semolina (Rava)",
+    "quantity": 1.0,
+    "unit": "kg",
+    "category": "Grains and Pulses",
+    "price_inr": 60.0
+   },
+   {
+    "name": "Rice Flour",
+    "quantity": 1.0,
+    "unit": "kg",
+    "category": "Grains and Pulses",
+    "price_inr": 70.0
+   },
+   {
+    "name": "Urad Dal",
+    "quantity": 1.5,
+    "unit": "kg",
+    "category": "Grains and Pulses",
+    "price_inr": 180.0
+   },
+   {
+    "name": "Toor Dal",
+    "quantity": 2.0,
+    "unit": "kg",
+    "category": "Grains and Pulses",
+    "price_inr": 200.0
+   },
+   {
+    "name": "Moong Dal",
+    "quantity": 1.0,
+    "unit": "kg",
+    "category": "Grains and Pulses",
+    "price_inr": 120.0
+   },
+   {
+    "name": "Chana Dal",
+    "quantity": 0.5,
+    "unit": "kg",
+    "category": "Grains and Pulses",
+    "price_inr": 70.0
+   },
+   {
+    "name": "Chickpeas",
+    "quantity": 0.5,
+    "unit": "kg",
+    "category": "Grains and Pulses",
+    "price_inr": 60.0
+   },
+   {
+    "name": "Gram Flour (Besan)",
+    "quantity": 1.0,
+    "unit": "kg",
+    "category": "Grains and Pulses",
+    "price_inr": 90.0
+   },
+   {
+    "name": "Potato",
+    "quantity": 3.0,
+    "unit": "kg",
+    "category": "Vegetables",
+    "price_inr": 90.0
+   },
+   {
+    "name": "Onion",
+    "quantity": 2.0,
+    "unit": "kg",
+    "category": "Vegetables",
+    "price_inr": 80.0
+   },
+   {
+    "name": "Tomato",
+    "quantity": 2.0,
+    "unit": "kg",
+    "category": "Vegetables",
+    "price_inr": 100.0
+   },
+   {
+    "name": "Brinjal (Eggplant)",
+    "quantity": 1.0,
+    "unit": "kg",
+    "category": "Vegetables",
+    "price_inr": 60.0
+   },
+   {
+    "name": "Cabbage",
+    "quantity": 1.0,
+    "unit": "kg",
+    "category": "Vegetables",
+    "price_inr": 40.0
+   },
+   {
+    "name": "Carrot",
+    "quantity": 1.0,
+    "unit": "kg",
+    "category": "Vegetables",
+    "price_inr": 50.0
+   },
+   {
+    "name": "Green Beans",
+    "quantity": 0.5,
+    "unit": "kg",
+    "category": "Vegetables",
+    "price_inr": 40.0
+   },
+   {
+    "name": "Drumstick",
+    "quantity": 0.5,
+    "unit": "kg",
+    "category": "Vegetables",
+    "price_inr": 50.0
+   },
+   {
+    "name": "Pumpkin",
+    "quantity": 1.0,
+    "unit": "kg",
+    "category": "Vegetables",
+    "price_inr": 50.0
+   },
+   {
+    "name": "Cucumber",
+    "quantity": 0.5,
+    "unit": "kg",
+    "category": "Vegetables",
+    "price_inr": 30.0
+   },
+   {
+    "name": "Mixed Vegetables",
+    "quantity": 2.0,
+    "unit": "kg",
+    "category": "Vegetables",
+    "price_inr": 100.0
+   },
+   {
+    "name": "Green Chili",
+    "quantity": 0.25,
+    "unit": "kg",
+    "category": "Vegetables",
+    "price_inr": 40.0
+   },
+   {
+    "name": "Ginger",
+    "quantity": 0.25,
+    "unit": "kg",
+    "category": "Vegetables",
+    "price_inr": 50.0
+   },
+   {
+    "name": "Banana",
+    "quantity": 1.0,
+    "unit": "dozen",
+    "category": "Vegetables",
+    "price_inr": 60.0
+   },
+   {
+    "name": "Yogurt (Curd)",
+    "quantity": 2.0,
+    "unit": "kg",
+    "category": "Dairy",
+    "price_inr": 140.0
+   },
+   {
+    "name": "Butter",
+    "quantity": 0.5,
+    "unit": "kg",
+    "category": "Dairy",
+    "price_inr": 300.0
+   },
+   {
+    "name": "Coconut (Fresh)",
+    "quantity": 2.0,
+    "unit": "whole",
+    "category": "Others",
+    "price_inr": 80.0
+   },
+   {
+    "name": "Tamarind",
+    "quantity": 0.5,
+    "unit": "kg",
+    "category": "Spices",
+    "price_inr": 100.0
+   },
+   {
+    "name": "Black Pepper",
+    "quantity": 0.1,
+    "unit": "kg",
+    "category": "Spices",
+    "price_inr": 80.0
+   },
+   {
+    "name": "Cumin Seeds",
+    "quantity": 0.1,
+    "unit": "kg",
+    "category": "Spices",
+    "price_inr": 60.0
+   },
+   {
+    "name": "Mustard Seeds",
+    "quantity": 0.1,
+    "unit": "kg",
+    "category": "Spices",
+    "price_inr": 50.0
+   },
+   {
+    "name": "Curry Leaves",
+    "quantity": 0.2,
+    "unit": "kg",
+    "category": "Spices",
+    "price_inr": 40.0
+   },
+   {
+    "name": "Turmeric Powder",
+    "quantity": 0.1,
+    "unit": "kg",
+    "category": "Spices",
+    "price_inr": 50.0
+   },
+   {
+    "name": "Red Chili Powder",
+    "quantity": 0.1,
+    "unit": "kg",
+    "category": "Spices",
+    "price_inr": 60.0
+   },
+   {
+    "name": "Coriander Powder",
+    "quantity": 0.1,
+    "unit": "kg",
+    "category": "Spices",
+    "price_inr": 50.0
+   },
+   {
+    "name": "Garam Masala",
+    "quantity": 0.1,
+    "unit": "kg",
+    "category": "Spices",
+    "price_inr": 80.0
+   },
+   {
+    "name": "Lemon",
+    "quantity": 0.5,
+    "unit": "kg",
+    "category": "Vegetables",
+    "price_inr": 40.0
+   },
+   {
+    "name": "Mango Pickle",
+    "quantity": 0.5,
+    "unit": "kg",
+    "category": "Others",
+    "price_inr": 80.0
+   },
+   {
+    "name": "Papad",
+    "quantity": 0.5,
+    "unit": "kg",
+    "category": "Others",
+    "price_inr": 100.0
+   },
+   {
+    "name": "Coffee Powder",
+    "quantity": 0.5,
+    "unit": "kg",
+    "category": "Others",
+    "price_inr": 200.0
+   },
+   {
+    "name": "Tea Leaves",
+    "quantity": 0.5,
+    "unit": "kg",
+    "category": "Others",
+    "price_inr": 150.0
+   },
+   {
+    "name": "Coconut Oil",
+    "quantity": 1.0,
+    "unit": "liter",
+    "category": "Oils",
+    "price_inr": 120.0
+   },
+   {
+    "name": "Vegetable Oil",
+    "quantity": 1.0,
+    "unit": "liter",
+    "category": "Oils",
+    "price_inr": 100.0
+   }
+  ],
+  "total_inr": 4185.0
+ },
+ "recipes": [
+  {
+   "dish": "Banana Bajji with Chutney",
+   "ingredients": [
+    "2 ripe bananas",
+    "1 cup gram flour",
+    "1/4 cup rice flour",
+    "1/2 cup fresh grated coconut",
+    "1/2 tsp turmeric",
+    "1 tsp red chili powder",
+    "1/2 tsp salt",
+    "water",
+    "oil for frying"
+   ],
+   "steps": [
+    "Mix gram flour, rice flour, turmeric, chili powder, and salt in a bowl",
+    "Add grated coconut and mix well",
+    "Add water gradually to make a thick batter",
+    "Peel bananas and cut into 2-inch pieces",
+    "Dip banana pieces in batter to coat completely",
+    "Heat oil in a pan and deep fry until golden brown",
+    "Drain on paper towels and serve hot with coconut chutney"
+   ],
+   "prep_min": 10,
+   "cook_min": 15,
+   "servings": 4
+  },
+  {
+   "dish": "Bisi Bele Bath with Raita and Papad",
+   "ingredients": [
+    "1 cup rice",
+    "1/2 cup toor dal",
+    "1 cup mixed vegetables (carrot, peas, beans)",
+    "2 tbsp tamarind paste",
+    "1 tsp turmeric",
+    "2 tsp red chili powder",
+    "1 tbsp oil",
+    "salt to taste",
+    "1 cup yogurt for raita",
+    "1 cucumber for raita",
+    "papad for serving"
+   ],
+   "steps": [
+    "Wash rice and dal separately and soak for 20 minutes",
+    "Heat oil in a pressure cooker and add dal, then rice",
+    "Add vegetables, tamarind paste, turmeric, chili powder, and salt",
+    "Add 3 cups water and pressure cook for 4 whistles",
+    "Let pressure release naturally and mix well",
+    "For raita: whisk yogurt, add grated cucumber, salt, and cumin",
+    "Fry papad until crisp",
+    "Serve bisi bele bath hot with raita and papad on the side"
+   ],
+   "prep_min": 25,
+   "cook_min": 20,
+   "servings": 4
+  },
+  {
+   "dish": "Bonda with Coconut Chutney",
+   "ingredients": [
+    "4 medium potatoes",
+    "1 cup gram flour",
+    "1 large onion",
+    "1/2 cup fresh grated coconut",
+    "15-20 curry leaves",
+    "1 tsp turmeric",
+    "1 tsp red chili powder",
+    "1/2 tsp salt",
+    "water",
+    "oil for frying"
+   ],
+   "steps": [
+    "Boil and mash potatoes until smooth",
+    "Finely chop onion and curry leaves",
+    "Mix mashed potato, onion, curry leaves, turmeric, chili powder, and salt",
+    "Make small balls from the mixture",
+    "Mix gram flour with turmeric, chili powder, salt, and water to make a thick batter",
+    "Dip potato balls in batter to coat completely",
+    "Heat oil and deep fry until golden brown on all sides",
+    "For chutney: grind coconut with curry leaves, green chili, and salt",
+    "Serve hot bondas with coconut chutney"
+   ],
+   "prep_min": 20,
+   "cook_min": 15,
+   "servings": 4
+  },
+  {
+   "dish": "Chapati with Brinjal Curry and Rasam",
+   "ingredients": [
+    "2 cups wheat flour",
+    "1 large brinjal",
+    "3 tomatoes",
+    "2 tbsp tamarind paste",
+    "1 tsp turmeric",
+    "2 tsp red chili powder",
+    "1 tbsp oil",
+    "salt to taste",
+    "water",
+    "salt and pepper to taste"
+   ],
+   "steps": [
+    "For chapati: mix wheat flour with salt and water to make soft dough, rest for 15 minutes",
+    "Divide dough into 8 balls and roll into thin circles",
+    "Heat griddle and cook chapatis until puffed and light brown on both sides",
+    "For brinjal curry: cut brinjal into cubes and fry in oil until soft",
+    "Add chopped tomatoes, turmeric, chili powder, and salt",
+    "Cook until tomatoes are soft and curry is thick",
+    "For rasam: boil water with tamarind paste, turmeric, chili powder, and salt",
+    "Simmer for 5 minutes and serve hot",
+    "Serve chapatis with brinjal curry and rasam on the side"
+   ],
+   "prep_min": 20,
+   "cook_min": 25,
+   "servings": 4
+  },
+  {
+   "dish": "Chapati with Drumstick Sambar and Cabbage Poriyal",
+   "ingredients": [
+    "2 cups wheat flour",
+    "1 cup drumstick pieces",
+    "1/2 cup toor dal",
+    "2 cups cabbage (shredded)",
+    "1/2 cup fresh coconut (grated)",
+    "2 onions",
+    "3 tomatoes",
+    "2 tbsp oil",
+    "1 tsp mustard seeds",
+    "1 tsp fenugreek seeds",
+    "1 tsp chili powder",
+    "1/2 tsp turmeric powder",
+    "salt to taste",
+    "water"
+   ],
+   "steps": [
+    "Soak toor dal for 30 minutes. Cook with drumstick pieces, turmeric, and salt until soft.",
+    "Temper mustard seeds and fenugreek in oil. Add chopped onions and tomatoes. Cook until soft.",
+    "Add cooked dal and drumstick to the tempering. Add chili powder and salt. Simmer for 5 minutes. This is your sambar.",
+    "For poriyal: Heat oil, temper mustard seeds. Add shredded cabbage and salt. Stir-fry for 5 minutes. Add grated coconut and mix well.",
+    "Make chapati dough with wheat flour, salt, and water. Knead well. Rest for 15 minutes.",
+    "Roll small portions into thin circles and cook on a hot griddle until puffed and golden.",
+    "Serve hot chapati with sambar and poriyal."
+   ],
+   "prep_min": 20,
+   "cook_min": 35,
+   "servings": 4
+  },
+  {
+   "dish": "Chapati with Mixed Vegetable Curry and Dal",
+   "ingredients": [
+    "2 cups wheat flour",
+    "2 cups mixed vegetables (carrots, beans, peas)",
+    "1/2 cup toor dal",
+    "2 onions",
+    "3 tomatoes",
+    "3 tbsp oil",
+    "1 tsp mustard seeds",
+    "1 tsp cumin seeds",
+    "2 green chilies",
+    "1 tsp chili powder",
+    "1/2 tsp turmeric powder",
+    "1 tsp coriander powder",
+    "salt to taste",
+    "water"
+   ],
+   "steps": [
+    "Soak toor dal for 30 minutes. Cook with turmeric and salt until soft.",
+    "Heat oil and temper mustard and cumin seeds. Add chopped onions and green chilies. Saut\u00e9 until golden.",
+    "Add chopped tomatoes and cook until soft. Add mixed vegetables and cook for 8 minutes.",
+    "Add cooked dal to the vegetables. Add chili powder, coriander powder, and salt. Simmer for 5 minutes.",
+    "Make chapati dough with wheat flour, salt, and water. Knead well and rest for 15 minutes.",
+    "Roll into thin circles and cook on a hot griddle until golden and puffed.",
+    "Serve hot chapati with vegetable curry and dal."
+   ],
+   "prep_min": 20,
+   "cook_min": 30,
+   "servings": 4
+  },
+  {
+   "dish": "Chapati with Pumpkin Kootu and Rasam",
+   "ingredients": [
+    "2 cups wheat flour",
+    "2 cups pumpkin (cubed)",
+    "1/2 cup moong dal",
+    "3 tomatoes",
+    "2 tbsp tamarind paste",
+    "2 tbsp oil",
+    "1 tsp mustard seeds",
+    "1 tsp cumin seeds",
+    "1 tsp chili powder",
+    "1/2 tsp turmeric powder",
+    "1 tsp coriander powder",
+    "curry leaves",
+    "salt to taste",
+    "water"
+   ],
+   "steps": [
+    "Soak moong dal for 20 minutes. Cook with pumpkin, turmeric, and salt until soft.",
+    "For kootu: Heat oil, temper mustard and cumin seeds. Add cooked dal and pumpkin mixture. Add chili powder and salt. Mix well and keep warm.",
+    "For rasam: Boil tomatoes with tamarind paste and salt. Add coriander powder and chili powder. Simmer for 5 minutes.",
+    "Temper rasam with mustard seeds and curry leaves in hot oil. Pour back into rasam.",
+    "Make chapati dough with wheat flour, salt, and water. Knead and rest for 15 minutes.",
+    "Roll into thin circles and cook on a hot griddle until puffed and golden.",
+    "Serve hot chapati with pumpkin kootu and rasam."
+   ],
+   "prep_min": 20,
+   "cook_min": 30,
+   "servings": 4
+  },
+  {
+   "dish": "Curd Rice with Mango Pickle and Papad",
+   "ingredients": [
+    "2 cups cooked rice",
+    "1 cup yogurt",
+    "1 cucumber (finely chopped)",
+    "3 tbsp mango pickle",
+    "4 papad",
+    "2 tbsp oil",
+    "1 tsp mustard seeds",
+    "1 tsp cumin seeds",
+    "1 green chili (chopped)",
+    "curry leaves",
+    "salt to taste"
+   ],
+   "steps": [
+    "Cook rice and let it cool to room temperature.",
+    "Whisk yogurt until smooth. Mix with cooled rice and salt.",
+    "Add finely chopped cucumber to the rice mixture.",
+    "Heat oil and temper mustard seeds and cumin seeds. Add green chili and curry leaves.",
+    "Pour the tempering over the rice mixture and mix well.",
+    "Add mango pickle and mix gently.",
+    "Fry papad in hot oil until crispy.",
+    "Serve curd rice topped with fried papad and a dollop of mango pickle on the side."
+   ],
+   "prep_min": 15,
+   "cook_min": 15,
+   "servings": 4
+  },
+  {
+   "dish": "Dosa with Potato Masala and Sambar",
+   "ingredients": [
+    "rice",
+    "urad dal",
+    "potato",
+    "onion",
+    "toor dal"
+   ],
+   "steps": [
+    "Soak rice and urad dal separately for 4 hours. Grind urad dal with water to a fluffy batter. Grind rice with water to a smooth batter.",
+    "Mix both batters, add salt, and ferment overnight.",
+    "Boil potatoes and cook toor dal. Saut\u00e9 onions, add cooked toor dal, mashed potato, and spices to make sambar.",
+    "Heat a dosa pan, spread batter thinly, drizzle oil, and cook until golden and crispy on both sides.",
+    "Serve hot dosa with potato masala and sambar on the side."
+   ],
+   "prep_min": 30,
+   "cook_min": 45,
+   "servings": 4
+  },
+  {
+   "dish": "Idli with Sambar and Coconut Chutney",
+   "ingredients": [
+    "rice",
+    "urad dal",
+    "vegetables",
+    "coconut",
+    "tamarind"
+   ],
+   "steps": [
+    "Soak rice and urad dal for 4 hours. Grind urad dal with water until fluffy. Grind rice with water until smooth.",
+    "Mix batters, add salt, and ferment overnight.",
+    "Pour batter into greased idli molds and steam for 10 minutes until cooked.",
+    "For sambar: Cook vegetables and tamarind with toor dal and spices. For chutney: Grind fresh coconut with tamarind and salt.",
+    "Serve warm idlis with sambar and coconut chutney."
+   ],
+   "prep_min": 25,
+   "cook_min": 40,
+   "servings": 4
+  },
+  {
+   "dish": "Lemon Rice with Vegetable Kootu and Appalam",
+   "ingredients": [
+    "rice",
+    "lemon",
+    "mixed vegetables",
+    "moong dal",
+    "papad"
+   ],
+   "steps": [
+    "Cook rice and set aside. Deep fry papad until crispy.",
+    "For lemon rice: Heat oil, add mustard seeds, curry leaves, and cooked rice. Squeeze lemon juice, add salt and turmeric. Mix well.",
+    "For kootu: Cook moong dal and mixed vegetables together with turmeric and salt until soft. Temper with oil and mustard seeds.",
+    "Plate lemon rice, serve with vegetable kootu on the side and crispy appalam.",
+    "Serve hot and enjoy."
+   ],
+   "prep_min": 20,
+   "cook_min": 30,
+   "servings": 4
+  },
+  {
+   "dish": "Masala Vada with Tea",
+   "ingredients": [
+    "chana dal",
+    "onion",
+    "curry leaves",
+    "green chili"
+   ],
+   "steps": [
+    "Soak chana dal for 2 hours. Drain well.",
+    "Coarsely grind soaked chana dal with green chili, onion, and curry leaves. Add salt and mix.",
+    "Heat oil in a deep pan. Shape batter into balls and flatten slightly.",
+    "Deep fry vadas until golden brown on both sides, about 3-4 minutes per side.",
+    "Drain on paper towels and serve hot with tea."
+   ],
+   "prep_min": 15,
+   "cook_min": 20,
+   "servings": 4
+  },
+  {
+   "dish": "Murukku with Filter Coffee",
+   "ingredients": [
+    "1 cup rice flour",
+    "1/2 cup urad dal flour",
+    "3 tbsp butter",
+    "1 tsp cumin seeds",
+    "salt to taste",
+    "water as needed",
+    "2 cups filter coffee"
+   ],
+   "steps": [
+    "Mix rice flour, urad dal flour, salt, and cumin seeds in a bowl",
+    "Add butter and knead with water to form a stiff dough",
+    "Transfer dough to a murukku press with spiral attachment",
+    "Heat oil in a deep pan to 170\u00b0C",
+    "Press dough directly into hot oil in circular coils",
+    "Fry until golden and crispy, about 2-3 minutes per side",
+    "Drain on paper towels and cool completely",
+    "Brew strong filter coffee and serve hot with murukku"
+   ],
+   "prep_min": 15,
+   "cook_min": 20,
+   "servings": 4
+  },
+  {
+   "dish": "Pesarattu with Ginger Chutney",
+   "ingredients": [
+    "1 cup moong dal",
+    "1/2 cup rice",
+    "2 tbsp ginger, chopped",
+    "2 green chilies, chopped",
+    "1 onion, finely chopped",
+    "salt to taste",
+    "oil for cooking"
+   ],
+   "steps": [
+    "Soak moong dal and rice separately for 30 minutes",
+    "Grind soaked dal and rice together with ginger and green chilies to a coarse paste",
+    "Add salt and mix well",
+    "Heat a non-stick pan or tawa with oil",
+    "Pour batter and spread into a thin crepe",
+    "Cook until golden on both sides, about 2 minutes per side",
+    "For chutney: grind remaining ginger, green chilies, and onion with salt and water",
+    "Serve pesarattu hot with ginger chutney"
+   ],
+   "prep_min": 40,
+   "cook_min": 15,
+   "servings": 4
+  },
+  {
+   "dish": "Pongal with Vada and Chutney",
+   "ingredients": [
+    "1 cup rice",
+    "1/2 cup moong dal",
+    "1 tsp black pepper, crushed",
+    "1 tsp cumin seeds",
+    "2 tbsp ginger, chopped",
+    "4 cups water",
+    "salt to taste",
+    "ghee",
+    "oil for vada"
+   ],
+   "steps": [
+    "Roast rice and moong dal separately until fragrant",
+    "Boil water in a heavy-bottomed pot and add roasted rice and dal",
+    "Cook until soft and mushy, stirring occasionally, about 15 minutes",
+    "Temper with ghee, black pepper, cumin, and ginger",
+    "For vada: grind soaked urad dal with salt to a fluffy batter",
+    "Shape into donuts and deep fry until golden",
+    "Serve pongal hot with vada and coconut chutney on the side"
+   ],
+   "prep_min": 20,
+   "cook_min": 25,
+   "servings": 4
+  },
+  {
+   "dish": "Puri with Potato Masala",
+   "ingredients": [
+    "2 cups wheat flour",
+    "4 medium potatoes, cubed",
+    "1 onion, finely chopped",
+    "2 tomatoes, chopped",
+    "1 tsp turmeric",
+    "1 tsp red chili powder",
+    "1/2 tsp cumin seeds",
+    "salt to taste",
+    "oil for cooking"
+   ],
+   "steps": [
+    "Knead wheat flour with salt and water to make a soft dough, rest for 15 minutes",
+    "Divide dough into 8 portions and roll into thin circles",
+    "Heat oil in a deep pan and fry each puri until puffed and golden",
+    "For masala: heat oil and temper with cumin seeds",
+    "Add onions and saut\u00e9 until golden",
+    "Add potatoes and cook for 5 minutes",
+    "Add tomatoes, turmeric, and chili powder, cook until potatoes are tender",
+    "Serve hot puris with potato masala on the side"
+   ],
+   "prep_min": 20,
+   "cook_min": 30,
+   "servings": 4
+  },
+  {
+   "dish": "Rava Dosa with Sambar",
+   "ingredients": [
+    "1 cup semolina",
+    "1/2 cup rice flour",
+    "1 large onion (chopped)",
+    "1 cup toor dal",
+    "2 cups mixed vegetables (carrots, beans, peas)",
+    "2 tbsp oil",
+    "1 tsp cumin seeds",
+    "1 tsp mustard seeds",
+    "salt to taste",
+    "water"
+   ],
+   "steps": [
+    "Mix semolina, rice flour, salt, and 1/2 cup water to form a thick batter. Let rest 10 minutes.",
+    "Heat oil in a pan, add mustard seeds and cumin seeds. Add chopped onions and saut\u00e9 until golden.",
+    "Stir fried onions into the batter.",
+    "Heat a dosa pan, pour batter in circular motion, spread thin. Cook until golden on both sides.",
+    "For sambar: Boil toor dal with vegetables. Add turmeric, salt, and tamarind paste. Simmer 10 minutes.",
+    "Serve dosa with hot sambar."
+   ],
+   "prep_min": 15,
+   "cook_min": 25,
+   "servings": 4
+  },
+  {
+   "dish": "Ribbon Pakoda with Filter Coffee",
+   "ingredients": [
+    "1 cup rice flour",
+    "1/2 cup gram flour",
+    "2 tbsp melted butter",
+    "1 tsp cumin seeds",
+    "1/2 tsp salt",
+    "1/4 tsp chili powder",
+    "water",
+    "oil for frying",
+    "2 tbsp ground coffee",
+    "1 cup milk",
+    "1/2 cup water",
+    "2 tbsp jaggery"
+   ],
+   "steps": [
+    "Mix rice flour, gram flour, salt, chili powder, and cumin seeds. Add melted butter and enough water to form thick batter.",
+    "Heat oil in a deep pan. Pour batter through a ribbon maker or squeeze bottle in circular ribbons into hot oil.",
+    "Fry until golden and crispy on both sides. Drain on paper towels.",
+    "For filter coffee: Brew ground coffee in a filter for 5 minutes. Heat milk with jaggery until warm.",
+    "Pour brewed coffee into milk, mix well.",
+    "Serve hot ribbon pakoda with filter coffee."
+   ],
+   "prep_min": 10,
+   "cook_min": 15,
+   "servings": 4
+  },
+  {
+   "dish": "Rice with Tomato Rasam and Beans Poriyal",
+   "ingredients": [
+    "2 cups cooked rice",
+    "4 large tomatoes (chopped)",
+    "2 tbsp tamarind paste",
+    "1 tsp cumin seeds",
+    "1 tsp black pepper",
+    "2 cups water",
+    "salt to taste",
+    "1 lb green beans (cut into 2-inch pieces)",
+    "2 tbsp grated coconut",
+    "2 tbsp oil",
+    "1 tsp mustard seeds",
+    "1 dried red chili"
+   ],
+   "steps": [
+    "For rasam: Boil tomatoes in water until soft. Strain and add tamarind paste, salt, and pepper.",
+    "Temper with mustard seeds and cumin seeds in oil. Pour into rasam and simmer 5 minutes.",
+    "For poriyal: Heat oil, add mustard seeds and red chili. Add green beans and saut\u00e9 for 5 minutes.",
+    "Add salt and grated coconut. Cook until beans are tender, about 8 minutes.",
+    "Serve hot rice with tomato rasam and beans poriyal on the side."
+   ],
+   "prep_min": 15,
+   "cook_min": 20,
+   "servings": 4
+  },
+  {
+   "dish": "Sambar Rice with Carrot Poriyal and Curd",
+   "ingredients": [
+    "2 cups cooked rice",
+    "1 cup toor dal",
+    "3 cups mixed vegetables (carrots, beans, peas)",
+    "2 tbsp tamarind paste",
+    "1 tsp mustard seeds",
+    "1 tsp cumin seeds",
+    "salt to taste",
+    "turmeric powder",
+    "2 large carrots (julienned)",
+    "2 tbsp grated coconut",
+    "2 tbsp oil",
+    "1 dried red chili",
+    "1 cup yogurt"
+   ],
+   "steps": [
+    "For sambar: Boil toor dal until soft. Add mixed vegetables, tamarind paste, turmeric, and salt. Simmer 10 minutes.",
+    "Temper with mustard seeds and cumin seeds in oil. Pour into sambar.",
+    "For carrot poriyal: Heat oil, add mustard seeds and red chili. Add julienned carrots and saut\u00e9 for 5 minutes.",
+    "Add salt and grated coconut. Cook until carrots are tender, about 5 minutes.",
+    "Serve hot rice with sambar, carrot poriyal, and a dollop of yogurt."
+   ],
+   "prep_min": 15,
+   "cook_min": 25,
+   "servings": 4
+  },
+  {
+   "dish": "Sambar Rice with Potato Curry and Curd",
+   "ingredients": [
+    "2 cups rice",
+    "1 cup toor dal",
+    "2 medium potatoes",
+    "1 onion",
+    "2 tomatoes",
+    "1 tbsp sambar powder",
+    "1 tsp mustard seeds",
+    "1 tsp cumin seeds",
+    "curry leaves",
+    "2 tbsp oil",
+    "salt to taste",
+    "1 cup yogurt"
+   ],
+   "steps": [
+    "Soak rice and toor dal separately for 30 minutes",
+    "Cook dal until soft, then cook rice until fluffy",
+    "Cut potatoes into cubes and fry until golden, set aside",
+    "Heat oil, add mustard seeds and cumin seeds until they splutter",
+    "Add curry leaves, onion, and tomatoes; cook until soft",
+    "Add sambar powder and cooked dal, simmer for 5 minutes",
+    "Mix in fried potatoes and salt, cook for 2 minutes",
+    "Serve sambar over rice with a dollop of yogurt"
+   ],
+   "prep_min": 40,
+   "cook_min": 35,
+   "servings": 4
+  },
+  {
+   "dish": "Sundal with Tea",
+   "ingredients": [
+    "2 cups cooked chickpeas",
+    "1/2 cup fresh grated coconut",
+    "3-4 curry leaves",
+    "1 tsp mustard seeds",
+    "1 green chili",
+    "2 tbsp oil",
+    "salt to taste"
+   ],
+   "steps": [
+    "Heat oil in a pan, add mustard seeds until they splutter",
+    "Add curry leaves and chopped green chili, fry for 30 seconds",
+    "Add cooked chickpeas and salt, mix well",
+    "Stir in grated coconut and cook for 2 minutes",
+    "Serve warm as a snack with tea"
+   ],
+   "prep_min": 15,
+   "cook_min": 10,
+   "servings": 4
+  },
+  {
+   "dish": "Tamarind Rice with Potato Fry and Raita",
+   "ingredients": [
+    "2 cups cooked rice",
+    "3 tbsp tamarind paste",
+    "2 medium potatoes",
+    "1 cup yogurt",
+    "1 cucumber",
+    "1 onion",
+    "2 green chilies",
+    "1 tsp mustard seeds",
+    "curry leaves",
+    "3 tbsp oil",
+    "salt and pepper to taste"
+   ],
+   "steps": [
+    "Cut potatoes into thin slices and deep fry until crispy, drain on paper towels",
+    "Heat 2 tbsp oil, add mustard seeds and curry leaves until they splutter",
+    "Add tamarind paste and salt, mix well",
+    "Add cooked rice and stir until well coated, cook for 2 minutes",
+    "For raita: whisk yogurt with grated cucumber, chopped onion, green chilies, salt and pepper",
+    "Serve tamarind rice topped with crispy potato fries and raita on the side"
+   ],
+   "prep_min": 25,
+   "cook_min": 20,
+   "servings": 4
+  },
+  {
+   "dish": "Upma with Coconut Chutney",
+   "ingredients": [
+    "2 cups semolina",
+    "1 large onion",
+    "3-4 curry leaves",
+    "1 tsp mustard seeds",
+    "1 tsp cumin seeds",
+    "2 green chilies",
+    "4 cups water",
+    "1/2 cup fresh grated coconut",
+    "3 tbsp oil",
+    "salt to taste"
+   ],
+   "steps": [
+    "Heat 2 tbsp oil, add mustard seeds and cumin seeds until they splutter",
+    "Add curry leaves, chopped onion, and green chilies; fry until onion is golden",
+    "Add semolina and roast for 2 minutes, stirring constantly",
+    "Slowly add water while stirring to avoid lumps",
+    "Cook until upma is fluffy and cooked through, about 5 minutes",
+    "For chutney: heat 1 tbsp oil, add mustard seeds, then blend with grated coconut, green chili, and salt",
+    "Serve upma hot with coconut chutney"
+   ],
+   "prep_min": 15,
+   "cook_min": 15,
+   "servings": 4
+  },
+  {
+   "dish": "Vegetable Pulao with Raita and Appalam",
+   "ingredients": [
+    "2 cups basmati rice",
+    "2 cups mixed vegetables (carrots, peas, beans)",
+    "1 cup yogurt",
+    "1 onion",
+    "2 tablespoons ghee",
+    "1 teaspoon cumin seeds",
+    "1 bay leaf",
+    "4-5 green cardamom pods",
+    "2-3 black cardamom pods",
+    "1 inch cinnamon stick",
+    "4-5 cloves",
+    "1 teaspoon ginger-garlic paste",
+    "salt to taste",
+    "4 cups water",
+    "2 tablespoons coriander leaves",
+    "1 green chili",
+    "papad for serving"
+   ],
+   "steps": [
+    "Soak basmati rice for 30 minutes and drain",
+    "Heat ghee in a heavy-bottomed pot, add cumin seeds and let them crackle",
+    "Add bay leaf, cardamom pods, cinnamon stick, and cloves",
+    "Slice onion and fry until golden brown, remove half for garnish",
+    "Add ginger-garlic paste to remaining onions and saut\u00e9 for 1 minute",
+    "Add mixed vegetables and cook for 2-3 minutes",
+    "Add drained rice and mix gently for 2 minutes",
+    "Pour 4 cups water, add salt, and bring to boil",
+    "Cover and cook on high heat for 2 minutes, then reduce to low heat",
+    "Cook for 15-18 minutes until rice is fluffy and water is absorbed",
+    "For raita: whisk yogurt with salt, add chopped green chili and coriander leaves",
+    "Fry papad in oil until crisp",
+    "Garnish pulao with fried onions and coriander leaves, serve with raita and papad"
+   ],
+   "prep_min": 40,
+   "cook_min": 30,
+   "servings": 4
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+  "project": "Project Nutrition",
+  "decisions_made": {
+    "agent_framework": "Strands Agents",
+    "llm": "Amazon Bedrock (us-east-1)",
+    "frontend": "React",
+    "models": {
+      "meal_planner": "Claude Sonnet",
+      "ingredient": "Claude Haiku",
+      "recipe": "Claude Haiku"
+    },
+    "orchestration": "code-based (Python pipeline)",
+    "compute": "AWS Lambda with async job (ADR-0007)",
+    "database": "DynamoDB, 4 tables: Profiles, Plans, Jobs, RunLog (ADR-0008)",
+    "auth": "Cognito user pool, email verification (ADR-0009)",
+    "frontend_hosting": "S3 + CloudFront (ADR-0010)",
+    "cost": "$0.169/plan measured (9 runs, 8 families), ~INR 98/user/month measured, ~INR 120 planning figure; incl. 20% tax at INR 95/USD; alert USD 25/month, not yet created (ADR-0011)",
+    "region": "us-east-1 (ADR-0012)",
+    "iac": "AWS SAM (ADR-0013)"
+  },
+  "deployment": {
+    "cloud_account_map": {}
+  },
+  "adr_file_mapping": {
+    "backend/src/project_nutrition/agents/": {
+      "adrs": [
+        "0001",
+        "0004",
+        "0005",
+        "0006"
+      ],
+      "nfrs": [
+        "NFR-MNT-01",
+        "NFR-MNT-02",
+        "NFR-CST-01"
+      ],
+      "requirements": [
+        "FR-MP",
+        "FR-ING",
+        "FR-REC"
+      ]
+    },
+    "backend/src/project_nutrition/orchestrator/": {
+      "adrs": [
+        "0005",
+        "0006",
+        "0007"
+      ],
+      "nfrs": [
+        "NFR-PER-03",
+        "NFR-PER-04",
+        "NFR-REL-01",
+        "NFR-REL-02",
+        "NFR-CST-03"
+      ],
+      "requirements": [
+        "FR-EDT"
+      ]
+    },
+    "backend/src/project_nutrition/validators/": {
+      "adrs": [
+        "0006"
+      ],
+      "nfrs": [],
+      "requirements": [
+        "FR-SAF-01",
+        "FR-SAF-02",
+        "FR-SAF-03",
+        "FR-SAF-04",
+        "FR-SAF-05",
+        "FR-SAF-06"
+      ]
+    },
+    "backend/src/project_nutrition/data/": {
+      "adrs": [
+        "0006"
+      ],
+      "nfrs": [],
+      "requirements": [
+        "FR-ING-05",
+        "FR-ING-06",
+        "FR-MP-06"
+      ]
+    },
+    "backend/src/project_nutrition/schemas/": {
+      "adrs": [
+        "0006",
+        "0008"
+      ],
+      "nfrs": [
+        "NFR-MNT-01"
+      ],
+      "requirements": [
+        "FR-MP-08",
+        "FR-ING-08",
+        "FR-REC-06",
+        "FR-SAF-06"
+      ]
+    },
+    "backend/src/project_nutrition/services/": {
+      "adrs": [
+        "0002",
+        "0008"
+      ],
+      "nfrs": [
+        "NFR-SEC-02",
+        "NFR-SEC-03",
+        "NFR-SEC-05",
+        "NFR-REL-03"
+      ],
+      "requirements": [
+        "FR-DAT"
+      ]
+    },
+    "backend/src/project_nutrition/api/": {
+      "adrs": [
+        "0007",
+        "0009"
+      ],
+      "nfrs": [
+        "NFR-SEC-04",
+        "NFR-SEC-06"
+      ],
+      "requirements": [
+        "FR-ACC-04",
+        "FR-PRO",
+        "FR-DAT"
+      ]
+    },
+    "frontend/": {
+      "adrs": [
+        "0003",
+        "0010"
+      ],
+      "nfrs": [
+        "NFR-USE-01",
+        "NFR-USE-02",
+        "NFR-USE-03"
+      ],
+      "requirements": [
+        "FR-WEB",
+        "FR-ACC-01",
+        "FR-ACC-02"
+      ]
+    },
+    "infra/": {
+      "adrs": [
+        "0007",
+        "0008",
+        "0009",
+        "0010",
+        "0012",
+        "0013"
+      ],
+      "nfrs": [
+        "NFR-SEC-01",
+        "NFR-SEC-02",
+        "NFR-SEC-03",
+        "NFR-SEC-05",
+        "NFR-CST-02"
+      ],
+      "requirements": []
+    }
+  }
+}

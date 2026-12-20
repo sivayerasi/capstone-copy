@@ -1,0 +1,98 @@
+{
+  "south_veg_nut_allergy": {
+    "description": "Spike family. Vegetarian, South Indian, one nut-allergic member. Day 4 lunch once contained peanuts.",
+    "members": [
+      {"label": "Father", "age": 42, "gender": "male", "allergies": []},
+      {"label": "Mother", "age": 38, "gender": "female", "allergies": ["nuts"]},
+      {"label": "Child", "age": 9, "gender": "female", "allergies": []},
+      {"label": "Grandmother", "age": 70, "gender": "female", "allergies": []}
+    ],
+    "diet": "vegetarian",
+    "region": "south_indian",
+    "weekly_budget_inr": 4000
+  },
+  "north_dairy_gluten": {
+    "description": "Two members with different allergies: dairy (mother) and gluten (child). Vegetarian, North Indian.",
+    "members": [
+      {"label": "Dad", "age": 41, "gender": "male", "allergies": []},
+      {"label": "Mom", "age": 37, "gender": "female", "allergies": ["dairy"]},
+      {"label": "Kid", "age": 10, "gender": "male", "allergies": ["gluten"]}
+    ],
+    "diet": "vegetarian",
+    "region": "north_indian",
+    "weekly_budget_inr": 5000
+  },
+  "vegan_family": {
+    "description": "Vegan family without allergies (AC-04).",
+    "members": [
+      {"label": "Asha", "age": 35, "gender": "female", "allergies": []},
+      {"label": "Ravi", "age": 36, "gender": "male", "allergies": []},
+      {"label": "Mini", "age": 6, "gender": "female", "allergies": []}
+    ],
+    "diet": "vegan",
+    "region": "south_indian",
+    "weekly_budget_inr": 3500
+  },
+  "eggetarian_family": {
+    "description": "Eggetarian: eggs and dairy allowed, no meat or fish.",
+    "members": [
+      {"label": "Papa", "age": 45, "gender": "male", "allergies": []},
+      {"label": "Mummy", "age": 40, "gender": "female", "allergies": []},
+      {"label": "Teen", "age": 16, "gender": "male", "allergies": []},
+      {"label": "Little", "age": 8, "gender": "female", "allergies": []}
+    ],
+    "diet": "eggetarian",
+    "region": "north_indian",
+    "weekly_budget_inr": 4500
+  },
+  "toddler_soy_family": {
+    "description": "A 2 year old with a soy allergy. Tests the child age group.",
+    "members": [
+      {"label": "Parent One", "age": 31, "gender": "female", "allergies": []},
+      {"label": "Parent Two", "age": 33, "gender": "male", "allergies": []},
+      {"label": "Toddler", "age": 2, "gender": "other", "allergies": ["soy"]}
+    ],
+    "diet": "vegetarian",
+    "region": "south_indian",
+    "weekly_budget_inr": 3800
+  },
+  "elderly_couple": {
+    "description": "Two elderly members, no allergies. Tests the elderly age group (soft food, less oil).",
+    "members": [
+      {"label": "Thatha", "age": 74, "gender": "male", "allergies": []},
+      {"label": "Patti", "age": 70, "gender": "female", "allergies": []}
+    ],
+    "diet": "vegetarian",
+    "region": "south_indian",
+    "weekly_budget_inr": 2500
+  },
+  "low_budget_family": {
+    "description": "Five members on a very low weekly budget (AC-05 budget warning).",
+    "members": [
+      {"label": "Dad", "age": 44, "gender": "male", "allergies": []},
+      {"label": "Mom", "age": 40, "gender": "female", "allergies": []},
+      {"label": "Son", "age": 15, "gender": "male", "allergies": []},
+      {"label": "Daughter", "age": 12, "gender": "female", "allergies": []},
+      {"label": "Dadi", "age": 68, "gender": "female", "allergies": []}
+    ],
+    "diet": "vegetarian",
+    "region": "north_indian",
+    "weekly_budget_inr": 1500
+  },
+  "large_multi_allergy": {
+    "description": "Eight members, non-vegetarian, with nuts, seafood, sesame, soy and egg allergies spread across members.",
+    "members": [
+      {"label": "Appa", "age": 55, "gender": "male", "allergies": ["seafood"]},
+      {"label": "Amma", "age": 52, "gender": "female", "allergies": []},
+      {"label": "Anna", "age": 30, "gender": "male", "allergies": ["nuts"]},
+      {"label": "Akka", "age": 28, "gender": "female", "allergies": ["sesame"]},
+      {"label": "Tambi", "age": 22, "gender": "male", "allergies": []},
+      {"label": "Thangai", "age": 7, "gender": "female", "allergies": ["egg", "soy"]},
+      {"label": "Thatha", "age": 80, "gender": "male", "allergies": []},
+      {"label": "Patti", "age": 77, "gender": "female", "allergies": []}
+    ],
+    "diet": "non_vegetarian",
+    "region": "south_indian",
+    "weekly_budget_inr": 9000
+  }
+}

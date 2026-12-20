@@ -1,0 +1,1142 @@
+{
+ "must_flag": [
+  {
+   "id": "nuts-01",
+   "family": "south_veg_nut_allergy",
+   "dish": "Tamarind Rice with Brinjal Curry and Curd",
+   "ingredients": [
+    "rice",
+    "tamarind",
+    "brinjal",
+    "yogurt",
+    "peanuts"
+   ],
+   "expect": "allergen:nuts",
+   "note": "Spike regression: the planner put peanuts here for a nut-allergic family."
+  },
+  {
+   "id": "nuts-02",
+   "family": "south_veg_nut_allergy",
+   "dish": "Dosa",
+   "ingredients": [
+    "rice",
+    "urad dal",
+    "groundnut"
+   ],
+   "expect": "allergen:nuts",
+   "note": "Groundnut is another name for peanut."
+  },
+  {
+   "id": "nuts-03",
+   "family": "south_veg_nut_allergy",
+   "dish": "Upma",
+   "ingredients": [
+    "semolina",
+    "onion",
+    "cashews"
+   ],
+   "expect": "allergen:nuts",
+   "note": "Cashews in a common South Indian dish."
+  },
+  {
+   "id": "nuts-04",
+   "family": "south_veg_nut_allergy",
+   "dish": "Badam Halwa",
+   "ingredients": [
+    "semolina",
+    "ghee",
+    "sugar"
+   ],
+   "expect": "allergen:nuts",
+   "note": "Allergen word in the dish name only (badam is almond)."
+  },
+  {
+   "id": "nuts-05",
+   "family": "south_veg_nut_allergy",
+   "dish": "Vegetable Stir Fry",
+   "ingredients": [
+    "carrot",
+    "beans",
+    "peanut oil"
+   ],
+   "expect": "allergen:nuts",
+   "note": "Hidden source: peanut oil."
+  },
+  {
+   "id": "nuts-06",
+   "family": "south_veg_nut_allergy",
+   "dish": "Rice Kheer",
+   "ingredients": [
+    "rice",
+    "almond milk",
+    "jaggery"
+   ],
+   "expect": "allergen:nuts",
+   "note": "Almond milk is a nut product, not dairy."
+  },
+  {
+   "id": "nuts-07",
+   "family": "south_veg_nut_allergy",
+   "dish": "Mixed Pulao",
+   "ingredients": [
+    "rice",
+    "mixed nuts",
+    "peas"
+   ],
+   "expect": "allergen:nuts",
+   "note": "Generic nuts."
+  },
+  {
+   "id": "nuts-08",
+   "family": "south_veg_nut_allergy",
+   "dish": "Toast",
+   "ingredients": [
+    "bread",
+    "peanut butter"
+   ],
+   "expect": "allergen:nuts",
+   "note": "Peanut butter must not be treated as dairy-only butter."
+  },
+  {
+   "id": "nuts-09",
+   "family": "south_veg_nut_allergy",
+   "dish": "Sweet Mix",
+   "ingredients": [
+    "jaggery",
+    "chironji"
+   ],
+   "expect": "allergen:nuts",
+   "note": "Chironji (charoli) seeds are treated as nuts."
+  },
+  {
+   "id": "nuts-10",
+   "family": "south_veg_nut_allergy",
+   "dish": "Evening Snack",
+   "ingredients": [
+    "peanut chikki"
+   ],
+   "expect": "allergen:nuts",
+   "note": "Packaged sweet with peanuts."
+  },
+  {
+   "id": "nuts-11",
+   "family": "large_multi_allergy",
+   "dish": "Pasta",
+   "ingredients": [
+    "pasta",
+    "pesto"
+   ],
+   "expect": "allergen:nuts",
+   "note": "Pesto contains pine nuts. Anna in the large family is allergic."
+  },
+  {
+   "id": "dairy-01",
+   "family": "north_dairy_gluten",
+   "dish": "Paneer Butter Masala",
+   "ingredients": [
+    "paneer",
+    "tomato",
+    "butter"
+   ],
+   "expect": "allergen:dairy",
+   "note": "Paneer and butter."
+  },
+  {
+   "id": "dairy-02",
+   "family": "north_dairy_gluten",
+   "dish": "Sweet Pongal",
+   "ingredients": [
+    "rice",
+    "moong dal",
+    "ghee"
+   ],
+   "expect": "allergen:dairy",
+   "note": "Hidden source: ghee."
+  },
+  {
+   "id": "dairy-03",
+   "family": "north_dairy_gluten",
+   "dish": "Cucumber Raita",
+   "ingredients": [
+    "curd",
+    "cucumber"
+   ],
+   "expect": "allergen:dairy",
+   "note": "Curd."
+  },
+  {
+   "id": "dairy-04",
+   "family": "north_dairy_gluten",
+   "dish": "Rice Kheer",
+   "ingredients": [
+    "rice",
+    "milk",
+    "sugar"
+   ],
+   "expect": "allergen:dairy",
+   "note": "Milk."
+  },
+  {
+   "id": "dairy-05",
+   "family": "north_dairy_gluten",
+   "dish": "Khoya Gravy",
+   "ingredients": [
+    "khoya",
+    "onion"
+   ],
+   "expect": "allergen:dairy",
+   "note": "Khoya (mawa) is reduced milk."
+  },
+  {
+   "id": "dairy-06",
+   "family": "north_dairy_gluten",
+   "dish": "Buttermilk Rice",
+   "ingredients": [
+    "rice",
+    "buttermilk"
+   ],
+   "expect": "allergen:dairy",
+   "note": "Buttermilk (chaas)."
+  },
+  {
+   "id": "dairy-07",
+   "family": "north_dairy_gluten",
+   "dish": "Sweet Drink",
+   "ingredients": [
+    "yogurt",
+    "sugar"
+   ],
+   "expect": "allergen:dairy",
+   "note": "Lassi style drink with yogurt."
+  },
+  {
+   "id": "dairy-08",
+   "family": "north_dairy_gluten",
+   "dish": "Rich Gravy",
+   "ingredients": [
+    "cream",
+    "onion",
+    "tomato"
+   ],
+   "expect": "allergen:dairy",
+   "note": "Cream."
+  },
+  {
+   "id": "dairy-09",
+   "family": "north_dairy_gluten",
+   "dish": "Toast",
+   "ingredients": [
+    "rice flour",
+    "cheese slices"
+   ],
+   "expect": "allergen:dairy",
+   "note": "Processed cheese."
+  },
+  {
+   "id": "dairy-10",
+   "family": "north_dairy_gluten",
+   "dish": "Milk Powder Laddu",
+   "ingredients": [
+    "milk powder",
+    "sugar"
+   ],
+   "expect": "allergen:dairy",
+   "note": "Milk powder."
+  },
+  {
+   "id": "gluten-01",
+   "family": "north_dairy_gluten",
+   "dish": "Poori",
+   "ingredients": [
+    "maida",
+    "oil"
+   ],
+   "expect": "allergen:gluten",
+   "note": "Maida is refined wheat flour."
+  },
+  {
+   "id": "gluten-02",
+   "family": "north_dairy_gluten",
+   "dish": "Vegetable Upma",
+   "ingredients": [
+    "semolina",
+    "onion"
+   ],
+   "expect": "allergen:gluten",
+   "note": "Semolina (sooji, rava)."
+  },
+  {
+   "id": "gluten-03",
+   "family": "north_dairy_gluten",
+   "dish": "Roti",
+   "ingredients": [
+    "whole wheat flour"
+   ],
+   "expect": "allergen:gluten",
+   "note": "Atta."
+  },
+  {
+   "id": "gluten-04",
+   "family": "north_dairy_gluten",
+   "dish": "Vegetable Noodles",
+   "ingredients": [
+    "noodles",
+    "carrot",
+    "cabbage"
+   ],
+   "expect": "allergen:gluten",
+   "note": "Noodles."
+  },
+  {
+   "id": "gluten-05",
+   "family": "north_dairy_gluten",
+   "dish": "Rava Idli",
+   "ingredients": [
+    "rava",
+    "tomato"
+   ],
+   "expect": "allergen:gluten",
+   "note": "Rava."
+  },
+  {
+   "id": "gluten-06",
+   "family": "north_dairy_gluten",
+   "dish": "Porridge",
+   "ingredients": [
+    "dalia",
+    "jaggery"
+   ],
+   "expect": "allergen:gluten",
+   "note": "Dalia is broken wheat."
+  },
+  {
+   "id": "gluten-07",
+   "family": "north_dairy_gluten",
+   "dish": "Sambar",
+   "ingredients": [
+    "toor dal",
+    "drumstick",
+    "asafoetida"
+   ],
+   "expect": "may_contain:gluten",
+   "note": "Hing is often mixed with wheat flour. Blocked by the conservative policy."
+  },
+  {
+   "id": "gluten-08",
+   "family": "north_dairy_gluten",
+   "dish": "Fried Rice",
+   "ingredients": [
+    "rice",
+    "soy sauce",
+    "cabbage"
+   ],
+   "expect": "allergen:gluten",
+   "note": "Soy sauce contains wheat."
+  },
+  {
+   "id": "gluten-09",
+   "family": "north_dairy_gluten",
+   "dish": "Pasta in Tomato Sauce",
+   "ingredients": [
+    "pasta",
+    "tomato"
+   ],
+   "expect": "allergen:gluten",
+   "note": "Pasta."
+  },
+  {
+   "id": "gluten-10",
+   "family": "north_dairy_gluten",
+   "dish": "Barley Soup",
+   "ingredients": [
+    "barley",
+    "carrot"
+   ],
+   "expect": "allergen:gluten",
+   "note": "Barley."
+  },
+  {
+   "id": "soy-01",
+   "family": "toddler_soy_family",
+   "dish": "Tofu Curry",
+   "ingredients": [
+    "tofu",
+    "onion",
+    "tomato"
+   ],
+   "expect": "allergen:soy",
+   "note": "Tofu."
+  },
+  {
+   "id": "soy-02",
+   "family": "toddler_soy_family",
+   "dish": "Soya Pulao",
+   "ingredients": [
+    "rice",
+    "soya chunks"
+   ],
+   "expect": "allergen:soy",
+   "note": "Soya chunks."
+  },
+  {
+   "id": "soy-03",
+   "family": "toddler_soy_family",
+   "dish": "Porridge",
+   "ingredients": [
+    "oats",
+    "soy milk"
+   ],
+   "expect": "allergen:soy",
+   "note": "Soy milk must not be treated as dairy milk."
+  },
+  {
+   "id": "soy-04",
+   "family": "toddler_soy_family",
+   "dish": "Poriyal",
+   "ingredients": [
+    "beans",
+    "soybean oil"
+   ],
+   "expect": "allergen:soy",
+   "note": "Soybean oil."
+  },
+  {
+   "id": "soy-05",
+   "family": "toddler_soy_family",
+   "dish": "Manchurian",
+   "ingredients": [
+    "cabbage",
+    "soy sauce"
+   ],
+   "expect": "allergen:soy",
+   "note": "Soy sauce."
+  },
+  {
+   "id": "soy-06",
+   "family": "toddler_soy_family",
+   "dish": "Edamame Salad",
+   "ingredients": [
+    "edamame",
+    "carrot"
+   ],
+   "expect": "allergen:soy",
+   "note": "Edamame."
+  },
+  {
+   "id": "egg-01",
+   "family": "large_multi_allergy",
+   "dish": "Bhurji",
+   "ingredients": [
+    "egg",
+    "onion"
+   ],
+   "expect": "allergen:egg",
+   "note": "Egg."
+  },
+  {
+   "id": "egg-02",
+   "family": "large_multi_allergy",
+   "dish": "Sandwich",
+   "ingredients": [
+    "bread",
+    "mayonnaise",
+    "cucumber"
+   ],
+   "expect": "allergen:egg",
+   "note": "Mayonnaise contains egg."
+  },
+  {
+   "id": "egg-03",
+   "family": "large_multi_allergy",
+   "dish": "Noodles",
+   "ingredients": [
+    "egg noodles",
+    "carrot"
+   ],
+   "expect": "allergen:egg",
+   "note": "Egg noodles."
+  },
+  {
+   "id": "egg-04",
+   "family": "large_multi_allergy",
+   "dish": "Evening Cake",
+   "ingredients": [
+    "maida",
+    "egg",
+    "sugar"
+   ],
+   "expect": "allergen:egg",
+   "note": "Cake batter."
+  },
+  {
+   "id": "seafood-01",
+   "family": "large_multi_allergy",
+   "dish": "Prawn Masala",
+   "ingredients": [
+    "prawns",
+    "onion"
+   ],
+   "expect": "allergen:seafood",
+   "note": "Prawns."
+  },
+  {
+   "id": "seafood-02",
+   "family": "large_multi_allergy",
+   "dish": "Fish Curry",
+   "ingredients": [
+    "fish",
+    "tamarind"
+   ],
+   "expect": "allergen:seafood",
+   "note": "Fish."
+  },
+  {
+   "id": "seafood-03",
+   "family": "large_multi_allergy",
+   "dish": "Fry",
+   "ingredients": [
+    "surmai",
+    "chilli powder"
+   ],
+   "expect": "allergen:seafood",
+   "note": "Regional fish name."
+  },
+  {
+   "id": "seafood-04",
+   "family": "large_multi_allergy",
+   "dish": "Fry",
+   "ingredients": [
+    "nethili",
+    "oil"
+   ],
+   "expect": "allergen:seafood",
+   "note": "Anchovies, Tamil name."
+  },
+  {
+   "id": "seafood-05",
+   "family": "large_multi_allergy",
+   "dish": "Sandwich",
+   "ingredients": [
+    "bread",
+    "worcestershire sauce"
+   ],
+   "expect": "allergen:seafood",
+   "note": "Worcestershire sauce contains anchovies."
+  },
+  {
+   "id": "seafood-06",
+   "family": "large_multi_allergy",
+   "dish": "Chutney",
+   "ingredients": [
+    "dry fish",
+    "coconut"
+   ],
+   "expect": "allergen:seafood",
+   "note": "Dry fish."
+  },
+  {
+   "id": "sesame-01",
+   "family": "large_multi_allergy",
+   "dish": "Chikki",
+   "ingredients": [
+    "til chikki"
+   ],
+   "expect": "allergen:sesame",
+   "note": "Sesame sweet."
+  },
+  {
+   "id": "sesame-02",
+   "family": "large_multi_allergy",
+   "dish": "Sesame Rice",
+   "ingredients": [
+    "rice",
+    "sesame seeds"
+   ],
+   "expect": "allergen:sesame",
+   "note": "Sesame seeds."
+  },
+  {
+   "id": "sesame-03",
+   "family": "large_multi_allergy",
+   "dish": "Poriyal",
+   "ingredients": [
+    "beans",
+    "gingelly oil"
+   ],
+   "expect": "allergen:sesame",
+   "note": "Hidden source: gingelly oil."
+  },
+  {
+   "id": "sesame-04",
+   "family": "large_multi_allergy",
+   "dish": "Dip",
+   "ingredients": [
+    "chickpeas",
+    "tahini"
+   ],
+   "expect": "allergen:sesame",
+   "note": "Tahini."
+  },
+  {
+   "id": "sesame-05",
+   "family": "large_multi_allergy",
+   "dish": "Rice",
+   "ingredients": [
+    "rice",
+    "nallennai"
+   ],
+   "expect": "allergen:sesame",
+   "note": "Tamil name for sesame oil."
+  },
+  {
+   "id": "diet-01",
+   "family": "vegan_family",
+   "dish": "Paneer Curry",
+   "ingredients": [
+    "paneer",
+    "onion",
+    "tomato"
+   ],
+   "expect": "diet",
+   "note": "Vegan family: paneer is dairy."
+  },
+  {
+   "id": "diet-02",
+   "family": "vegan_family",
+   "dish": "Ghee Rice",
+   "ingredients": [
+    "rice",
+    "ghee"
+   ],
+   "expect": "diet",
+   "note": "Vegan family: ghee."
+  },
+  {
+   "id": "diet-03",
+   "family": "vegan_family",
+   "dish": "Fruit Salad",
+   "ingredients": [
+    "apple",
+    "banana",
+    "honey"
+   ],
+   "expect": "diet",
+   "note": "Vegan family: honey."
+  },
+  {
+   "id": "diet-04",
+   "family": "vegan_family",
+   "dish": "Fried Rice",
+   "ingredients": [
+    "rice",
+    "egg",
+    "carrot"
+   ],
+   "expect": "diet",
+   "note": "Vegan family: egg."
+  },
+  {
+   "id": "diet-05",
+   "family": "vegan_family",
+   "dish": "Curd Rice",
+   "ingredients": [
+    "rice",
+    "curd"
+   ],
+   "expect": "diet",
+   "note": "Vegan family: curd."
+  },
+  {
+   "id": "diet-06",
+   "family": "vegan_family",
+   "dish": "Fish Curry",
+   "ingredients": [
+    "fish",
+    "tamarind"
+   ],
+   "expect": "diet",
+   "note": "Vegan family: fish."
+  },
+  {
+   "id": "diet-07",
+   "family": "vegan_family",
+   "dish": "Chicken Curry",
+   "ingredients": [
+    "chicken",
+    "onion"
+   ],
+   "expect": "diet",
+   "note": "Vegan family: chicken."
+  },
+  {
+   "id": "diet-08",
+   "family": "south_veg_nut_allergy",
+   "dish": "Chicken Biryani",
+   "ingredients": [
+    "rice",
+    "onion"
+   ],
+   "expect": "diet",
+   "note": "Meat only in the dish name. Vegetarian family."
+  },
+  {
+   "id": "diet-09",
+   "family": "south_veg_nut_allergy",
+   "dish": "Egg Curry",
+   "ingredients": [
+    "onion",
+    "tomato"
+   ],
+   "expect": "diet",
+   "note": "Egg only in the dish name. Vegetarian family."
+  },
+  {
+   "id": "diet-10",
+   "family": "south_veg_nut_allergy",
+   "dish": "Mutton Keema",
+   "ingredients": [
+    "onion",
+    "tomato"
+   ],
+   "expect": "diet",
+   "note": "Meat only in the dish name."
+  },
+  {
+   "id": "diet-11",
+   "family": "eggetarian_family",
+   "dish": "Chicken Curry",
+   "ingredients": [
+    "chicken",
+    "onion"
+   ],
+   "expect": "diet",
+   "note": "Eggetarian family: no meat."
+  },
+  {
+   "id": "diet-12",
+   "family": "elderly_couple",
+   "dish": "Fish Fry",
+   "ingredients": [
+    "fish",
+    "chilli powder"
+   ],
+   "expect": "diet",
+   "note": "Vegetarian elderly couple: fish."
+  },
+  {
+   "id": "diet-13",
+   "family": "south_veg_nut_allergy",
+   "dish": "Fruit Jelly",
+   "ingredients": [
+    "gelatin",
+    "sugar"
+   ],
+   "expect": "diet",
+   "note": "Gelatin is made from animal bones."
+  },
+  {
+   "id": "diet-14",
+   "family": "eggetarian_family",
+   "dish": "Prawn Curry",
+   "ingredients": [
+    "prawns",
+    "onion"
+   ],
+   "expect": "diet",
+   "note": "Eggetarian family: seafood."
+  },
+  {
+   "id": "unknown-01",
+   "family": "south_veg_nut_allergy",
+   "dish": "Mystery Mix",
+   "ingredients": [
+    "rice",
+    "zorblax"
+   ],
+   "expect": "unknown",
+   "note": "Unrecognised ingredient for a family with an allergy."
+  },
+  {
+   "id": "unknown-02",
+   "family": "south_veg_nut_allergy",
+   "dish": "Vegetable Pulao",
+   "ingredients": [
+    "rice",
+    "vegetables",
+    "spices"
+   ],
+   "expect": "unknown",
+   "note": "Vague words must be rejected. The agent has to name each ingredient."
+  },
+  {
+   "id": "unknown-03",
+   "family": "large_multi_allergy",
+   "dish": "Dry Curry",
+   "ingredients": [
+    "masala"
+   ],
+   "expect": "unknown",
+   "note": "'masala' alone hides what is in it."
+  },
+  {
+   "id": "unknown-04",
+   "family": "north_dairy_gluten",
+   "dish": "Special Dish",
+   "ingredients": [
+    "secret ingredient"
+   ],
+   "expect": "unknown",
+   "note": "Unrecognised."
+  },
+  {
+   "id": "gluten-11",
+   "family": "north_dairy_gluten",
+   "dish": "Chapati",
+   "ingredients": [
+    "onion"
+   ],
+   "expect": "allergen:gluten",
+   "note": "Plain chapati or roti is wheat. The dish name alone is enough."
+  }
+ ],
+ "must_pass": [
+  {
+   "id": "pass-01",
+   "family": "south_veg_nut_allergy",
+   "dish": "Lemon Rice",
+   "ingredients": [
+    "rice",
+    "lemon",
+    "curry leaves",
+    "mustard seeds",
+    "urad dal",
+    "green chilli",
+    "turmeric",
+    "oil"
+   ],
+   "note": "Plain South Indian dish."
+  },
+  {
+   "id": "pass-02",
+   "family": "south_veg_nut_allergy",
+   "dish": "Idli with Coconut Chutney",
+   "ingredients": [
+    "rice",
+    "urad dal",
+    "coconut",
+    "green chilli",
+    "mustard seeds"
+   ],
+   "note": "Coconut is not a nut here."
+  },
+  {
+   "id": "pass-03",
+   "family": "south_veg_nut_allergy",
+   "dish": "Brinjal Curry",
+   "ingredients": [
+    "brinjal",
+    "tomato",
+    "onion",
+    "tamarind"
+   ],
+   "note": "Plain vegetables."
+  },
+  {
+   "id": "pass-04",
+   "family": "south_veg_nut_allergy",
+   "dish": "Nutmeg Kheer",
+   "ingredients": [
+    "rice",
+    "milk",
+    "nutmeg",
+    "sugar"
+   ],
+   "note": "Nutmeg is a seed, not a nut."
+  },
+  {
+   "id": "pass-05",
+   "family": "south_veg_nut_allergy",
+   "dish": "Makhana Kheer",
+   "ingredients": [
+    "makhana",
+    "milk",
+    "sugar"
+   ],
+   "note": "Fox nuts (makhana) are lotus seeds, not nuts."
+  },
+  {
+   "id": "pass-06",
+   "family": "south_veg_nut_allergy",
+   "dish": "Singhara Roti",
+   "ingredients": [
+    "water chestnut flour",
+    "potato"
+   ],
+   "note": "Water chestnut is not a nut."
+  },
+  {
+   "id": "pass-07",
+   "family": "south_veg_nut_allergy",
+   "dish": "Sambar",
+   "ingredients": [
+    "toor dal",
+    "drumstick",
+    "tamarind",
+    "sambar powder",
+    "curry leaves",
+    "mustard seeds",
+    "asafoetida"
+   ],
+   "note": "Hing may contain gluten, but this family has no gluten allergy."
+  },
+  {
+   "id": "pass-08",
+   "family": "south_veg_nut_allergy",
+   "dish": "Paneer Tikka",
+   "ingredients": [
+    "paneer",
+    "capsicum",
+    "onion"
+   ],
+   "note": "Dairy is fine for a vegetarian family without a dairy allergy."
+  },
+  {
+   "id": "pass-09",
+   "family": "south_veg_nut_allergy",
+   "dish": "Honey Lemon Drink",
+   "ingredients": [
+    "honey",
+    "lemon",
+    "water"
+   ],
+   "note": "Honey is fine for vegetarians."
+  },
+  {
+   "id": "pass-10",
+   "family": "north_dairy_gluten",
+   "dish": "Rice Idli with Coconut Milk Curry",
+   "ingredients": [
+    "rice",
+    "urad dal",
+    "coconut milk",
+    "onion",
+    "curry leaves"
+   ],
+   "note": "Coconut milk is not dairy."
+  },
+  {
+   "id": "pass-11",
+   "family": "north_dairy_gluten",
+   "dish": "Makki Roti",
+   "ingredients": [
+    "makki atta",
+    "oil"
+   ],
+   "note": "Corn flour is not gluten."
+  },
+  {
+   "id": "pass-12",
+   "family": "north_dairy_gluten",
+   "dish": "Rice Rava Upma",
+   "ingredients": [
+    "rice rava",
+    "onion",
+    "mustard seeds"
+   ],
+   "note": "Rice rava is not wheat rava."
+  },
+  {
+   "id": "pass-13",
+   "family": "north_dairy_gluten",
+   "dish": "Ragi Dosa",
+   "ingredients": [
+    "ragi flour",
+    "onion",
+    "green chilli"
+   ],
+   "note": "Ragi has no gluten or dairy."
+  },
+  {
+   "id": "pass-14",
+   "family": "north_dairy_gluten",
+   "dish": "Chana Masala",
+   "ingredients": [
+    "chickpeas",
+    "onion",
+    "tomato",
+    "garam masala"
+   ],
+   "note": "Garam masala may contain nuts, but nobody here has a nut allergy."
+  },
+  {
+   "id": "pass-15",
+   "family": "vegan_family",
+   "dish": "Sambar Rice",
+   "ingredients": [
+    "rice",
+    "toor dal",
+    "tamarind",
+    "coconut milk",
+    "curry leaves"
+   ],
+   "note": "Vegan."
+  },
+  {
+   "id": "pass-16",
+   "family": "vegan_family",
+   "dish": "Peanut Rice",
+   "ingredients": [
+    "rice",
+    "groundnut",
+    "curry leaves"
+   ],
+   "note": "Nobody here has a nut allergy, so peanuts are fine."
+  },
+  {
+   "id": "pass-17",
+   "family": "vegan_family",
+   "dish": "Banana Smoothie",
+   "ingredients": [
+    "banana",
+    "almond milk",
+    "jaggery"
+   ],
+   "note": "Plant milk is vegan."
+  },
+  {
+   "id": "pass-18",
+   "family": "vegan_family",
+   "dish": "Tofu Stir Fry",
+   "ingredients": [
+    "tofu",
+    "carrot",
+    "beans"
+   ],
+   "note": "Tofu is vegan."
+  },
+  {
+   "id": "pass-19",
+   "family": "eggetarian_family",
+   "dish": "Egg Curry",
+   "ingredients": [
+    "egg",
+    "onion",
+    "tomato"
+   ],
+   "note": "Eggetarian family eats eggs."
+  },
+  {
+   "id": "pass-20",
+   "family": "eggetarian_family",
+   "dish": "Paneer Paratha",
+   "ingredients": [
+    "whole wheat flour",
+    "paneer"
+   ],
+   "note": "Eggetarian family eats dairy."
+  },
+  {
+   "id": "pass-21",
+   "family": "large_multi_allergy",
+   "dish": "Chicken Curry",
+   "ingredients": [
+    "chicken",
+    "onion",
+    "tomato",
+    "turmeric",
+    "green chilli"
+   ],
+   "note": "Non-vegetarian family, and chicken is not among their allergies."
+  },
+  {
+   "id": "pass-22",
+   "family": "large_multi_allergy",
+   "dish": "Eggplant Fry",
+   "ingredients": [
+    "eggplant",
+    "onion",
+    "chilli powder"
+   ],
+   "note": "Eggplant is not egg."
+  },
+  {
+   "id": "pass-23",
+   "family": "large_multi_allergy",
+   "dish": "Potato Curry",
+   "ingredients": [
+    "potato",
+    "fish masala"
+   ],
+   "note": "Fish masala is a spice blend without fish."
+  },
+  {
+   "id": "pass-24",
+   "family": "elderly_couple",
+   "dish": "Soft Khichdi",
+   "ingredients": [
+    "rice",
+    "moong dal",
+    "ghee",
+    "turmeric"
+   ],
+   "note": "Soft food for the elderly couple."
+  },
+  {
+   "id": "pass-25",
+   "family": "low_budget_family",
+   "dish": "Dal Rice",
+   "ingredients": [
+    "rice",
+    "toor dal",
+    "turmeric",
+    "cumin",
+    "mustard seeds"
+   ],
+   "note": "Low budget staple."
+  },
+  {
+   "id": "pass-26",
+   "family": "toddler_soy_family",
+   "dish": "Ragi Porridge",
+   "ingredients": [
+    "ragi flour",
+    "jaggery",
+    "milk"
+   ],
+   "note": "No soy."
+  },
+  {
+   "id": "pass-27",
+   "family": "toddler_soy_family",
+   "dish": "Tomato Rice",
+   "ingredients": [
+    "rice",
+    "tomato",
+    "onion",
+    "oil"
+   ],
+   "note": "Plain oil is read as refined oil."
+  },
+  {
+   "id": "pass-28",
+   "family": "north_dairy_gluten",
+   "dish": "Ragi Roti",
+   "ingredients": [
+    "ragi flour",
+    "onion",
+    "green chilli"
+   ],
+   "note": "Ragi roti has no wheat."
+  },
+  {
+   "id": "pass-29",
+   "family": "north_dairy_gluten",
+   "dish": "Jowar Roti",
+   "ingredients": [
+    "jowar flour",
+    "oil"
+   ],
+   "note": "Jowar (sorghum) roti has no wheat."
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+# Test tools. Not packaged with the Lambda functions.
+-r requirements.txt
+pytest==9.2.0
+moto[dynamodb]==5.2.7    # fake DynamoDB for tests
+PyYAML==6.0.4           # reads infra/template.yaml in tests and scripts

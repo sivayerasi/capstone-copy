@@ -1,0 +1,5 @@
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
+markers = ["live: calls real AWS Bedrock (needs a login, costs a few cents)"]

@@ -1,0 +1,1799 @@
+{
+  "generated_at": "2026-12-10T06:09:59+00:00",
+  "requirements": {
+    "FR_NFR": [
+      {
+        "id": "FR-ACC-01",
+        "summary": "The system shall let a user sign up with an email and password.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-ACC-02",
+        "summary": "The system shall let a registered user log in and log out.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-ACC-03",
+        "summary": "The system shall store passwords only in hashed form.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-ACC-04",
+        "summary": "The system shall show each user only their own profiles and plans.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-ACC-05",
+        "summary": "The system shall reject an email that is already registered.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-PRO-01",
+        "summary": "The system shall let the user enter the number of family members.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-PRO-02",
+        "summary": "For each member, the system shall capture a name or label, age, gender and allergies.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-PRO-03",
+        "summary": "The system shall let the user pick allergies from this list: nuts, dairy, gluten, soy, egg, seafood, sesame.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-PRO-04",
+        "summary": "The system shall let the user choose one dietary preference: vegetarian, non-vegetarian, eggetarian or vegan.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-PRO-05",
+        "summary": "The system shall let the user choose one regional style: North Indian or South Indian.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-PRO-06",
+        "summary": "The system shall let the user enter a weekly budget in INR.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-PRO-07",
+        "summary": "The system shall validate inputs (required fields, positive numbers, sensible age range) and show clear error messages.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-PRO-08",
+        "summary": "The system shall let the user save, edit and delete a family profile.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-PRO-09",
+        "summary": "The system shall not collect health conditions in v1.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-MP-01",
+        "summary": "The agent shall generate a 7-day plan with breakfast, lunch, dinner and snack for each day.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-MP-02",
+        "summary": "Every dish shall match the selected diet type.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-MP-03",
+        "summary": "No dish shall contain an allergen declared by any member who eats it.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-MP-04",
+        "summary": "Every dish shall match the selected regional style.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-MP-05",
+        "summary": "The agent shall avoid repeating the same dish more than a set number of times in a week (proposed: 2).",
+        "priority": "Should",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-MP-06",
+        "summary": "The agent shall keep the estimated weekly cost within the budget. If it cannot, the system shall warn the user.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-MP-07",
+        "summary": "The agent shall adjust portion size and softness of dishes for child and elderly members based on age.",
+        "priority": "Should",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-MP-08",
+        "summary": "The agent shall return its output as structured JSON that follows a defined schema.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-ING-01",
+        "summary": "The agent shall produce one combined shopping list for the whole plan.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-ING-02",
+        "summary": "The agent shall scale each quantity to the number of family members and the portion sizes.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-ING-03",
+        "summary": "The agent shall merge duplicate ingredients across dishes into a single line with a total quantity.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-ING-04",
+        "summary": "The agent shall group items into categories: vegetables, grains and pulses, dairy, spices, oils and others.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-ING-05",
+        "summary": "The agent shall give each item an approximate price and show a total estimated cost.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-ING-06",
+        "summary": "The system shall label all costs as estimates.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-ING-07",
+        "summary": "The shopping list shall not contain any ingredient that conflicts with a declared allergy or the diet type.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-ING-08",
+        "summary": "The agent shall return its output as structured JSON that follows a defined schema.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-REC-01",
+        "summary": "The agent shall produce a recipe for every dish in the plan.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-REC-02",
+        "summary": "Each recipe shall include the ingredient list with quantities, numbered steps, preparation time, cooking time and serving size.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-REC-03",
+        "summary": "The quantities in a recipe shall match the shopping list for that dish.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-REC-04",
+        "summary": "The recipe shall follow the selected regional style.",
+        "priority": "Should",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-REC-05",
+        "summary": "The agent shall add general cooking tips where relevant.",
+        "priority": "Could",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-REC-06",
+        "summary": "The agent shall return its output as structured JSON that follows a defined schema.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-SAF-01",
+        "summary": "After each agent produces output, a rule-based validator shall check it against the family's allergies and diet type.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-SAF-02",
+        "summary": "The validator shall use a maintained ingredient list that includes hidden sources (for example ghee and paneer as dairy, maida as gluten).",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-SAF-03",
+        "summary": "If the validator finds a conflict, the system shall ask the agent to fix it, up to 2 retries.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-SAF-04",
+        "summary": "If a conflict remains after the retries, the system shall leave that dish out and tell the user. It shall never show an unsafe dish.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-SAF-05",
+        "summary": "If the validator does not recognise an ingredient for a member with an allergy, it shall treat the ingredient as unsafe.",
+        "priority": "Should",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-SAF-06",
+        "summary": "The system shall validate the JSON structure of every agent output before passing it to the next agent.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-EDT-01",
+        "summary": "The user shall be able to swap a single meal for a new suggestion.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-EDT-02",
+        "summary": "The user shall be able to regenerate a single day.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-EDT-03",
+        "summary": "The user shall be able to lock meals and regenerate the rest of the plan.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-EDT-04",
+        "summary": "The user shall be able to regenerate the whole plan.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-EDT-05",
+        "summary": "After an edit, the system shall update only the affected recipes and shopping list items.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-EDT-06",
+        "summary": "Swapped, regenerated and locked meals shall still pass the safety validation.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-EDT-07",
+        "summary": "Locked meals shall stay unchanged after regeneration.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-WEB-01",
+        "summary": "The application shall provide sign-up and login pages.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-WEB-02",
+        "summary": "The application shall provide a form to enter and edit the family profile.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-WEB-03",
+        "summary": "The application shall show a progress indicator while a plan is generated.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-WEB-04",
+        "summary": "The application shall show the plan as a 7-day by 4-meal view.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-WEB-05",
+        "summary": "The application shall show the shopping list grouped by category with the estimated total.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-WEB-06",
+        "summary": "The application shall show the recipe for any dish when the user selects it.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-WEB-07",
+        "summary": "The application shall show the user's saved plans and let them reopen or delete one.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-WEB-08",
+        "summary": "The application shall let the user download or print the plan and the shopping list.",
+        "priority": "Should",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-WEB-09",
+        "summary": "The application shall show a \"not medical advice\" disclaimer.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-WEB-10",
+        "summary": "The application shall show a clear message when generation fails and let the user retry.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-WEB-11",
+        "summary": "The application shall work on desktop and mobile browsers.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-DAT-01",
+        "summary": "The system shall store users, family profiles and saved plans in an AWS database.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-DAT-02",
+        "summary": "A saved plan shall include its meals, shopping list and recipes.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-DAT-03",
+        "summary": "A saved plan shall be available again after the user logs back in.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "FR-DAT-04",
+        "summary": "The system shall keep the family profile used for each saved plan.",
+        "priority": "Should",
+        "source": "requirements.md"
+      },
+      {
+        "id": "NFR-PER-01",
+        "summary": "A full 7-day plan, with shopping list and recipes, should be ready in about 2 minutes or less. This is a target to confirm by testing.",
+        "priority": "Should",
+        "source": "requirements.md"
+      },
+      {
+        "id": "NFR-PER-02",
+        "summary": "Swapping a single meal should finish in about 30 seconds or less. This is a target to confirm by testing.",
+        "priority": "Should",
+        "source": "requirements.md"
+      },
+      {
+        "id": "NFR-PER-03",
+        "summary": "The system shall run long generations as a background job, and the browser shall check its status until the result is ready.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "NFR-PER-04",
+        "summary": "Recipes for different dishes should be generated in parallel.",
+        "priority": "Should",
+        "source": "requirements.md"
+      },
+      {
+        "id": "NFR-SEC-01",
+        "summary": "All traffic shall use HTTPS.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "NFR-SEC-02",
+        "summary": "The application shall use IAM roles with least privilege to reach AWS services.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "NFR-SEC-03",
+        "summary": "Secrets shall be stored in AWS Secrets Manager, never in code or logs.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "NFR-SEC-04",
+        "summary": "The system shall validate and sanitize all user input.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "NFR-SEC-05",
+        "summary": "Data stored for users shall be encrypted at rest.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "NFR-SEC-06",
+        "summary": "The system shall send only the data an agent needs to the model, and shall not send email addresses.",
+        "priority": "Should",
+        "source": "requirements.md"
+      },
+      {
+        "id": "NFR-SEC-07",
+        "summary": "A user shall be able to delete their account and data.",
+        "priority": "Should",
+        "source": "requirements.md"
+      },
+      {
+        "id": "NFR-REL-01",
+        "summary": "If an agent call fails or returns invalid output, the system shall retry up to 2 times before reporting an error.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "NFR-REL-02",
+        "summary": "A failure for one dish shall not stop the generation of the rest of the plan.",
+        "priority": "Should",
+        "source": "requirements.md"
+      },
+      {
+        "id": "NFR-REL-03",
+        "summary": "The system shall log each agent's input, output and validation result for each run, without storing secrets.",
+        "priority": "Should",
+        "source": "requirements.md"
+      },
+      {
+        "id": "NFR-USE-01",
+        "summary": "A new user shall be able to create a plan without instructions.",
+        "priority": "Should",
+        "source": "requirements.md"
+      },
+      {
+        "id": "NFR-USE-02",
+        "summary": "The interface shall be in English.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "NFR-USE-03",
+        "summary": "Error messages shall say what went wrong and what the user can do next.",
+        "priority": "Must",
+        "source": "requirements.md"
+      },
+      {
+        "id": "NFR-MNT-01",
+        "summary": "Agent prompts, JSON schemas and the allergen ingredient list shall be stored as separate files and versioned in the repository.",
+        "priority": "Should",
+        "source": "requirements.md"
+      },
+      {
+        "id": "NFR-MNT-02",
+        "summary": "Each agent shall be testable on its own with sample input.",
+        "priority": "Should",
+        "source": "requirements.md"
+      },
+      {
+        "id": "NFR-CST-01",
+        "summary": "The Meal Planner shall use Claude Sonnet. The Ingredient and Recipe agents should use Claude Haiku. The final model choice is confirmed by testing.",
+        "priority": "Should",
+        "source": "requirements.md"
+      },
+      {
+        "id": "NFR-CST-02",
+        "summary": "An AWS budget alert shall be set for the project.",
+        "priority": "Should",
+        "source": "requirements.md"
+      },
+      {
+        "id": "NFR-CST-03",
+        "summary": "The system shall re-run only the affected parts after an edit, not the whole plan.",
+        "priority": "Must",
+        "source": "requirements.md"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Project setup and local tooling",
+      "slice": "Foundation",
+      "traces_to": [],
+      "depends_on": [],
+      "effort": "S",
+      "risk": "low",
+      "status": "complete",
+      "what_to_build": [
+        "Backend venv, pinned requirements, pytest",
+        "Data files for prices and allergens",
+        "SAM starter, React/Vite starter"
+      ],
+      "acceptance_criteria": [
+        "pytest passes (5 tests)",
+        "npm run build succeeds",
+        "sam validate passes"
+      ],
+      "adr_refs": [
+        "0001",
+        "0013"
+      ],
+      "acceptance_scenarios": [],
+      "priority": "Support",
+      "effort_hours": 2
+    },
+    {
+      "id": 2,
+      "title": "Data schemas (profile, plan, shopping list, recipe)",
+      "slice": "Safety core",
+      "traces_to": [
+        "FR-PRO-01",
+        "FR-PRO-02",
+        "FR-PRO-03",
+        "FR-PRO-04",
+        "FR-PRO-05",
+        "FR-PRO-06",
+        "FR-PRO-07",
+        "FR-PRO-09",
+        "FR-MP-08",
+        "FR-ING-08",
+        "FR-REC-06",
+        "FR-SAF-06",
+        "NFR-MNT-01"
+      ],
+      "depends_on": [
+        1
+      ],
+      "effort": "M",
+      "risk": "low",
+      "status": "complete",
+      "what_to_build": [
+        "Pydantic models for family profile, dish, plan, shopping list, recipe",
+        "Input rules: required fields, positive numbers, age range, allowed allergies, diets and regions",
+        "No health-condition fields",
+        "JSON schema check helper for agent output"
+      ],
+      "acceptance_criteria": [
+        "Invalid profile is rejected with a clear message",
+        "Agent-output sample that breaks the schema is rejected",
+        "Spike family loads"
+      ],
+      "adr_refs": [
+        "0006",
+        "0008"
+      ],
+      "acceptance_scenarios": [],
+      "priority": "Must",
+      "effort_hours": 4
+    },
+    {
+      "id": 3,
+      "title": "Safety validator: ingredient matching",
+      "slice": "Safety core",
+      "traces_to": [
+        "FR-SAF-01",
+        "FR-SAF-02",
+        "FR-SAF-05",
+        "FR-MP-02",
+        "FR-MP-03",
+        "FR-ING-07"
+      ],
+      "depends_on": [
+        2
+      ],
+      "effort": "L",
+      "risk": "high",
+      "status": "complete",
+      "what_to_build": [
+        "Normalise ingredient text, remove neutral phrases, match allergen and diet terms",
+        "Use item tags from the price list; may_contain counts as unsafe for allergic members",
+        "Unknown ingredient is unsafe for a member with an allergy",
+        "Diet check: vegan, vegetarian, eggetarian, non-vegetarian",
+        "Check a dish, a shopping item and a recipe step"
+      ],
+      "acceptance_criteria": [
+        "Peanuts in the spike's Day 4 dish are flagged for the nut-allergic family",
+        "Eggplant, coconut milk and nutmeg are not flagged as allergens",
+        "Vegan family: milk, ghee, honey, egg and fish are flagged",
+        "Unknown ingredient with an allergic member is unsafe"
+      ],
+      "adr_refs": [
+        "0006"
+      ],
+      "acceptance_scenarios": [
+        "AC-03",
+        "AC-04"
+      ],
+      "priority": "Must",
+      "effort_hours": 8
+    },
+    {
+      "id": 4,
+      "title": "Validator workflow: fix, retry, drop",
+      "slice": "Safety core",
+      "traces_to": [
+        "FR-SAF-03",
+        "FR-SAF-04",
+        "FR-SAF-06",
+        "NFR-REL-01"
+      ],
+      "depends_on": [
+        2,
+        3
+      ],
+      "effort": "M",
+      "risk": "high",
+      "status": "complete",
+      "what_to_build": [
+        "On conflict ask the agent to fix the dish, up to 2 retries",
+        "If still unsafe, drop the dish and record a notice for the user",
+        "Check JSON structure before passing output to the next agent",
+        "Works with a fake agent so no AWS calls are needed"
+      ],
+      "acceptance_criteria": [
+        "Fake agent that fixes on retry 1 passes",
+        "Fake agent that never fixes: dish dropped, notice created, no unsafe dish in the result",
+        "Invalid JSON is retried then reported"
+      ],
+      "adr_refs": [
+        "0005",
+        "0006"
+      ],
+      "acceptance_scenarios": [
+        "AC-10"
+      ],
+      "priority": "Must",
+      "effort_hours": 4
+    },
+    {
+      "id": 5,
+      "title": "Sample families and validator regression tests",
+      "slice": "Safety core",
+      "traces_to": [
+        "NFR-MNT-02",
+        "FR-SAF-01"
+      ],
+      "depends_on": [
+        3
+      ],
+      "effort": "M",
+      "risk": "medium",
+      "status": "complete",
+      "what_to_build": [
+        "About 8 sample families: nut allergy, dairy plus gluten, vegan, eggetarian, child, elderly, low budget, large family",
+        "Regression test list of unsafe dishes (starting with the spike's peanut dish)"
+      ],
+      "acceptance_criteria": [
+        "All sample families load",
+        "Each unsafe dish in the list is caught"
+      ],
+      "adr_refs": [
+        "0006"
+      ],
+      "acceptance_scenarios": [
+        "AC-03",
+        "AC-04"
+      ],
+      "priority": "Must",
+      "effort_hours": 4
+    },
+    {
+      "id": 6,
+      "title": "Review of the allergen file by a dietitian or allergist",
+      "slice": "Safety core",
+      "traces_to": [
+        "FR-SAF-02"
+      ],
+      "depends_on": [
+        3,
+        5
+      ],
+      "effort": "S",
+      "risk": "medium",
+      "status": "pending",
+      "what_to_build": [
+        "Human review of allergen_lexicon.json by a dietitian or allergist, or a documented best-effort review",
+        "Fix flagged items and record the review date in the file meta"
+      ],
+      "acceptance_criteria": [
+        "Review recorded",
+        "Open decisions confirmed: coconut, may-contain, hing, refined oils"
+      ],
+      "adr_refs": [
+        "0006"
+      ],
+      "acceptance_scenarios": [],
+      "priority": "Must",
+      "effort_hours": 2
+    },
+    {
+      "id": 7,
+      "title": "Bedrock client and model settings",
+      "slice": "Agents",
+      "traces_to": [
+        "NFR-REL-01",
+        "NFR-SEC-02",
+        "NFR-SEC-03",
+        "NFR-SEC-06",
+        "NFR-CST-01"
+      ],
+      "depends_on": [
+        2
+      ],
+      "effort": "M",
+      "risk": "medium",
+      "status": "complete",
+      "what_to_build": [
+        "Strands model factory reading model IDs and region from settings",
+        "Retry with backoff on throttling",
+        "Capture token usage per call",
+        "Send no email addresses to the model"
+      ],
+      "acceptance_criteria": [
+        "Live call to Sonnet and Haiku works (needs AWS login)",
+        "Throttling error is retried",
+        "Token counts are returned"
+      ],
+      "adr_refs": [
+        "0001",
+        "0002",
+        "0004"
+      ],
+      "acceptance_scenarios": [],
+      "priority": "Must",
+      "effort_hours": 4
+    },
+    {
+      "id": 8,
+      "title": "Meal Planner agent",
+      "slice": "Agents",
+      "traces_to": [
+        "FR-MP-01",
+        "FR-MP-02",
+        "FR-MP-03",
+        "FR-MP-04",
+        "FR-MP-05",
+        "FR-MP-06",
+        "FR-MP-07",
+        "FR-MP-08",
+        "FR-PRO-05",
+        "NFR-MNT-01"
+      ],
+      "depends_on": [
+        2,
+        7
+      ],
+      "effort": "L",
+      "risk": "high",
+      "status": "complete",
+      "what_to_build": [
+        "Prompt file and output schema stored as separate versioned files",
+        "7 days x 4 meals with key ingredients and estimated cost per dish",
+        "Diet, region, allergies, age-based portions and softness, dish repeat limit (max 2)",
+        "Budget estimate and warning flag"
+      ],
+      "acceptance_criteria": [
+        "Spike family returns 28 meals matching the schema",
+        "South Indian and North Indian samples look correct to you",
+        "Repeat limit respected"
+      ],
+      "adr_refs": [
+        "0001",
+        "0004",
+        "0006"
+      ],
+      "acceptance_scenarios": [
+        "AC-02"
+      ],
+      "priority": "Must",
+      "effort_hours": 8
+    },
+    {
+      "id": 9,
+      "title": "Planner with validator (walking skeleton, step 1)",
+      "slice": "Agents",
+      "traces_to": [
+        "FR-SAF-01",
+        "FR-SAF-03",
+        "FR-SAF-04",
+        "FR-MP-03",
+        "FR-MP-06"
+      ],
+      "depends_on": [
+        3,
+        4,
+        8
+      ],
+      "effort": "M",
+      "risk": "high",
+      "status": "complete",
+      "what_to_build": [
+        "Run the planner, validate, fix or drop dishes, return a safe plan with notices",
+        "Measure how often the planner needs a fix across sample families"
+      ],
+      "acceptance_criteria": [
+        "Nut-allergic family: no nuts in 10 runs",
+        "Vegan family: no animal products in 10 runs",
+        "Low budget shows a warning"
+      ],
+      "adr_refs": [
+        "0005",
+        "0006"
+      ],
+      "acceptance_scenarios": [
+        "AC-03",
+        "AC-04",
+        "AC-05"
+      ],
+      "priority": "Must",
+      "effort_hours": 4
+    },
+    {
+      "id": 10,
+      "title": "Ingredient agent: quantities per dish",
+      "slice": "Agents",
+      "traces_to": [
+        "FR-ING-01",
+        "FR-ING-02",
+        "FR-ING-08"
+      ],
+      "depends_on": [
+        2,
+        7,
+        9
+      ],
+      "effort": "M",
+      "risk": "medium",
+      "status": "complete",
+      "what_to_build": [
+        "Prompt and schema for per-dish quantities scaled to family size and portions",
+        "Output uses units from the price list where possible"
+      ],
+      "acceptance_criteria": [
+        "Quantities per dish match the family size",
+        "Output validates against the schema",
+        "Validator passes on the output"
+      ],
+      "adr_refs": [
+        "0004",
+        "0006"
+      ],
+      "acceptance_scenarios": [],
+      "priority": "Must",
+      "effort_hours": 4
+    },
+    {
+      "id": 11,
+      "title": "Shopping list builder (code, no AI)",
+      "slice": "Agents",
+      "traces_to": [
+        "FR-ING-01",
+        "FR-ING-03",
+        "FR-ING-04",
+        "FR-ING-05",
+        "FR-ING-06",
+        "FR-MP-06"
+      ],
+      "depends_on": [
+        2,
+        10
+      ],
+      "effort": "M",
+      "risk": "medium",
+      "status": "complete",
+      "what_to_build": [
+        "Merge duplicates across dishes with alias matching",
+        "Group into vegetables, grains and pulses, dairy, spices, oils, others",
+        "Price from price_reference.json, category average with an 'unknown price' mark otherwise",
+        "Total, label as estimate, budget warning"
+      ],
+      "acceptance_criteria": [
+        "Same ingredient in 3 dishes becomes one line with a total",
+        "Total matches the sum of items",
+        "Over-budget plan shows a warning"
+      ],
+      "adr_refs": [
+        "0006"
+      ],
+      "acceptance_scenarios": [
+        "AC-05",
+        "AC-09"
+      ],
+      "priority": "Must",
+      "effort_hours": 4
+    },
+    {
+      "id": 12,
+      "title": "Recipe agent (grouped calls)",
+      "slice": "Agents",
+      "traces_to": [
+        "FR-REC-01",
+        "FR-REC-02",
+        "FR-REC-03",
+        "FR-REC-04",
+        "FR-REC-05",
+        "FR-REC-06"
+      ],
+      "depends_on": [
+        2,
+        7,
+        10
+      ],
+      "effort": "M",
+      "risk": "medium",
+      "status": "complete",
+      "what_to_build": [
+        "4 dishes per call",
+        "Use the per-dish quantities from the Ingredient agent",
+        "Steps, prep time, cook time, servings, regional style, tips"
+      ],
+      "acceptance_criteria": [
+        "Every dish in the plan has a recipe",
+        "Recipe quantities equal the per-dish quantities",
+        "No allergen in any recipe step (validator)"
+      ],
+      "adr_refs": [
+        "0004",
+        "0006"
+      ],
+      "acceptance_scenarios": [
+        "AC-09"
+      ],
+      "priority": "Must",
+      "effort_hours": 4
+    },
+    {
+      "id": 13,
+      "title": "Orchestrator pipeline",
+      "slice": "Agents",
+      "traces_to": [
+        "NFR-REL-01",
+        "NFR-REL-02",
+        "NFR-PER-01",
+        "NFR-PER-04",
+        "NFR-CST-03",
+        "FR-SAF-03",
+        "FR-SAF-04"
+      ],
+      "depends_on": [
+        4,
+        9,
+        10,
+        11,
+        12
+      ],
+      "effort": "L",
+      "risk": "high",
+      "status": "complete",
+      "what_to_build": [
+        "Order: planner, validator, ingredient, validator, shopping builder, recipes in parallel groups, validator",
+        "A failed dish or group does not stop the plan",
+        "Progress events for the status endpoint",
+        "Respect the Bedrock request limit"
+      ],
+      "acceptance_criteria": [
+        "Full plan for the spike family in 2 minutes or less",
+        "One failing recipe group still returns the rest",
+        "Invalid JSON retried twice then reported"
+      ],
+      "adr_refs": [
+        "0005",
+        "0006"
+      ],
+      "acceptance_scenarios": [
+        "AC-02",
+        "AC-10"
+      ],
+      "priority": "Must",
+      "effort_hours": 8
+    },
+    {
+      "id": 14,
+      "title": "Run log and token tracking",
+      "slice": "Agents",
+      "traces_to": [
+        "NFR-REL-03",
+        "NFR-CST-02"
+      ],
+      "depends_on": [
+        13
+      ],
+      "effort": "S",
+      "risk": "low",
+      "status": "complete",
+      "what_to_build": [
+        "Record each agent's input, output, validator result, retries and tokens, with no secrets or emails",
+        "Writer interface that the database layer implements"
+      ],
+      "acceptance_criteria": [
+        "Run log has an entry per agent step",
+        "Log contains no secrets or emails"
+      ],
+      "adr_refs": [
+        "0008",
+        "0011"
+      ],
+      "acceptance_scenarios": [],
+      "priority": "Should",
+      "effort_hours": 2
+    },
+    {
+      "id": 15,
+      "title": "Plan editing: swap, regenerate day, lock, regenerate all",
+      "slice": "Agents",
+      "traces_to": [
+        "FR-EDT-01",
+        "FR-EDT-02",
+        "FR-EDT-03",
+        "FR-EDT-04",
+        "FR-EDT-05",
+        "FR-EDT-06",
+        "FR-EDT-07",
+        "NFR-PER-02",
+        "NFR-CST-03"
+      ],
+      "depends_on": [
+        13
+      ],
+      "effort": "L",
+      "risk": "high",
+      "status": "complete",
+      "what_to_build": [
+        "Swap one meal and update only its recipe and shopping items",
+        "Regenerate one day",
+        "Locked meals stay unchanged when regenerating",
+        "All edits pass the validator"
+      ],
+      "acceptance_criteria": [
+        "Swap changes only that meal, recipe and affected items",
+        "3 locked meals unchanged after regenerate",
+        "Single swap in 30 seconds or less"
+      ],
+      "adr_refs": [
+        "0005",
+        "0006"
+      ],
+      "acceptance_scenarios": [
+        "AC-06",
+        "AC-07",
+        "AC-08"
+      ],
+      "priority": "Must",
+      "effort_hours": 8
+    },
+    {
+      "id": 16,
+      "title": "End-to-end measurement: speed, cost, quality",
+      "slice": "Agents",
+      "traces_to": [
+        "NFR-PER-01",
+        "NFR-PER-02",
+        "NFR-CST-01"
+      ],
+      "depends_on": [
+        13,
+        14,
+        15
+      ],
+      "effort": "M",
+      "risk": "medium",
+      "status": "complete",
+      "what_to_build": [
+        "Run all sample families, record time, tokens and cost from the run log",
+        "Replace the 2x cost guess in ADR-0011 with measured numbers",
+        "Compare newer Sonnet and Haiku versions"
+      ],
+      "acceptance_criteria": [
+        "Table of time and cost per family",
+        "ADR-0011 updated",
+        "Model choice confirmed or changed in ADR-0004"
+      ],
+      "adr_refs": [
+        "0004",
+        "0011"
+      ],
+      "acceptance_scenarios": [],
+      "priority": "Should",
+      "effort_hours": 4,
+      "notes": "Light version: 4 new live runs plus reused Task 13-15 data (8 families, 9 plans). Newer-model comparison skipped to save cost."
+    },
+    {
+      "id": 17,
+      "title": "Database service (DynamoDB)",
+      "slice": "Backend",
+      "traces_to": [
+        "FR-DAT-01",
+        "FR-DAT-02",
+        "FR-DAT-04",
+        "FR-ACC-04",
+        "NFR-SEC-05"
+      ],
+      "depends_on": [
+        2,
+        14
+      ],
+      "effort": "M",
+      "risk": "medium",
+      "status": "complete",
+      "what_to_build": [
+        "Profiles, Plans, Jobs, RunLog access with user-ID keys",
+        "Plan saved with its shopping list, recipes and profile copy",
+        "Tests use a mocked DynamoDB"
+      ],
+      "acceptance_criteria": [
+        "User A cannot read user B's data",
+        "Plan round-trips with its shopping list and recipes"
+      ],
+      "adr_refs": [
+        "0008"
+      ],
+      "acceptance_scenarios": [],
+      "priority": "Must",
+      "effort_hours": 4,
+      "notes": "services/database.py + schemas/saved.py; 28 moto tests; tables created in tests from infra/template.yaml"
+    },
+    {
+      "id": 18,
+      "title": "SAM template: API, Cognito, Lambdas, permissions",
+      "slice": "Backend",
+      "traces_to": [
+        "FR-ACC-01",
+        "FR-ACC-02",
+        "FR-ACC-03",
+        "FR-ACC-05",
+        "NFR-SEC-01",
+        "NFR-SEC-02",
+        "NFR-SEC-03",
+        "NFR-SEC-05"
+      ],
+      "depends_on": [
+        17
+      ],
+      "effort": "L",
+      "risk": "medium",
+      "status": "complete",
+      "what_to_build": [
+        "Cognito user pool with email verification",
+        "API Gateway checks the token",
+        "API Lambda and worker Lambda (long timeout)",
+        "Least-privilege roles for the tables and Bedrock models",
+        "Secrets Manager only where a secret exists"
+      ],
+      "acceptance_criteria": [
+        "sam validate --lint passes",
+        "sam build succeeds",
+        "Roles reviewed: no wildcard access to all resources"
+      ],
+      "adr_refs": [
+        "0007",
+        "0009",
+        "0013"
+      ],
+      "acceptance_scenarios": [],
+      "priority": "Must",
+      "effort_hours": 8,
+      "notes": "infra/template.yaml: Cognito, HttpApi JWT, ApiFunction, WorkerFunction, 2 explicit roles. sam validate --lint and sam build pass. 11 template tests. Handlers are stubs until Task 20."
+    },
+    {
+      "id": 19,
+      "title": "Lambda packaging and cold start test",
+      "slice": "Backend",
+      "traces_to": [
+        "NFR-PER-01",
+        "NFR-PER-03"
+      ],
+      "depends_on": [
+        13,
+        18
+      ],
+      "effort": "M",
+      "risk": "high",
+      "status": "complete",
+      "what_to_build": [
+        "sam build with Strands and run the worker locally with sam local invoke",
+        "Check package size and cold start time"
+      ],
+      "acceptance_criteria": [
+        "Package builds within Lambda size limits",
+        "Cold start time recorded",
+        "Worker runs a plan locally"
+      ],
+      "adr_refs": [
+        "0007",
+        "0013"
+      ],
+      "acceptance_scenarios": [],
+      "priority": "Must",
+      "effort_hours": 4,
+      "notes": "Worker handler (generate job) built. sam local run: 67 s, $0.162, plan saved. 74 MB unzipped, 30.3 MB zipped. Real AWS cold start and memory still to measure after first deploy. See docs/test-results/lambda-package.md"
+    },
+    {
+      "id": 20,
+      "title": "API handlers: profiles, plan jobs, saved plans, edits",
+      "slice": "Backend",
+      "traces_to": [
+        "FR-PRO-08",
+        "FR-PRO-07",
+        "FR-DAT-03",
+        "FR-ACC-04",
+        "NFR-SEC-04",
+        "NFR-PER-03",
+        "NFR-REL-01",
+        "FR-WEB-10"
+      ],
+      "depends_on": [
+        13,
+        15,
+        17,
+        18
+      ],
+      "effort": "L",
+      "risk": "medium",
+      "status": "complete",
+      "what_to_build": [
+        "Profile create, edit, delete",
+        "Start plan returns a job ID; status endpoint; get, list and delete plans",
+        "Edit endpoints for swap, regenerate day, lock, regenerate all",
+        "Input validation and clear error messages; user ID from the verified token only"
+      ],
+      "acceptance_criteria": [
+        "Without a token every call is rejected",
+        "Generation failure returns a clear message and allows retry",
+        "Saved plan reopens with all parts"
+      ],
+      "adr_refs": [
+        "0007",
+        "0008",
+        "0009"
+      ],
+      "acceptance_scenarios": [
+        "AC-11"
+      ],
+      "priority": "Must",
+      "effort_hours": 8,
+      "notes": "handlers/api.py (11 routes), handlers/worker.py edit jobs, handlers/common.py. 54 handler tests incl. full chains with fake models. Known gap: no per-user cap on started jobs (API throttle only); two edits at once on one plan: last write wins."
+    },
+    {
+      "id": 21,
+      "title": "Frontend foundation",
+      "slice": "Frontend",
+      "traces_to": [
+        "FR-WEB-09",
+        "FR-WEB-11",
+        "NFR-USE-02"
+      ],
+      "depends_on": [
+        1
+      ],
+      "effort": "M",
+      "risk": "low",
+      "status": "pending",
+      "what_to_build": [
+        "Router, layout, API client, auth state",
+        "Medical disclaimer visible on every page",
+        "Mobile-first styles, English text"
+      ],
+      "acceptance_criteria": [
+        "Disclaimer visible on all pages",
+        "Layout works at phone width"
+      ],
+      "adr_refs": [
+        "0003"
+      ],
+      "acceptance_scenarios": [
+        "AC-12",
+        "AC-14"
+      ],
+      "priority": "Must",
+      "effort_hours": 4
+    },
+    {
+      "id": 22,
+      "title": "Sign-up, login and logout pages",
+      "slice": "Frontend",
+      "traces_to": [
+        "FR-ACC-01",
+        "FR-ACC-02",
+        "FR-WEB-01"
+      ],
+      "depends_on": [
+        18,
+        21
+      ],
+      "effort": "M",
+      "risk": "medium",
+      "status": "pending",
+      "what_to_build": [
+        "Pages for sign-up, email code confirmation, login, logout",
+        "Clear error for wrong password and duplicate email"
+      ],
+      "acceptance_criteria": [
+        "New user can sign up, confirm, log in and out",
+        "Wrong password rejected"
+      ],
+      "adr_refs": [
+        "0009"
+      ],
+      "acceptance_scenarios": [
+        "AC-01"
+      ],
+      "priority": "Must",
+      "effort_hours": 4
+    },
+    {
+      "id": 23,
+      "title": "Family profile form",
+      "slice": "Frontend",
+      "traces_to": [
+        "FR-PRO-01",
+        "FR-PRO-02",
+        "FR-PRO-03",
+        "FR-PRO-04",
+        "FR-PRO-05",
+        "FR-PRO-06",
+        "FR-PRO-07",
+        "FR-PRO-08",
+        "FR-PRO-09",
+        "FR-WEB-02",
+        "NFR-USE-03"
+      ],
+      "depends_on": [
+        20,
+        21
+      ],
+      "effort": "M",
+      "risk": "low",
+      "status": "pending",
+      "what_to_build": [
+        "Members, allergies list, one diet, one region, budget in INR",
+        "Validation with messages that say what to fix",
+        "Save, edit, delete profile; no health-condition fields"
+      ],
+      "acceptance_criteria": [
+        "Invalid input shows a clear message",
+        "Saved profile can be edited and deleted"
+      ],
+      "adr_refs": [
+        "0003",
+        "0008"
+      ],
+      "acceptance_scenarios": [],
+      "priority": "Must",
+      "effort_hours": 4
+    },
+    {
+      "id": 24,
+      "title": "Generate, progress and error screens",
+      "slice": "Frontend",
+      "traces_to": [
+        "FR-WEB-03",
+        "FR-WEB-10",
+        "NFR-PER-03"
+      ],
+      "depends_on": [
+        20,
+        21
+      ],
+      "effort": "M",
+      "risk": "medium",
+      "status": "pending",
+      "what_to_build": [
+        "Start generation, poll job status, progress indicator",
+        "Failure message with a retry button"
+      ],
+      "acceptance_criteria": [
+        "Progress shows while a plan builds",
+        "Failure shows a message and retry works"
+      ],
+      "adr_refs": [
+        "0007"
+      ],
+      "acceptance_scenarios": [],
+      "priority": "Must",
+      "effort_hours": 4
+    },
+    {
+      "id": 25,
+      "title": "Plan, recipe and shopping list views",
+      "slice": "Frontend",
+      "traces_to": [
+        "FR-WEB-04",
+        "FR-WEB-05",
+        "FR-WEB-06",
+        "FR-ING-06",
+        "FR-MP-06",
+        "NFR-USE-01"
+      ],
+      "depends_on": [
+        20,
+        21
+      ],
+      "effort": "L",
+      "risk": "medium",
+      "status": "pending",
+      "what_to_build": [
+        "7 days x 4 meals grid that works on phones",
+        "Recipe page for any dish",
+        "Shopping list by category with estimated total, labelled as estimate",
+        "Budget warning and notices for dropped dishes"
+      ],
+      "acceptance_criteria": [
+        "Plan opens as a 7x4 view",
+        "Costs are labelled as estimates",
+        "Notice shows when a dish was left out"
+      ],
+      "adr_refs": [
+        "0003"
+      ],
+      "acceptance_scenarios": [
+        "AC-02",
+        "AC-05",
+        "AC-12"
+      ],
+      "priority": "Must",
+      "effort_hours": 8
+    },
+    {
+      "id": 26,
+      "title": "Saved plans screen",
+      "slice": "Frontend",
+      "traces_to": [
+        "FR-WEB-07",
+        "FR-DAT-03"
+      ],
+      "depends_on": [
+        20,
+        21
+      ],
+      "effort": "S",
+      "risk": "low",
+      "status": "pending",
+      "what_to_build": [
+        "List, reopen and delete saved plans"
+      ],
+      "acceptance_criteria": [
+        "Saved plan appears after logging out and in"
+      ],
+      "adr_refs": [
+        "0003"
+      ],
+      "acceptance_scenarios": [
+        "AC-11"
+      ],
+      "priority": "Must",
+      "effort_hours": 2
+    },
+    {
+      "id": 27,
+      "title": "Edit controls",
+      "slice": "Frontend",
+      "traces_to": [
+        "FR-EDT-01",
+        "FR-EDT-02",
+        "FR-EDT-03",
+        "FR-EDT-04"
+      ],
+      "depends_on": [
+        15,
+        25
+      ],
+      "effort": "M",
+      "risk": "medium",
+      "status": "pending",
+      "what_to_build": [
+        "Swap meal, regenerate day, lock and unlock meals, regenerate all",
+        "Show which parts changed"
+      ],
+      "acceptance_criteria": [
+        "Locked meals unchanged after regenerate",
+        "Only the chosen part changes"
+      ],
+      "adr_refs": [
+        "0003"
+      ],
+      "acceptance_scenarios": [
+        "AC-06",
+        "AC-07",
+        "AC-08"
+      ],
+      "priority": "Must",
+      "effort_hours": 4
+    },
+    {
+      "id": 28,
+      "title": "Print and download",
+      "slice": "Frontend",
+      "traces_to": [
+        "FR-WEB-08"
+      ],
+      "depends_on": [
+        25
+      ],
+      "effort": "S",
+      "risk": "low",
+      "status": "pending",
+      "what_to_build": [
+        "Print-friendly styles and a download for the plan and shopping list"
+      ],
+      "acceptance_criteria": [
+        "Readable printed plan and shopping list"
+      ],
+      "adr_refs": [
+        "0003"
+      ],
+      "acceptance_scenarios": [
+        "AC-13"
+      ],
+      "priority": "Should",
+      "effort_hours": 2
+    },
+    {
+      "id": 29,
+      "title": "Security and privacy review",
+      "slice": "Hardening",
+      "traces_to": [
+        "NFR-SEC-04",
+        "NFR-SEC-06",
+        "NFR-SEC-07",
+        "NFR-SEC-02",
+        "NFR-SEC-03"
+      ],
+      "depends_on": [
+        20,
+        18
+      ],
+      "effort": "M",
+      "risk": "medium",
+      "status": "pending",
+      "what_to_build": [
+        "Check input sanitising, secrets in code and logs, least-privilege roles, data sent to the model",
+        "Account and data deletion (Should)",
+        "Short privacy note that states where data is stored"
+      ],
+      "acceptance_criteria": [
+        "No secrets in repo or logs",
+        "Model input contains no emails",
+        "Account deletion removes the user's data"
+      ],
+      "adr_refs": [
+        "0002",
+        "0009",
+        "0012"
+      ],
+      "acceptance_scenarios": [],
+      "priority": "Must",
+      "effort_hours": 4
+    },
+    {
+      "id": 30,
+      "title": "Logging and budget alert in SAM",
+      "slice": "Hardening",
+      "traces_to": [
+        "NFR-REL-03",
+        "NFR-CST-02"
+      ],
+      "depends_on": [
+        18,
+        14
+      ],
+      "effort": "S",
+      "risk": "low",
+      "status": "pending",
+      "what_to_build": [
+        "CloudWatch log settings without secrets",
+        "AWS budget alert at USD 25 per month in the template"
+      ],
+      "acceptance_criteria": [
+        "Template validates",
+        "Alert defined"
+      ],
+      "adr_refs": [
+        "0011",
+        "0013"
+      ],
+      "acceptance_scenarios": [],
+      "priority": "Should",
+      "effort_hours": 2
+    },
+    {
+      "id": 31,
+      "title": "Acceptance test run (AC-01 to AC-14)",
+      "slice": "Testing",
+      "traces_to": [
+        "NFR-USE-01",
+        "FR-SAF-04"
+      ],
+      "depends_on": [
+        16,
+        20,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "effort": "L",
+      "risk": "medium",
+      "status": "pending",
+      "what_to_build": [
+        "Run every acceptance scenario with the sample families and record results",
+        "Fix defects found"
+      ],
+      "acceptance_criteria": [
+        "Results table for AC-01 to AC-14",
+        "Any failure has a fix or a recorded reason"
+      ],
+      "adr_refs": [
+        "0005",
+        "0006"
+      ],
+      "acceptance_scenarios": [
+        "AC-01",
+        "AC-02",
+        "AC-03",
+        "AC-04",
+        "AC-05",
+        "AC-06",
+        "AC-07",
+        "AC-08",
+        "AC-09",
+        "AC-10",
+        "AC-11",
+        "AC-12",
+        "AC-13",
+        "AC-14"
+      ],
+      "priority": "Must",
+      "effort_hours": 8
+    },
+    {
+      "id": 32,
+      "title": "Documentation and demo preparation",
+      "slice": "Testing",
+      "traces_to": [],
+      "depends_on": [
+        31
+      ],
+      "effort": "M",
+      "risk": "low",
+      "status": "pending",
+      "what_to_build": [
+        "User guide",
+        "Update architecture document and decision records",
+        "Test results and final report material",
+        "Demo script with sample families"
+      ],
+      "acceptance_criteria": [
+        "Documents match the built system"
+      ],
+      "adr_refs": [
+        "0013"
+      ],
+      "acceptance_scenarios": [],
+      "priority": "Support",
+      "effort_hours": 4
+    }
+  ],
+  "current_task": 21,
+  "gap_analysis": {
+    "covered": [
+      "FR-ACC-01",
+      "FR-ACC-02",
+      "FR-ACC-03",
+      "FR-ACC-04",
+      "FR-ACC-05",
+      "FR-DAT-01",
+      "FR-DAT-02",
+      "FR-DAT-03",
+      "FR-DAT-04",
+      "FR-EDT-01",
+      "FR-EDT-02",
+      "FR-EDT-03",
+      "FR-EDT-04",
+      "FR-EDT-05",
+      "FR-EDT-06",
+      "FR-EDT-07",
+      "FR-ING-01",
+      "FR-ING-02",
+      "FR-ING-03",
+      "FR-ING-04",
+      "FR-ING-05",
+      "FR-ING-06",
+      "FR-ING-07",
+      "FR-ING-08",
+      "FR-MP-01",
+      "FR-MP-02",
+      "FR-MP-03",
+      "FR-MP-04",
+      "FR-MP-05",
+      "FR-MP-06",
+      "FR-MP-07",
+      "FR-MP-08",
+      "FR-PRO-01",
+      "FR-PRO-02",
+      "FR-PRO-03",
+      "FR-PRO-04",
+      "FR-PRO-05",
+      "FR-PRO-06",
+      "FR-PRO-07",
+      "FR-PRO-08",
+      "FR-PRO-09",
+      "FR-REC-01",
+      "FR-REC-02",
+      "FR-REC-03",
+      "FR-REC-04",
+      "FR-REC-05",
+      "FR-REC-06",
+      "FR-SAF-01",
+      "FR-SAF-02",
+      "FR-SAF-03",
+      "FR-SAF-04",
+      "FR-SAF-05",
+      "FR-SAF-06",
+      "FR-WEB-01",
+      "FR-WEB-02",
+      "FR-WEB-03",
+      "FR-WEB-04",
+      "FR-WEB-05",
+      "FR-WEB-06",
+      "FR-WEB-07",
+      "FR-WEB-08",
+      "FR-WEB-09",
+      "FR-WEB-10",
+      "FR-WEB-11",
+      "NFR-CST-01",
+      "NFR-CST-02",
+      "NFR-CST-03",
+      "NFR-MNT-01",
+      "NFR-MNT-02",
+      "NFR-PER-01",
+      "NFR-PER-02",
+      "NFR-PER-03",
+      "NFR-PER-04",
+      "NFR-REL-01",
+      "NFR-REL-02",
+      "NFR-REL-03",
+      "NFR-SEC-01",
+      "NFR-SEC-02",
+      "NFR-SEC-03",
+      "NFR-SEC-04",
+      "NFR-SEC-05",
+      "NFR-SEC-06",
+      "NFR-SEC-07",
+      "NFR-USE-01",
+      "NFR-USE-02",
+      "NFR-USE-03"
+    ],
+    "uncovered": [],
+    "uncovered_must": [],
+    "unknown_ids_in_tasks": []
+  }
+}

@@ -1,0 +1,238 @@
+[
+ {
+  "source": "task13_live_run",
+  "family": "south_veg_nut_allergy",
+  "kind": "full_plan",
+  "seconds": 73.6,
+  "complete": true,
+  "first_unsafe": {
+   "plan": 3,
+   "ingredients": 0,
+   "recipes": 0
+  },
+  "fix_calls": 1,
+  "final_unsafe": 0,
+  "calls": 10,
+  "input_tokens": 30112,
+  "output_tokens": 19631,
+  "cost_usd": 0.179497,
+  "shopping_total_inr": 1741,
+  "budget_inr": 4000,
+  "budget_warning": false
+ },
+ {
+  "source": "task13_live_run",
+  "family": "north_dairy_gluten",
+  "kind": "full_plan",
+  "seconds": 69.8,
+  "complete": true,
+  "first_unsafe": {
+   "plan": 3,
+   "ingredients": 0,
+   "recipes": 1
+  },
+  "fix_calls": 2,
+  "final_unsafe": 0,
+  "calls": 11,
+  "input_tokens": 40270,
+  "output_tokens": 19262,
+  "cost_usd": 0.188658,
+  "shopping_total_inr": 1472,
+  "budget_inr": 5000,
+  "budget_warning": false
+ },
+ {
+  "source": "task13_live_run",
+  "family": "vegan_family",
+  "kind": "full_plan",
+  "seconds": 68.4,
+  "complete": true,
+  "first_unsafe": {
+   "plan": 1,
+   "ingredients": 0,
+   "recipes": 0
+  },
+  "fix_calls": 1,
+  "final_unsafe": 0,
+  "calls": 10,
+  "input_tokens": 27379,
+  "output_tokens": 19377,
+  "cost_usd": 0.17155,
+  "shopping_total_inr": 1432,
+  "budget_inr": 3500,
+  "budget_warning": false
+ },
+ {
+  "source": "task14_run_log demo-run-1",
+  "family": "spike_family",
+  "kind": "full_plan",
+  "seconds": 70.2,
+  "complete": true,
+  "first_unsafe": {
+   "plan": 1,
+   "ingredients": 0,
+   "recipes": 0
+  },
+  "fix_calls": 1,
+  "final_unsafe": 0,
+  "calls": 10,
+  "input_tokens": 29668,
+  "output_tokens": 18622,
+  "cost_usd": 0.1718,
+  "shopping_total_inr": 1668.5,
+  "budget_inr": null,
+  "budget_warning": false
+ },
+ {
+  "source": "task15_live_output",
+  "family": "spike_family",
+  "kind": "full_plan",
+  "seconds": 71,
+  "complete": true,
+  "final_unsafe": 0,
+  "calls": 9,
+  "cost_usd": 0.163
+ },
+ {
+  "source": "task15_live_output",
+  "family": "spike_family",
+  "kind": "swap_meal",
+  "seconds": 9,
+  "complete": true,
+  "final_unsafe": 0,
+  "calls": 3,
+  "cost_usd": 0.023
+ },
+ {
+  "source": "task15_live_output",
+  "family": "spike_family",
+  "kind": "regenerate_day",
+  "seconds": 19,
+  "complete": true,
+  "final_unsafe": 0,
+  "calls": 3,
+  "cost_usd": 0.039
+ },
+ {
+  "source": "task15_live_output",
+  "family": "spike_family",
+  "kind": "regenerate_unlocked_rest",
+  "seconds": 56,
+  "complete": true,
+  "final_unsafe": 0,
+  "calls": 9,
+  "cost_usd": 0.155
+ },
+ {
+  "source": "task16_run",
+  "job_id": "8bfd66e238ed436293f4bfde6debcfee",
+  "family": "large_multi_allergy",
+  "kind": "full_plan",
+  "seconds": 82.5,
+  "complete": true,
+  "first_unsafe": {
+   "plan": 1,
+   "ingredients": 0,
+   "recipes": 0
+  },
+  "fix_calls": 1,
+  "final_unsafe": 0,
+  "calls": 10,
+  "input_tokens": 35354,
+  "output_tokens": 22081,
+  "cost_usd": 0.198777,
+  "shopping_total_inr": 6507.9,
+  "budget_inr": 9000.0,
+  "budget_warning": false,
+  "stage_seconds": {
+   "planning": 33.979,
+   "ingredients": 25.825,
+   "shopping_list": 0.001,
+   "recipes": 22.656
+  }
+ },
+ {
+  "source": "task16_run",
+  "job_id": "1b4991fb290443968db4bda41a9fe572",
+  "family": "low_budget_family",
+  "kind": "full_plan",
+  "seconds": 64.4,
+  "complete": true,
+  "first_unsafe": {
+   "plan": 0,
+   "ingredients": 0,
+   "recipes": 0
+  },
+  "fix_calls": 0,
+  "final_unsafe": 0,
+  "calls": 9,
+  "input_tokens": 22341,
+  "output_tokens": 16761,
+  "cost_usd": 0.142334,
+  "shopping_total_inr": 2347.0,
+  "budget_inr": 1500.0,
+  "budget_warning": true,
+  "stage_seconds": {
+   "planning": 25.874,
+   "ingredients": 18.388,
+   "shopping_list": 0.001,
+   "recipes": 20.131
+  }
+ },
+ {
+  "source": "task16_run",
+  "job_id": "6aadfb11bd2f445d92d15832be48deb7",
+  "family": "toddler_soy_family",
+  "kind": "full_plan",
+  "seconds": 65.7,
+  "complete": true,
+  "first_unsafe": {
+   "plan": 0,
+   "ingredients": 0,
+   "recipes": 0
+  },
+  "fix_calls": 0,
+  "final_unsafe": 0,
+  "calls": 9,
+  "input_tokens": 24641,
+  "output_tokens": 17437,
+  "cost_usd": 0.151096,
+  "shopping_total_inr": 1491.2,
+  "budget_inr": 3800.0,
+  "budget_warning": false,
+  "stage_seconds": {
+   "planning": 29.3,
+   "ingredients": 20.253,
+   "shopping_list": 0.001,
+   "recipes": 16.15
+  }
+ },
+ {
+  "source": "task16_run",
+  "job_id": "3bc28254b75241bb93785ad0204af74d",
+  "family": "eggetarian_family",
+  "kind": "full_plan",
+  "seconds": 68.1,
+  "complete": true,
+  "first_unsafe": {
+   "plan": 0,
+   "ingredients": 0,
+   "recipes": 0
+  },
+  "fix_calls": 0,
+  "final_unsafe": 0,
+  "calls": 9,
+  "input_tokens": 22131,
+  "output_tokens": 18763,
+  "cost_usd": 0.153922,
+  "shopping_total_inr": 2397.5,
+  "budget_inr": 4500.0,
+  "budget_warning": false,
+  "stage_seconds": {
+   "planning": 27.747,
+   "ingredients": 21.217,
+   "shopping_list": 0.001,
+   "recipes": 19.136
+  }
+ }
+]

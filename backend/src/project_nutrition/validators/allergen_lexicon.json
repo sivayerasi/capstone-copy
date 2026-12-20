@@ -1,0 +1,4062 @@
+{
+ "meta": {
+  "status": "DRAFT. Not reviewed by a dietitian or allergist. Review before real use.",
+  "version": "0.1",
+  "allergens": [
+   "nuts",
+   "dairy",
+   "gluten",
+   "soy",
+   "egg",
+   "seafood",
+   "sesame"
+  ],
+  "diet_levels": [
+   "vegan",
+   "vegetarian",
+   "eggetarian",
+   "non_vegetarian"
+  ],
+  "how_to_use": [
+   "Use the matcher in validators/matching.py: lowercase, split into words, reduce simple plurals (tomatoes to tomato, eggs to egg). Terms in this file are stored in plain form and normalised the same way when loaded.",
+   "Remove every phrase in neutral_phrases, then match terms on whole words or whole phrases.",
+   "Also add the allergens of phrase_allergens when the phrase is present.",
+   "A known price-list item uses its entry in items (contains and may_contain).",
+   "Treat may_contain as unsafe for a member with that allergy (conservative default).",
+   "If an ingredient matches nothing and is not in the price list, treat it as unsafe for a member with an allergy (FR-SAF-05).",
+   "diet is the most permissive diet that can eat the item: vegan, vegetarian, eggetarian or non_vegetarian."
+  ],
+  "decisions_to_confirm": [
+   "Coconut is NOT treated as a nut. Change if your reviewer wants it flagged.",
+   "Peanuts count as 'nuts', as in the scope allergy list.",
+   "Refined soybean and groundnut oil are flagged as soy and nuts (conservative).",
+   "Honey is vegetarian but not vegan. Sugar is treated as vegan.",
+   "Parmesan and kimchi are treated as non-vegetarian (animal rennet, fish sauce).",
+   "Rotis made from corn, ragi, jowar, bajra, rice or millet are not treated as gluten. Plain 'roti' or 'chapati' is treated as wheat.",
+   "Packaged bread, biscuits and rusk are flagged may contain milk, soy or egg (conservative).",
+   "Asafoetida (hing) is flagged may_contain gluten because it is often mixed with wheat flour."
+  ]
+ },
+ "terms": {
+  "nuts": [
+   "akhrot",
+   "almond",
+   "almond butter",
+   "almond flour",
+   "almond milk",
+   "badaam",
+   "badam",
+   "brazil nut",
+   "cashew",
+   "charoli",
+   "chestnut",
+   "chilgoza",
+   "chironji",
+   "dry fruits",
+   "gianduja",
+   "groundnut",
+   "groundnut oil",
+   "hazelnut",
+   "kaju",
+   "macadamia",
+   "marzipan",
+   "mixed dry fruits",
+   "moongfali",
+   "mundiri",
+   "nut butter",
+   "nutella",
+   "nuts",
+   "peanut",
+   "peanut butter",
+   "peanut oil",
+   "pecan",
+   "pesto",
+   "pine nut",
+   "pista",
+   "pistachio",
+   "praline",
+   "thandai",
+   "verkadalai",
+   "walnut"
+  ],
+  "dairy": [
+   "basundi",
+   "butter",
+   "buttermilk",
+   "casein",
+   "chaas",
+   "cheddar",
+   "cheese",
+   "condensed milk",
+   "cream",
+   "curd",
+   "dahi",
+   "dairy",
+   "doodh",
+   "ghee",
+   "kheer",
+   "khoa",
+   "khova",
+   "khoya",
+   "kulfi",
+   "lactose",
+   "lassi",
+   "makhan",
+   "malai",
+   "mawa",
+   "milk",
+   "milk powder",
+   "mor",
+   "mozzarella",
+   "paneer",
+   "parmesan",
+   "rabri",
+   "raita",
+   "shrikhand",
+   "skimmed",
+   "thayir",
+   "whey",
+   "yoghurt",
+   "yogurt"
+  ],
+  "gluten": [
+   "all purpose flour",
+   "atta",
+   "barley",
+   "bhatura",
+   "biscuit",
+   "bread",
+   "bulgur",
+   "bun",
+   "chapathi",
+   "chapati",
+   "cornflake",
+   "couscous",
+   "dalia",
+   "farro",
+   "jau",
+   "kamut",
+   "khakhra",
+   "kulcha",
+   "macaroni",
+   "maida",
+   "malt",
+   "malted",
+   "multigrain",
+   "naan",
+   "noodle",
+   "paratha",
+   "pasta",
+   "pav",
+   "pizza",
+   "poori",
+   "puri",
+   "rava",
+   "rawa",
+   "refined flour",
+   "roti",
+   "rusk",
+   "rye",
+   "seitan",
+   "semiya",
+   "semolina",
+   "sevai",
+   "sooji",
+   "soy sauce",
+   "spaghetti",
+   "spelt",
+   "suji",
+   "thepla",
+   "tortilla",
+   "vermicelli",
+   "wheat"
+  ],
+  "soy": [
+   "edamame",
+   "lecithin",
+   "meal maker",
+   "miso",
+   "natto",
+   "nutrela",
+   "soy",
+   "soy milk",
+   "soy sauce",
+   "soya",
+   "soya chunks",
+   "soya milk",
+   "soya nuggets",
+   "soybean",
+   "tamari",
+   "tempeh",
+   "tofu"
+  ],
+  "egg": [
+   "aioli",
+   "albumen",
+   "anda",
+   "bhurji",
+   "egg",
+   "egg noodles",
+   "egg white",
+   "eggnog",
+   "frittata",
+   "mayo",
+   "mayonnaise",
+   "meringue",
+   "muttai",
+   "omelet",
+   "omelette",
+   "quiche"
+  ],
+  "seafood": [
+   "anchovies",
+   "anchovy",
+   "ayala",
+   "bangda",
+   "basa",
+   "belacan",
+   "bombil",
+   "calamari",
+   "catla",
+   "caviar",
+   "clam",
+   "crab",
+   "dry fish",
+   "eral",
+   "fish",
+   "fish sauce",
+   "hilsa",
+   "ilish",
+   "jhinga",
+   "karuvadu",
+   "king fish",
+   "kingfish",
+   "lobster",
+   "mackerel",
+   "mandeli",
+   "mathi",
+   "mussel",
+   "nandu",
+   "nethili",
+   "octopus",
+   "oyster",
+   "paplet",
+   "pomfret",
+   "prawn",
+   "rohu",
+   "salmon",
+   "sardine",
+   "scallop",
+   "seafood",
+   "seer fish",
+   "shrimp",
+   "squid",
+   "surimi",
+   "surmai",
+   "tarli",
+   "tilapia",
+   "tuna",
+   "vanjaram",
+   "worcestershire"
+  ],
+  "sesame": [
+   "benne",
+   "ellu",
+   "gingelly",
+   "gingelly oil",
+   "gomashio",
+   "hummus",
+   "nallennai",
+   "sesame",
+   "sesame oil",
+   "sesame seeds",
+   "tahini",
+   "til",
+   "til oil"
+  ]
+ },
+ "diet_terms": {
+  "non_vegetarian": [
+   "bacon",
+   "beef",
+   "carmine",
+   "chicken",
+   "cochineal",
+   "gelatin",
+   "gelatine",
+   "goat",
+   "ham",
+   "isinglass",
+   "kebab",
+   "keema",
+   "kimchi",
+   "lamb",
+   "lard",
+   "liver",
+   "meat",
+   "mutton",
+   "parmesan",
+   "pork",
+   "rennet",
+   "suet",
+   "tallow"
+  ],
+  "honey": [
+   "bee pollen",
+   "honey",
+   "royal jelly",
+   "shahad"
+  ]
+ },
+ "neutral_phrases": [
+  "akki roti",
+  "almond butter",
+  "almond milk",
+  "bajra roti",
+  "butter beans",
+  "butter fruit",
+  "butternut",
+  "chicken masala",
+  "cocoa butter",
+  "coconut",
+  "coconut cream",
+  "coconut milk",
+  "coconut milk powder",
+  "cream of tartar",
+  "eggplant",
+  "fish curry masala",
+  "fish masala",
+  "fish tamarind",
+  "fox nuts",
+  "glass noodles",
+  "idli rava",
+  "jowar roti",
+  "kudampuli",
+  "kuttu atta",
+  "kuttu roti",
+  "makai dalia",
+  "makki atta",
+  "makki di roti",
+  "makki ka atta",
+  "makki roti",
+  "meat masala",
+  "milk masala",
+  "millet roti",
+  "nutmeg",
+  "nutritional yeast",
+  "oat milk",
+  "pasta sauce",
+  "pav bhaji masala",
+  "peanut butter",
+  "pizza cheese",
+  "pizza sauce",
+  "ragi mudde",
+  "ragi roti",
+  "rajgira atta",
+  "rice noodles",
+  "rice rava",
+  "rice roti",
+  "rice semolina",
+  "singhara",
+  "singhara atta",
+  "soy milk",
+  "tender coconut",
+  "vegan butter",
+  "vegan cheese",
+  "water chestnut",
+  "water chestnut flour"
+ ],
+ "phrase_allergens": {
+  "soy milk": [
+   "soy"
+  ],
+  "almond milk": [
+   "nuts"
+  ],
+  "peanut butter": [
+   "nuts"
+  ],
+  "almond butter": [
+   "nuts"
+  ],
+  "vegan cheese": [],
+  "vegan butter": []
+ },
+ "items": {
+  "onion": {
+   "name": "Onion",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "tomato": {
+   "name": "Tomato",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "potato": {
+   "name": "Potato",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "carrot": {
+   "name": "Carrot",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "cabbage": {
+   "name": "Cabbage",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "cauliflower": {
+   "name": "Cauliflower",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "brinjal": {
+   "name": "Brinjal",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "bottle_gourd": {
+   "name": "Bottle gourd",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "ridge_gourd": {
+   "name": "Ridge gourd",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "bitter_gourd": {
+   "name": "Bitter gourd",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "snake_gourd": {
+   "name": "Snake gourd",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "ash_gourd": {
+   "name": "Ash gourd",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "pumpkin": {
+   "name": "Pumpkin",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "okra": {
+   "name": "Okra",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "cucumber": {
+   "name": "Cucumber",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "green_peas": {
+   "name": "Green peas",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "french_beans": {
+   "name": "French beans",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "cluster_beans": {
+   "name": "Cluster beans",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "broad_beans": {
+   "name": "Broad beans",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "green_capsicum": {
+   "name": "Green capsicum",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "red_capsicum": {
+   "name": "Red capsicum",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "yellow_capsicum": {
+   "name": "Yellow capsicum",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "green_chilli": {
+   "name": "Green chilli",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "raw_banana": {
+   "name": "Raw banana",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "raw_mango": {
+   "name": "Raw mango",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "drumstick": {
+   "name": "Drumstick",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "beetroot": {
+   "name": "Beetroot",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "radish": {
+   "name": "Radish",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "turnip": {
+   "name": "Turnip",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "sweet_potato": {
+   "name": "Sweet potato",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "elephant_foot_yam": {
+   "name": "Elephant foot yam",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "colocasia": {
+   "name": "Colocasia",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "tapioca": {
+   "name": "Tapioca",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "pointed_gourd": {
+   "name": "Pointed gourd",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "ivy_gourd": {
+   "name": "Ivy gourd",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "raw_papaya": {
+   "name": "Raw papaya",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "raw_jackfruit": {
+   "name": "Raw jackfruit",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "chayote": {
+   "name": "Chayote",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "kohlrabi": {
+   "name": "Kohlrabi",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "broccoli": {
+   "name": "Broccoli",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "zucchini": {
+   "name": "Zucchini",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "baby_corn": {
+   "name": "Baby corn",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "sweet_corn_cob": {
+   "name": "Sweet corn cob",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "button_mushroom": {
+   "name": "Button mushroom",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "ginger": {
+   "name": "Ginger",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "garlic": {
+   "name": "Garlic",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "lemon": {
+   "name": "Lemon",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "fresh_coconut": {
+   "name": "Fresh coconut",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "tender_coconut": {
+   "name": "Tender coconut",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "plantain_stem": {
+   "name": "Plantain stem",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "banana_flower": {
+   "name": "Banana flower",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "lotus_stem": {
+   "name": "Lotus stem",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "cherry_tomato": {
+   "name": "Cherry tomato",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "celery": {
+   "name": "Celery",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "leek": {
+   "name": "Leek",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "amla": {
+   "name": "Amla",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "lettuce": {
+   "name": "Lettuce",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "avocado": {
+   "name": "Avocado",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "spring_garlic": {
+   "name": "Spring garlic",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "spinach": {
+   "name": "Spinach",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "fenugreek_leaves": {
+   "name": "Fenugreek leaves",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "coriander_leaves": {
+   "name": "Coriander leaves",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "mint_leaves": {
+   "name": "Mint leaves",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "curry_leaves": {
+   "name": "Curry leaves",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "dill_leaves": {
+   "name": "Dill leaves",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "amaranth_leaves": {
+   "name": "Amaranth leaves",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "spring_onion": {
+   "name": "Spring onion",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "sorrel_leaves": {
+   "name": "Sorrel leaves",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "mustard_greens": {
+   "name": "Mustard greens",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "bathua": {
+   "name": "Bathua",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "drumstick_leaves": {
+   "name": "Drumstick leaves",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "banana": {
+   "name": "Banana",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "apple": {
+   "name": "Apple",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "orange": {
+   "name": "Orange",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "sweet_lime": {
+   "name": "Sweet lime",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "papaya": {
+   "name": "Papaya",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "pomegranate": {
+   "name": "Pomegranate",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "green_grapes": {
+   "name": "Green grapes",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "black_grapes": {
+   "name": "Black grapes",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "watermelon": {
+   "name": "Watermelon",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "muskmelon": {
+   "name": "Muskmelon",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "guava": {
+   "name": "Guava",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "pineapple": {
+   "name": "Pineapple",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "ripe_mango": {
+   "name": "Ripe mango",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "sapota": {
+   "name": "Sapota",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "pear": {
+   "name": "Pear",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "kiwi": {
+   "name": "Kiwi",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "strawberry": {
+   "name": "Strawberry",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "dragon_fruit": {
+   "name": "Dragon fruit",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "custard_apple": {
+   "name": "Custard apple",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "lychee": {
+   "name": "Lychee",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "plum": {
+   "name": "Plum",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "fresh_fig": {
+   "name": "Fresh fig",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "cherries": {
+   "name": "Cherries",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "jamun": {
+   "name": "Jamun",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "ber": {
+   "name": "Ber",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "sona_masoori_rice": {
+   "name": "Sona masoori rice",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "basmati_rice": {
+   "name": "Basmati rice",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "ponni_rice": {
+   "name": "Ponni rice",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "idli_rice": {
+   "name": "Idli rice",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "parboiled_rice": {
+   "name": "Parboiled rice",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "brown_rice": {
+   "name": "Brown rice",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "red_rice": {
+   "name": "Red rice",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "black_rice": {
+   "name": "Black rice",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "thick_poha": {
+   "name": "Thick poha",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "thin_poha": {
+   "name": "Thin poha",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "puffed_rice": {
+   "name": "Puffed rice",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "rice_flour": {
+   "name": "Rice flour",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "rice_rava": {
+   "name": "Rice rava",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "idli_rava": {
+   "name": "Idli rava",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "broken_rice": {
+   "name": "Broken rice",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "sticky_rice": {
+   "name": "Sticky rice",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "whole_wheat": {
+   "name": "Whole wheat",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "whole_wheat_flour": {
+   "name": "Whole wheat flour",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "maida": {
+   "name": "Maida",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "semolina": {
+   "name": "Semolina",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "wheat_rava": {
+   "name": "Wheat rava",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "gram_flour": {
+   "name": "Gram flour",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "corn_flour": {
+   "name": "Corn flour",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "cornstarch": {
+   "name": "Cornstarch",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "sattu": {
+   "name": "Sattu",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "multigrain_atta": {
+   "name": "Multigrain atta",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "diet": "vegan"
+  },
+  "rye_flour": {
+   "name": "Rye flour",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "almond_flour": {
+   "name": "Almond flour",
+   "contains": [
+    "nuts"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "coconut_flour": {
+   "name": "Coconut flour",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "finger_millet": {
+   "name": "Finger millet",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "ragi_flour": {
+   "name": "Ragi flour",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "sorghum": {
+   "name": "Sorghum",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "jowar_flour": {
+   "name": "Jowar flour",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "pearl_millet": {
+   "name": "Pearl millet",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "bajra_flour": {
+   "name": "Bajra flour",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "foxtail_millet": {
+   "name": "Foxtail millet",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "little_millet": {
+   "name": "Little millet",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "barnyard_millet": {
+   "name": "Barnyard millet",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "kodo_millet": {
+   "name": "Kodo millet",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "proso_millet": {
+   "name": "Proso millet",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "oats": {
+   "name": "Oats",
+   "contains": [],
+   "may_contain": [
+    "gluten"
+   ],
+   "diet": "vegan"
+  },
+  "quinoa": {
+   "name": "Quinoa",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "barley": {
+   "name": "Barley",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "buckwheat_flour": {
+   "name": "Buckwheat flour",
+   "contains": [],
+   "may_contain": [
+    "gluten"
+   ],
+   "diet": "vegan"
+  },
+  "water_chestnut_flour": {
+   "name": "Water chestnut flour",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "amaranth_flour": {
+   "name": "Amaranth flour",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "vermicelli": {
+   "name": "Vermicelli",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "sabudana": {
+   "name": "Sabudana",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "pasta": {
+   "name": "Pasta",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "macaroni": {
+   "name": "Macaroni",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "spaghetti": {
+   "name": "Spaghetti",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "corn_grits": {
+   "name": "Corn grits",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "cornflakes": {
+   "name": "Cornflakes",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "diet": "vegan"
+  },
+  "muesli": {
+   "name": "Muesli",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "dairy",
+    "nuts"
+   ],
+   "diet": "vegetarian"
+  },
+  "toor_dal": {
+   "name": "Toor dal",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "chana_dal": {
+   "name": "Chana dal",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "moong_dal": {
+   "name": "Moong dal",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "whole_moong": {
+   "name": "Whole moong",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "moong_dal_with_skin": {
+   "name": "Moong dal with skin",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "urad_dal": {
+   "name": "Urad dal",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "whole_urad": {
+   "name": "Whole urad",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "masoor_dal": {
+   "name": "Masoor dal",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "whole_masoor": {
+   "name": "Whole masoor",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "kabuli_chana": {
+   "name": "Kabuli chana",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "kala_chana": {
+   "name": "Kala chana",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "rajma": {
+   "name": "Rajma",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "red_rajma": {
+   "name": "Red rajma",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "lobia": {
+   "name": "Lobia",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "dried_green_peas": {
+   "name": "Dried green peas",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "white_peas": {
+   "name": "White peas",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "horse_gram": {
+   "name": "Horse gram",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "moth_beans": {
+   "name": "Moth beans",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "soya_chunks": {
+   "name": "Soya chunks",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "soybean": {
+   "name": "Soybean",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "val_beans": {
+   "name": "Val beans",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "roasted_chana": {
+   "name": "Roasted chana",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "raw_peanuts": {
+   "name": "Raw peanuts",
+   "contains": [
+    "nuts"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "full_cream_milk": {
+   "name": "Full cream milk",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "toned_milk": {
+   "name": "Toned milk",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "double_toned_milk": {
+   "name": "Double toned milk",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "curd": {
+   "name": "Curd",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "toned_curd": {
+   "name": "Toned curd",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "buttermilk": {
+   "name": "Buttermilk",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "lassi": {
+   "name": "Lassi",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "greek_yogurt": {
+   "name": "Greek yogurt",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "fresh_cream": {
+   "name": "Fresh cream",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "milk_powder": {
+   "name": "Milk powder",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "condensed_milk": {
+   "name": "Condensed milk",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "khoya": {
+   "name": "Khoya",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "skimmed_milk": {
+   "name": "Skimmed milk",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "flavoured_milk": {
+   "name": "Flavoured milk",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "paneer": {
+   "name": "Paneer",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "ghee": {
+   "name": "Ghee",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "buffalo_ghee": {
+   "name": "Buffalo ghee",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "butter": {
+   "name": "Butter",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "salted_butter": {
+   "name": "Salted butter",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "cheese_slices": {
+   "name": "Cheese slices",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "diet": "vegetarian"
+  },
+  "processed_cheese_block": {
+   "name": "Processed cheese block",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "mozzarella": {
+   "name": "Mozzarella",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "cheese_spread": {
+   "name": "Cheese spread",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "cream_cheese": {
+   "name": "Cream cheese",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "parmesan": {
+   "name": "Parmesan",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [],
+   "diet": "non_vegetarian"
+  },
+  "whey_protein": {
+   "name": "Whey protein",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "diet": "vegetarian"
+  },
+  "egg": {
+   "name": "Egg",
+   "contains": [
+    "egg"
+   ],
+   "may_contain": [],
+   "diet": "eggetarian"
+  },
+  "chicken_with_bone": {
+   "name": "Chicken with bone",
+   "contains": [],
+   "may_contain": [],
+   "diet": "non_vegetarian"
+  },
+  "boneless_chicken": {
+   "name": "Boneless chicken",
+   "contains": [],
+   "may_contain": [],
+   "diet": "non_vegetarian"
+  },
+  "chicken_breast": {
+   "name": "Chicken breast",
+   "contains": [],
+   "may_contain": [],
+   "diet": "non_vegetarian"
+  },
+  "chicken_liver": {
+   "name": "Chicken liver",
+   "contains": [],
+   "may_contain": [],
+   "diet": "non_vegetarian"
+  },
+  "mutton": {
+   "name": "Mutton",
+   "contains": [],
+   "may_contain": [],
+   "diet": "non_vegetarian"
+  },
+  "lamb": {
+   "name": "Lamb",
+   "contains": [],
+   "may_contain": [],
+   "diet": "non_vegetarian"
+  },
+  "rohu": {
+   "name": "Rohu",
+   "contains": [
+    "seafood"
+   ],
+   "may_contain": [],
+   "diet": "non_vegetarian"
+  },
+  "catla": {
+   "name": "Catla",
+   "contains": [
+    "seafood"
+   ],
+   "may_contain": [],
+   "diet": "non_vegetarian"
+  },
+  "pomfret": {
+   "name": "Pomfret",
+   "contains": [
+    "seafood"
+   ],
+   "may_contain": [],
+   "diet": "non_vegetarian"
+  },
+  "seer_fish": {
+   "name": "Seer fish",
+   "contains": [
+    "seafood"
+   ],
+   "may_contain": [],
+   "diet": "non_vegetarian"
+  },
+  "sardine": {
+   "name": "Sardine",
+   "contains": [
+    "seafood"
+   ],
+   "may_contain": [],
+   "diet": "non_vegetarian"
+  },
+  "mackerel": {
+   "name": "Mackerel",
+   "contains": [
+    "seafood"
+   ],
+   "may_contain": [],
+   "diet": "non_vegetarian"
+  },
+  "prawns": {
+   "name": "Prawns",
+   "contains": [
+    "seafood"
+   ],
+   "may_contain": [],
+   "diet": "non_vegetarian"
+  },
+  "crab": {
+   "name": "Crab",
+   "contains": [
+    "seafood"
+   ],
+   "may_contain": [],
+   "diet": "non_vegetarian"
+  },
+  "tuna": {
+   "name": "Tuna",
+   "contains": [
+    "seafood"
+   ],
+   "may_contain": [],
+   "diet": "non_vegetarian"
+  },
+  "basa": {
+   "name": "Basa",
+   "contains": [
+    "seafood"
+   ],
+   "may_contain": [],
+   "diet": "non_vegetarian"
+  },
+  "tilapia": {
+   "name": "Tilapia",
+   "contains": [
+    "seafood"
+   ],
+   "may_contain": [],
+   "diet": "non_vegetarian"
+  },
+  "squid": {
+   "name": "Squid",
+   "contains": [
+    "seafood"
+   ],
+   "may_contain": [],
+   "diet": "non_vegetarian"
+  },
+  "anchovies": {
+   "name": "Anchovies",
+   "contains": [
+    "seafood"
+   ],
+   "may_contain": [],
+   "diet": "non_vegetarian"
+  },
+  "hilsa": {
+   "name": "Hilsa",
+   "contains": [
+    "seafood"
+   ],
+   "may_contain": [],
+   "diet": "non_vegetarian"
+  },
+  "salmon": {
+   "name": "Salmon",
+   "contains": [
+    "seafood"
+   ],
+   "may_contain": [],
+   "diet": "non_vegetarian"
+  },
+  "dry_fish": {
+   "name": "Dry fish",
+   "contains": [
+    "seafood"
+   ],
+   "may_contain": [],
+   "diet": "non_vegetarian"
+  },
+  "duck_egg": {
+   "name": "Duck egg",
+   "contains": [
+    "egg"
+   ],
+   "may_contain": [],
+   "diet": "eggetarian"
+  },
+  "quail_egg": {
+   "name": "Quail egg",
+   "contains": [
+    "egg"
+   ],
+   "may_contain": [],
+   "diet": "eggetarian"
+  },
+  "cumin_seeds": {
+   "name": "Cumin seeds",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "mustard_seeds": {
+   "name": "Mustard seeds",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "fenugreek_seeds": {
+   "name": "Fenugreek seeds",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "fennel_seeds": {
+   "name": "Fennel seeds",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "coriander_seeds": {
+   "name": "Coriander seeds",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "black_pepper": {
+   "name": "Black pepper",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "white_pepper": {
+   "name": "White pepper",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "green_cardamom": {
+   "name": "Green cardamom",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "black_cardamom": {
+   "name": "Black cardamom",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "cloves": {
+   "name": "Cloves",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "cinnamon_stick": {
+   "name": "Cinnamon stick",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "cassia_bark": {
+   "name": "Cassia bark",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "bay_leaf": {
+   "name": "Bay leaf",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "star_anise": {
+   "name": "Star anise",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "mace": {
+   "name": "Mace",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "nutmeg": {
+   "name": "Nutmeg",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "dried_red_chilli": {
+   "name": "Dried red chilli",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "byadgi_chilli": {
+   "name": "Byadgi chilli",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "guntur_chilli": {
+   "name": "Guntur chilli",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "kashmiri_chilli": {
+   "name": "Kashmiri chilli",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "poppy_seeds": {
+   "name": "Poppy seeds",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "white_sesame_seeds": {
+   "name": "White sesame seeds",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "black_sesame_seeds": {
+   "name": "Black sesame seeds",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "carom_seeds": {
+   "name": "Carom seeds",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "nigella_seeds": {
+   "name": "Nigella seeds",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "asafoetida": {
+   "name": "Asafoetida",
+   "contains": [],
+   "may_contain": [
+    "gluten"
+   ],
+   "diet": "vegan"
+  },
+  "black_cumin": {
+   "name": "Black cumin",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "stone_flower": {
+   "name": "Stone flower",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "dried_mango_powder": {
+   "name": "Dried mango powder",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "dried_pomegranate_seeds": {
+   "name": "Dried pomegranate seeds",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "tamarind": {
+   "name": "Tamarind",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "kokum": {
+   "name": "Kokum",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "dried_fenugreek_leaves": {
+   "name": "Dried fenugreek leaves",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "dry_ginger": {
+   "name": "Dry ginger",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "saffron": {
+   "name": "Saffron",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "dried_amla": {
+   "name": "Dried amla",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "long_pepper": {
+   "name": "Long pepper",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "cubeb_pepper": {
+   "name": "Cubeb pepper",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "marathi_moggu": {
+   "name": "Marathi moggu",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "dried_curry_leaves": {
+   "name": "Dried curry leaves",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "dried_mint": {
+   "name": "Dried mint",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "turmeric_powder": {
+   "name": "Turmeric powder",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "raw_turmeric": {
+   "name": "Raw turmeric",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "turmeric_whole": {
+   "name": "Turmeric whole",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "red_chilli_powder": {
+   "name": "Red chilli powder",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "kashmiri_chilli_powder": {
+   "name": "Kashmiri chilli powder",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "coriander_powder": {
+   "name": "Coriander powder",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "cumin_powder": {
+   "name": "Cumin powder",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "black_pepper_powder": {
+   "name": "Black pepper powder",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "garam_masala": {
+   "name": "Garam masala",
+   "contains": [],
+   "may_contain": [
+    "nuts"
+   ],
+   "diet": "vegan"
+  },
+  "sambar_powder": {
+   "name": "Sambar powder",
+   "contains": [],
+   "may_contain": [
+    "gluten"
+   ],
+   "diet": "vegan"
+  },
+  "rasam_powder": {
+   "name": "Rasam powder",
+   "contains": [],
+   "may_contain": [
+    "gluten"
+   ],
+   "diet": "vegan"
+  },
+  "curry_powder": {
+   "name": "Curry powder",
+   "contains": [],
+   "may_contain": [
+    "gluten"
+   ],
+   "diet": "vegan"
+  },
+  "chaat_masala": {
+   "name": "Chaat masala",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "chana_masala": {
+   "name": "Chana masala",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "rajma_masala": {
+   "name": "Rajma masala",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "pav_bhaji_masala": {
+   "name": "Pav bhaji masala",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "biryani_masala": {
+   "name": "Biryani masala",
+   "contains": [],
+   "may_contain": [
+    "nuts"
+   ],
+   "diet": "vegan"
+  },
+  "kitchen_king_masala": {
+   "name": "Kitchen king masala",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "tandoori_masala": {
+   "name": "Tandoori masala",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "meat_masala": {
+   "name": "Meat masala",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "chicken_masala": {
+   "name": "Chicken masala",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "fish_masala": {
+   "name": "Fish masala",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "bisi_bele_bath_powder": {
+   "name": "Bisi bele bath powder",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "vangi_bath_powder": {
+   "name": "Vangi bath powder",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "puliyogare_powder": {
+   "name": "Puliyogare powder",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "idli_podi": {
+   "name": "Idli podi",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "kerala_sambar_masala": {
+   "name": "Kerala sambar masala",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "chettinad_masala": {
+   "name": "Chettinad masala",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "goda_masala": {
+   "name": "Goda masala",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "kolhapuri_masala": {
+   "name": "Kolhapuri masala",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "dabeli_masala": {
+   "name": "Dabeli masala",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "tea_masala": {
+   "name": "Tea masala",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "milk_masala": {
+   "name": "Milk masala",
+   "contains": [
+    "nuts"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "jaljeera_powder": {
+   "name": "Jaljeera powder",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "sabzi_masala": {
+   "name": "Sabzi masala",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "paneer_masala": {
+   "name": "Paneer masala",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [
+    "nuts"
+   ],
+   "diet": "vegetarian"
+  },
+  "dal_tadka_masala": {
+   "name": "Dal tadka masala",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "garlic_powder": {
+   "name": "Garlic powder",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "onion_powder": {
+   "name": "Onion powder",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "ginger_powder": {
+   "name": "Ginger powder",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "red_chilli_flakes": {
+   "name": "Red chilli flakes",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "oregano": {
+   "name": "Oregano",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "mixed_herbs": {
+   "name": "Mixed herbs",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "italian_seasoning": {
+   "name": "Italian seasoning",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "dried_basil": {
+   "name": "Dried basil",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "paprika": {
+   "name": "Paprika",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "cinnamon_powder": {
+   "name": "Cinnamon powder",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "cardamom_powder": {
+   "name": "Cardamom powder",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "cloves_powder": {
+   "name": "Cloves powder",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "nutmeg_powder": {
+   "name": "Nutmeg powder",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "black_salt": {
+   "name": "Black salt",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "rock_salt": {
+   "name": "Rock salt",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "iodized_salt": {
+   "name": "Iodized salt",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "table_salt": {
+   "name": "Table salt",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "sea_salt": {
+   "name": "Sea salt",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "himalayan_pink_salt": {
+   "name": "Himalayan pink salt",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "sunflower_oil": {
+   "name": "Sunflower oil",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "groundnut_oil": {
+   "name": "Groundnut oil",
+   "contains": [
+    "nuts"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "mustard_oil": {
+   "name": "Mustard oil",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "kachi_ghani_mustard_oil": {
+   "name": "Kachi ghani mustard oil",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "coconut_oil": {
+   "name": "Coconut oil",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "sesame_oil": {
+   "name": "Sesame oil",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "rice_bran_oil": {
+   "name": "Rice bran oil",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "palm_oil": {
+   "name": "Palm oil",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "soybean_oil": {
+   "name": "Soybean oil",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "corn_oil": {
+   "name": "Corn oil",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "canola_oil": {
+   "name": "Canola oil",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "safflower_oil": {
+   "name": "Safflower oil",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "olive_oil": {
+   "name": "Olive oil",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "pomace_olive_oil": {
+   "name": "Pomace olive oil",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "vanaspati": {
+   "name": "Vanaspati",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "margarine": {
+   "name": "Margarine",
+   "contains": [],
+   "may_contain": [
+    "dairy",
+    "soy"
+   ],
+   "diet": "vegetarian"
+  },
+  "cold_pressed_groundnut_oil": {
+   "name": "Cold pressed groundnut oil",
+   "contains": [
+    "nuts"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "cold_pressed_coconut_oil": {
+   "name": "Cold pressed coconut oil",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "cold_pressed_sesame_oil": {
+   "name": "Cold pressed sesame oil",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "refined_oil": {
+   "name": "Refined oil",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "cooking_spray": {
+   "name": "Cooking spray",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "flaxseed_oil": {
+   "name": "Flaxseed oil",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "avocado_oil": {
+   "name": "Avocado oil",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "sugar": {
+   "name": "Sugar",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "jaggery": {
+   "name": "Jaggery",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "jaggery_powder": {
+   "name": "Jaggery powder",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "palm_jaggery": {
+   "name": "Palm jaggery",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "brown_sugar": {
+   "name": "Brown sugar",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "icing_sugar": {
+   "name": "Icing sugar",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "rock_sugar": {
+   "name": "Rock sugar",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "honey": {
+   "name": "Honey",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "maple_syrup": {
+   "name": "Maple syrup",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "stevia": {
+   "name": "Stevia",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "date_syrup": {
+   "name": "Date syrup",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "glucose_powder": {
+   "name": "Glucose powder",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "almonds": {
+   "name": "Almonds",
+   "contains": [
+    "nuts"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "cashew_nuts": {
+   "name": "Cashew nuts",
+   "contains": [
+    "nuts"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "walnuts": {
+   "name": "Walnuts",
+   "contains": [
+    "nuts"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "pistachios": {
+   "name": "Pistachios",
+   "contains": [
+    "nuts"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "raisins": {
+   "name": "Raisins",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "dates": {
+   "name": "Dates",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "dried_figs": {
+   "name": "Dried figs",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "dried_apricots": {
+   "name": "Dried apricots",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "prunes": {
+   "name": "Prunes",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "roasted_peanuts": {
+   "name": "Roasted peanuts",
+   "contains": [
+    "nuts"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "pumpkin_seeds": {
+   "name": "Pumpkin seeds",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "sunflower_seeds": {
+   "name": "Sunflower seeds",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "flax_seeds": {
+   "name": "Flax seeds",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "chia_seeds": {
+   "name": "Chia seeds",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "melon_seeds": {
+   "name": "Melon seeds",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "makhana": {
+   "name": "Makhana",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "chironji": {
+   "name": "Chironji",
+   "contains": [
+    "nuts"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "mixed_dry_fruits": {
+   "name": "Mixed dry fruits",
+   "contains": [
+    "nuts"
+   ],
+   "may_contain": [
+    "sesame"
+   ],
+   "diet": "vegan"
+  },
+  "dried_cranberries": {
+   "name": "Dried cranberries",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "tutti_frutti": {
+   "name": "Tutti frutti",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "dry_coconut": {
+   "name": "Dry coconut",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "desiccated_coconut": {
+   "name": "Desiccated coconut",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "hazelnuts": {
+   "name": "Hazelnuts",
+   "contains": [
+    "nuts"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "pecans": {
+   "name": "Pecans",
+   "contains": [
+    "nuts"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "brazil_nuts": {
+   "name": "Brazil nuts",
+   "contains": [
+    "nuts"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "macadamia": {
+   "name": "Macadamia",
+   "contains": [
+    "nuts"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "pine_nuts": {
+   "name": "Pine nuts",
+   "contains": [
+    "nuts"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "black_raisins": {
+   "name": "Black raisins",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "dried_blueberries": {
+   "name": "Dried blueberries",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "coconut_chips": {
+   "name": "Coconut chips",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "peanut_chikki": {
+   "name": "Peanut chikki",
+   "contains": [
+    "nuts"
+   ],
+   "may_contain": [
+    "sesame"
+   ],
+   "diet": "vegan"
+  },
+  "til_chikki": {
+   "name": "Til chikki",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [
+    "nuts"
+   ],
+   "diet": "vegan"
+  },
+  "tofu": {
+   "name": "Tofu",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "soy_milk": {
+   "name": "Soy milk",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "almond_milk": {
+   "name": "Almond milk",
+   "contains": [
+    "nuts"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "oat_milk": {
+   "name": "Oat milk",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "coconut_milk": {
+   "name": "Coconut milk",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "coconut_cream": {
+   "name": "Coconut cream",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "coconut_milk_powder": {
+   "name": "Coconut milk powder",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "tempeh": {
+   "name": "Tempeh",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [
+    "gluten"
+   ],
+   "diet": "vegan"
+  },
+  "seitan": {
+   "name": "Seitan",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "vegan_butter": {
+   "name": "Vegan butter",
+   "contains": [],
+   "may_contain": [
+    "soy"
+   ],
+   "diet": "vegan"
+  },
+  "vegan_cheese": {
+   "name": "Vegan cheese",
+   "contains": [],
+   "may_contain": [
+    "nuts",
+    "soy"
+   ],
+   "diet": "vegan"
+  },
+  "nutritional_yeast": {
+   "name": "Nutritional yeast",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "peanut_butter": {
+   "name": "Peanut butter",
+   "contains": [
+    "nuts"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "diet": "vegan"
+  },
+  "almond_butter": {
+   "name": "Almond butter",
+   "contains": [
+    "nuts"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "tahini": {
+   "name": "Tahini",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [
+    "nuts"
+   ],
+   "diet": "vegan"
+  },
+  "hummus": {
+   "name": "Hummus",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "tomato_ketchup": {
+   "name": "Tomato ketchup",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "soy_sauce": {
+   "name": "Soy sauce",
+   "contains": [
+    "gluten",
+    "soy"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "green_chilli_sauce": {
+   "name": "Green chilli sauce",
+   "contains": [],
+   "may_contain": [
+    "gluten",
+    "soy"
+   ],
+   "diet": "vegan"
+  },
+  "red_chilli_sauce": {
+   "name": "Red chilli sauce",
+   "contains": [],
+   "may_contain": [
+    "gluten",
+    "soy"
+   ],
+   "diet": "vegan"
+  },
+  "schezwan_sauce": {
+   "name": "Schezwan sauce",
+   "contains": [],
+   "may_contain": [
+    "gluten",
+    "sesame",
+    "soy"
+   ],
+   "diet": "vegan"
+  },
+  "vinegar": {
+   "name": "Vinegar",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "rice_vinegar": {
+   "name": "Rice vinegar",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "mayonnaise": {
+   "name": "Mayonnaise",
+   "contains": [
+    "egg"
+   ],
+   "may_contain": [],
+   "diet": "eggetarian"
+  },
+  "mustard_sauce": {
+   "name": "Mustard sauce",
+   "contains": [],
+   "may_contain": [
+    "gluten"
+   ],
+   "diet": "vegan"
+  },
+  "mango_pickle": {
+   "name": "Mango pickle",
+   "contains": [],
+   "may_contain": [
+    "sesame"
+   ],
+   "diet": "vegan"
+  },
+  "lemon_pickle": {
+   "name": "Lemon pickle",
+   "contains": [],
+   "may_contain": [
+    "sesame"
+   ],
+   "diet": "vegan"
+  },
+  "mixed_pickle": {
+   "name": "Mixed pickle",
+   "contains": [],
+   "may_contain": [
+    "sesame"
+   ],
+   "diet": "vegan"
+  },
+  "garlic_pickle": {
+   "name": "Garlic pickle",
+   "contains": [],
+   "may_contain": [
+    "sesame"
+   ],
+   "diet": "vegan"
+  },
+  "gongura_pickle": {
+   "name": "Gongura pickle",
+   "contains": [],
+   "may_contain": [
+    "sesame"
+   ],
+   "diet": "vegan"
+  },
+  "tomato_puree": {
+   "name": "Tomato puree",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "tomato_paste": {
+   "name": "Tomato paste",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "tamarind_paste": {
+   "name": "Tamarind paste",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "ginger_garlic_paste": {
+   "name": "Ginger garlic paste",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "green_chilli_paste": {
+   "name": "Green chilli paste",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "coriander_mint_chutney": {
+   "name": "Coriander mint chutney",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "jam": {
+   "name": "Jam",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "chocolate_syrup": {
+   "name": "Chocolate syrup",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [
+    "dairy"
+   ],
+   "diet": "vegetarian"
+  },
+  "pasta_sauce": {
+   "name": "Pasta sauce",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [
+    "gluten"
+   ],
+   "diet": "vegetarian"
+  },
+  "pizza_sauce": {
+   "name": "Pizza sauce",
+   "contains": [],
+   "may_contain": [
+    "dairy",
+    "gluten"
+   ],
+   "diet": "vegetarian"
+  },
+  "barbecue_sauce": {
+   "name": "Barbecue sauce",
+   "contains": [],
+   "may_contain": [
+    "gluten",
+    "soy"
+   ],
+   "diet": "vegan"
+  },
+  "worcestershire_sauce": {
+   "name": "Worcestershire sauce",
+   "contains": [
+    "seafood"
+   ],
+   "may_contain": [
+    "gluten"
+   ],
+   "diet": "non_vegetarian"
+  },
+  "fish_sauce": {
+   "name": "Fish sauce",
+   "contains": [
+    "seafood"
+   ],
+   "may_contain": [],
+   "diet": "non_vegetarian"
+  },
+  "hot_sauce": {
+   "name": "Hot sauce",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "thokku": {
+   "name": "Thokku",
+   "contains": [],
+   "may_contain": [
+    "sesame"
+   ],
+   "diet": "vegan"
+  },
+  "pickled_onion": {
+   "name": "Pickled onion",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "pickled_jalapeno": {
+   "name": "Pickled jalapeno",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "olives": {
+   "name": "Olives",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "capers": {
+   "name": "Capers",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "gherkins": {
+   "name": "Gherkins",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "sun_dried_tomatoes": {
+   "name": "Sun dried tomatoes",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "kimchi": {
+   "name": "Kimchi",
+   "contains": [
+    "seafood"
+   ],
+   "may_contain": [],
+   "diet": "non_vegetarian"
+  },
+  "papad": {
+   "name": "Papad",
+   "contains": [],
+   "may_contain": [
+    "gluten",
+    "sesame"
+   ],
+   "diet": "vegan"
+  },
+  "rice_papad": {
+   "name": "Rice papad",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "sago_papad": {
+   "name": "Sago papad",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "biscuits": {
+   "name": "Biscuits",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "dairy",
+    "egg",
+    "soy"
+   ],
+   "diet": "eggetarian"
+  },
+  "rusk": {
+   "name": "Rusk",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "dairy",
+    "egg",
+    "soy"
+   ],
+   "diet": "eggetarian"
+  },
+  "white_bread": {
+   "name": "White bread",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "dairy",
+    "soy"
+   ],
+   "diet": "vegetarian"
+  },
+  "brown_bread": {
+   "name": "Brown bread",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "dairy",
+    "soy"
+   ],
+   "diet": "vegetarian"
+  },
+  "pav": {
+   "name": "Pav",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "dairy",
+    "soy"
+   ],
+   "diet": "vegetarian"
+  },
+  "burger_bun": {
+   "name": "Burger bun",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "dairy",
+    "soy"
+   ],
+   "diet": "vegetarian"
+  },
+  "pizza_base": {
+   "name": "Pizza base",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "dairy",
+    "soy"
+   ],
+   "diet": "vegetarian"
+  },
+  "whole_wheat_tortilla": {
+   "name": "Whole wheat tortilla",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "diet": "vegan"
+  },
+  "instant_noodles": {
+   "name": "Instant noodles",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "diet": "vegan"
+  },
+  "egg_noodles": {
+   "name": "Egg noodles",
+   "contains": [
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "diet": "eggetarian"
+  },
+  "rice_noodles": {
+   "name": "Rice noodles",
+   "contains": [],
+   "may_contain": [
+    "soy"
+   ],
+   "diet": "vegan"
+  },
+  "glass_noodles": {
+   "name": "Glass noodles",
+   "contains": [],
+   "may_contain": [
+    "soy"
+   ],
+   "diet": "vegan"
+  },
+  "khakhra": {
+   "name": "Khakhra",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "sesame"
+   ],
+   "diet": "vegan"
+  },
+  "namkeen_mixture": {
+   "name": "Namkeen mixture",
+   "contains": [
+    "nuts"
+   ],
+   "may_contain": [
+    "gluten",
+    "sesame"
+   ],
+   "diet": "vegan"
+  },
+  "chips": {
+   "name": "Chips",
+   "contains": [],
+   "may_contain": [
+    "dairy"
+   ],
+   "diet": "vegetarian"
+  },
+  "popcorn_kernels": {
+   "name": "Popcorn kernels",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "poha_mix": {
+   "name": "Poha mix",
+   "contains": [
+    "nuts"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "upma_mix": {
+   "name": "Upma mix",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "nuts"
+   ],
+   "diet": "vegan"
+  },
+  "idli_mix": {
+   "name": "Idli mix",
+   "contains": [],
+   "may_contain": [
+    "gluten"
+   ],
+   "diet": "vegan"
+  },
+  "dosa_mix": {
+   "name": "Dosa mix",
+   "contains": [],
+   "may_contain": [
+    "gluten"
+   ],
+   "diet": "vegan"
+  },
+  "idli_batter": {
+   "name": "Idli batter",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "dosa_batter": {
+   "name": "Dosa batter",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "ready_chapati": {
+   "name": "Ready chapati",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "ready_paratha": {
+   "name": "Ready paratha",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "dairy"
+   ],
+   "diet": "vegetarian"
+  },
+  "frozen_peas": {
+   "name": "Frozen peas",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "frozen_sweet_corn": {
+   "name": "Frozen sweet corn",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "frozen_mixed_vegetables": {
+   "name": "Frozen mixed vegetables",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "frozen_french_fries": {
+   "name": "Frozen french fries",
+   "contains": [],
+   "may_contain": [
+    "gluten"
+   ],
+   "diet": "vegan"
+  },
+  "canned_chickpeas": {
+   "name": "Canned chickpeas",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "canned_sweet_corn": {
+   "name": "Canned sweet corn",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "canned_baked_beans": {
+   "name": "Canned baked beans",
+   "contains": [],
+   "may_contain": [
+    "gluten",
+    "soy"
+   ],
+   "diet": "vegan"
+  },
+  "canned_tomatoes": {
+   "name": "Canned tomatoes",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "canned_kidney_beans": {
+   "name": "Canned kidney beans",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "canned_mushrooms": {
+   "name": "Canned mushrooms",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "canned_pineapple": {
+   "name": "Canned pineapple",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "boondi": {
+   "name": "Boondi",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "sev": {
+   "name": "Sev",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "murukku": {
+   "name": "Murukku",
+   "contains": [],
+   "may_contain": [
+    "sesame"
+   ],
+   "diet": "vegan"
+  },
+  "thattai": {
+   "name": "Thattai",
+   "contains": [],
+   "may_contain": [
+    "nuts"
+   ],
+   "diet": "vegan"
+  },
+  "mysore_pak": {
+   "name": "Mysore pak",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [
+    "nuts"
+   ],
+   "diet": "vegetarian"
+  },
+  "rava_laddu": {
+   "name": "Rava laddu",
+   "contains": [
+    "dairy",
+    "gluten",
+    "nuts"
+   ],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "gulab_jamun_mix": {
+   "name": "Gulab jamun mix",
+   "contains": [
+    "dairy",
+    "gluten"
+   ],
+   "may_contain": [
+    "nuts"
+   ],
+   "diet": "vegetarian"
+  },
+  "kheer_mix": {
+   "name": "Kheer mix",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [
+    "nuts"
+   ],
+   "diet": "vegetarian"
+  },
+  "tea_leaves": {
+   "name": "Tea leaves",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "assam_tea": {
+   "name": "Assam tea",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "green_tea": {
+   "name": "Green tea",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "filter_coffee_powder": {
+   "name": "Filter coffee powder",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "instant_coffee": {
+   "name": "Instant coffee",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "cocoa_powder": {
+   "name": "Cocoa powder",
+   "contains": [],
+   "may_contain": [
+    "dairy",
+    "nuts"
+   ],
+   "diet": "vegetarian"
+  },
+  "malted_drink_powder": {
+   "name": "Malted drink powder",
+   "contains": [
+    "dairy",
+    "gluten"
+   ],
+   "may_contain": [
+    "nuts",
+    "soy"
+   ],
+   "diet": "vegetarian"
+  },
+  "packaged_fruit_juice": {
+   "name": "Packaged fruit juice",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "drinking_water": {
+   "name": "Drinking water",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "coconut_water_packaged": {
+   "name": "Coconut water packaged",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "soda": {
+   "name": "Soda",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "baking_powder": {
+   "name": "Baking powder",
+   "contains": [],
+   "may_contain": [
+    "gluten"
+   ],
+   "diet": "vegan"
+  },
+  "baking_soda": {
+   "name": "Baking soda",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "dry_yeast": {
+   "name": "Dry yeast",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "custard_powder": {
+   "name": "Custard powder",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "gelatin": {
+   "name": "Gelatin",
+   "contains": [],
+   "may_contain": [],
+   "diet": "non_vegetarian"
+  },
+  "agar_agar": {
+   "name": "Agar agar",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "vanilla_essence": {
+   "name": "Vanilla essence",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "rose_water": {
+   "name": "Rose water",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "kewra_water": {
+   "name": "Kewra water",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "food_colour": {
+   "name": "Food colour",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "chocolate_chips": {
+   "name": "Chocolate chips",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [
+    "dairy",
+    "nuts"
+   ],
+   "diet": "vegetarian"
+  },
+  "dark_chocolate": {
+   "name": "Dark chocolate",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [
+    "dairy",
+    "nuts"
+   ],
+   "diet": "vegetarian"
+  },
+  "pectin": {
+   "name": "Pectin",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "sprinkles": {
+   "name": "Sprinkles",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "urad_flour": {
+   "name": "Urad flour",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "moong_flour": {
+   "name": "Moong flour",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "chickpea_flour_coarse": {
+   "name": "Chickpea flour coarse",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "idiyappam_flour": {
+   "name": "Idiyappam flour",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "puttu_flour": {
+   "name": "Puttu flour",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "appam_flour": {
+   "name": "Appam flour",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "banana_chips": {
+   "name": "Banana chips",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "jackfruit_chips": {
+   "name": "Jackfruit chips",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "tapioca_chips": {
+   "name": "Tapioca chips",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "coconut_jaggery": {
+   "name": "Coconut jaggery",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "fish_tamarind": {
+   "name": "Fish tamarind",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "moringa_powder": {
+   "name": "Moringa powder",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "curry_leaf_powder": {
+   "name": "Curry leaf powder",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "neem_flowers": {
+   "name": "Neem flowers",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "dried_sundakkai": {
+   "name": "Dried sundakkai",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "dried_manathakkali": {
+   "name": "Dried manathakkali",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "sun_dried_chilli": {
+   "name": "Sun dried chilli",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "curd_chilli": {
+   "name": "Curd chilli",
+   "contains": [
+    "dairy"
+   ],
+   "may_contain": [],
+   "diet": "vegetarian"
+  },
+  "panch_phoron": {
+   "name": "Panch phoron",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "bengali_mustard_paste": {
+   "name": "Bengali mustard paste",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "poppy_seed_paste": {
+   "name": "Poppy seed paste",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "dried_lotus_seeds": {
+   "name": "Dried lotus seeds",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "sarson_ka_saag_mix": {
+   "name": "Sarson ka saag mix",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "makki_atta": {
+   "name": "Makki atta",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "kadhi_pakora_mix": {
+   "name": "Kadhi pakora mix",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "bhatura_mix": {
+   "name": "Bhatura mix",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "dhokla_mix": {
+   "name": "Dhokla mix",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "thepla_mix": {
+   "name": "Thepla mix",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "misal_masala": {
+   "name": "Misal masala",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  },
+  "kasundi": {
+   "name": "Kasundi",
+   "contains": [],
+   "may_contain": [],
+   "diet": "vegan"
+  }
+ }
+}

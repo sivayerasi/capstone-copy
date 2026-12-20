@@ -1,0 +1,5737 @@
+{
+ "meta": {
+  "currency": "INR",
+  "as_of": "2026-12",
+  "status": "DRAFT estimate. Not verified against any store. Review before use.",
+  "source": "Approximate Indian retail averages written from general knowledge. Not copied from any website.",
+  "units": [
+   "kg",
+   "litre",
+   "piece",
+   "bunch",
+   "dozen",
+   "gram"
+  ],
+  "categories": [
+   "vegetables",
+   "grains_pulses",
+   "dairy",
+   "spices",
+   "oils",
+   "others"
+  ],
+  "note": "All costs shown to users must be labelled as estimates (FR-ING-06).",
+  "conversions": "Optional per item: piece_kg, bunch_kg, piece_ml. Used to change a quantity into the price unit.",
+  "item_count": 541
+ },
+ "items": [
+  {
+   "id": "onion",
+   "name": "Onion",
+   "aliases": [
+    "pyaz",
+    "ulli",
+    "kanda"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 40.0,
+   "piece_kg": 0.12
+  },
+  {
+   "id": "tomato",
+   "name": "Tomato",
+   "aliases": [
+    "tamatar",
+    "thakkali"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 40.0,
+   "piece_kg": 0.1
+  },
+  {
+   "id": "potato",
+   "name": "Potato",
+   "aliases": [
+    "aloo",
+    "batata",
+    "urulaikizhangu"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 35.0,
+   "piece_kg": 0.15
+  },
+  {
+   "id": "carrot",
+   "name": "Carrot",
+   "aliases": [
+    "gajar"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 50.0,
+   "piece_kg": 0.08
+  },
+  {
+   "id": "cabbage",
+   "name": "Cabbage",
+   "aliases": [
+    "patta gobi"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 35.0
+  },
+  {
+   "id": "cauliflower",
+   "name": "Cauliflower",
+   "aliases": [
+    "gobi",
+    "phool gobi"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 50.0
+  },
+  {
+   "id": "brinjal",
+   "name": "Brinjal",
+   "aliases": [
+    "baingan",
+    "eggplant",
+    "vankaya"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 50.0,
+   "piece_kg": 0.15
+  },
+  {
+   "id": "bottle_gourd",
+   "name": "Bottle gourd",
+   "aliases": [
+    "lauki",
+    "dudhi",
+    "sorakaya"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 40.0
+  },
+  {
+   "id": "ridge_gourd",
+   "name": "Ridge gourd",
+   "aliases": [
+    "turai",
+    "peerkangai"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 60.0
+  },
+  {
+   "id": "bitter_gourd",
+   "name": "Bitter gourd",
+   "aliases": [
+    "karela",
+    "pavakkai"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 60.0
+  },
+  {
+   "id": "snake_gourd",
+   "name": "Snake gourd",
+   "aliases": [
+    "padwal",
+    "pudalangai"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 50.0
+  },
+  {
+   "id": "ash_gourd",
+   "name": "Ash gourd",
+   "aliases": [
+    "petha",
+    "winter melon",
+    "poosanikai"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 40.0
+  },
+  {
+   "id": "pumpkin",
+   "name": "Pumpkin",
+   "aliases": [
+    "kaddu",
+    "parangikai"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 35.0
+  },
+  {
+   "id": "okra",
+   "name": "Okra",
+   "aliases": [
+    "bhindi",
+    "ladies finger",
+    "vendakkai"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 60.0,
+   "piece_kg": 0.01
+  },
+  {
+   "id": "cucumber",
+   "name": "Cucumber",
+   "aliases": [
+    "kakdi",
+    "kheera"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 40.0,
+   "piece_kg": 0.25
+  },
+  {
+   "id": "green_peas",
+   "name": "Green peas",
+   "aliases": [
+    "matar",
+    "hara matar",
+    "peas",
+    "fresh peas"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 120.0
+  },
+  {
+   "id": "french_beans",
+   "name": "French beans",
+   "aliases": [
+    "beans",
+    "farasbi"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 80.0
+  },
+  {
+   "id": "cluster_beans",
+   "name": "Cluster beans",
+   "aliases": [
+    "gavar",
+    "guar"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 80.0
+  },
+  {
+   "id": "broad_beans",
+   "name": "Broad beans",
+   "aliases": [
+    "sem",
+    "avarakkai"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 80.0
+  },
+  {
+   "id": "green_capsicum",
+   "name": "Green capsicum",
+   "aliases": [
+    "shimla mirch",
+    "bell pepper",
+    "capsicum"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 80.0,
+   "piece_kg": 0.15
+  },
+  {
+   "id": "red_capsicum",
+   "name": "Red capsicum",
+   "aliases": [
+    "red bell pepper"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 220.0
+  },
+  {
+   "id": "yellow_capsicum",
+   "name": "Yellow capsicum",
+   "aliases": [
+    "yellow bell pepper"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 220.0
+  },
+  {
+   "id": "green_chilli",
+   "name": "Green chilli",
+   "aliases": [
+    "hari mirch",
+    "pachai milagai",
+    "green chili",
+    "green chilies",
+    "green chillies",
+    "chili",
+    "chilli",
+    "chilies",
+    "chillies",
+    "chilly"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 80.0,
+   "piece_kg": 0.005
+  },
+  {
+   "id": "raw_banana",
+   "name": "Raw banana",
+   "aliases": [
+    "kacha kela",
+    "vazhakkai"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 50.0,
+   "piece_kg": 0.2
+  },
+  {
+   "id": "raw_mango",
+   "name": "Raw mango",
+   "aliases": [
+    "kaccha aam",
+    "kairi"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 80.0,
+   "piece_kg": 0.25
+  },
+  {
+   "id": "drumstick",
+   "name": "Drumstick",
+   "aliases": [
+    "moringa pods",
+    "sahjan",
+    "murungakkai"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 100.0,
+   "piece_kg": 0.05
+  },
+  {
+   "id": "beetroot",
+   "name": "Beetroot",
+   "aliases": [
+    "chukandar"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 50.0,
+   "piece_kg": 0.15
+  },
+  {
+   "id": "radish",
+   "name": "Radish",
+   "aliases": [
+    "mooli",
+    "daikon"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 40.0,
+   "piece_kg": 0.2
+  },
+  {
+   "id": "turnip",
+   "name": "Turnip",
+   "aliases": [
+    "shalgam"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 40.0
+  },
+  {
+   "id": "sweet_potato",
+   "name": "Sweet potato",
+   "aliases": [
+    "shakarkandi"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 60.0,
+   "piece_kg": 0.2
+  },
+  {
+   "id": "elephant_foot_yam",
+   "name": "Elephant foot yam",
+   "aliases": [
+    "suran",
+    "yam",
+    "senai kizhangu"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 80.0
+  },
+  {
+   "id": "colocasia",
+   "name": "Colocasia",
+   "aliases": [
+    "arbi",
+    "seppankizhangu"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 80.0
+  },
+  {
+   "id": "tapioca",
+   "name": "Tapioca",
+   "aliases": [
+    "cassava",
+    "kappa"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 50.0
+  },
+  {
+   "id": "pointed_gourd",
+   "name": "Pointed gourd",
+   "aliases": [
+    "parwal"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 80.0
+  },
+  {
+   "id": "ivy_gourd",
+   "name": "Ivy gourd",
+   "aliases": [
+    "tindora",
+    "kundru",
+    "kovakkai"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 60.0
+  },
+  {
+   "id": "raw_papaya",
+   "name": "Raw papaya",
+   "aliases": [
+    "kaccha papita"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 40.0
+  },
+  {
+   "id": "raw_jackfruit",
+   "name": "Raw jackfruit",
+   "aliases": [
+    "kathal"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 60.0
+  },
+  {
+   "id": "chayote",
+   "name": "Chayote",
+   "aliases": [
+    "chow chow",
+    "bangalore brinjal"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 40.0
+  },
+  {
+   "id": "kohlrabi",
+   "name": "Kohlrabi",
+   "aliases": [
+    "knol khol"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 50.0
+  },
+  {
+   "id": "broccoli",
+   "name": "Broccoli",
+   "aliases": [],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 120.0
+  },
+  {
+   "id": "zucchini",
+   "name": "Zucchini",
+   "aliases": [],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 100.0
+  },
+  {
+   "id": "baby_corn",
+   "name": "Baby corn",
+   "aliases": [],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 120.0
+  },
+  {
+   "id": "sweet_corn_cob",
+   "name": "Sweet corn cob",
+   "aliases": [
+    "bhutta",
+    "corn on the cob",
+    "corn",
+    "sweet corn",
+    "corn kernels"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "piece",
+   "price_inr": 15.0,
+   "piece_kg": 0.25
+  },
+  {
+   "id": "button_mushroom",
+   "name": "Button mushroom",
+   "aliases": [
+    "mushroom"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 300.0
+  },
+  {
+   "id": "ginger",
+   "name": "Ginger",
+   "aliases": [
+    "adrak",
+    "inji"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 120.0,
+   "piece_kg": 0.015
+  },
+  {
+   "id": "garlic",
+   "name": "Garlic",
+   "aliases": [
+    "lahsun",
+    "poondu"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 200.0,
+   "piece_kg": 0.005
+  },
+  {
+   "id": "lemon",
+   "name": "Lemon",
+   "aliases": [
+    "nimbu",
+    "lime",
+    "lemon juice",
+    "lime juice"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "piece",
+   "price_inr": 5.0,
+   "piece_kg": 0.06,
+   "piece_ml": 30
+  },
+  {
+   "id": "fresh_coconut",
+   "name": "Fresh coconut",
+   "aliases": [
+    "nariyal",
+    "thengai",
+    "coconut",
+    "grated coconut"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "piece",
+   "price_inr": 35.0,
+   "piece_kg": 0.4
+  },
+  {
+   "id": "tender_coconut",
+   "name": "Tender coconut",
+   "aliases": [
+    "elaneer",
+    "coconut water fruit"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "piece",
+   "price_inr": 50.0
+  },
+  {
+   "id": "plantain_stem",
+   "name": "Plantain stem",
+   "aliases": [
+    "vazhaithandu"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "piece",
+   "price_inr": 30.0
+  },
+  {
+   "id": "banana_flower",
+   "name": "Banana flower",
+   "aliases": [
+    "vazhaipoo"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "piece",
+   "price_inr": 30.0
+  },
+  {
+   "id": "lotus_stem",
+   "name": "Lotus stem",
+   "aliases": [
+    "kamal kakdi"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 150.0
+  },
+  {
+   "id": "cherry_tomato",
+   "name": "Cherry tomato",
+   "aliases": [],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 150.0
+  },
+  {
+   "id": "celery",
+   "name": "Celery",
+   "aliases": [],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "bunch",
+   "price_inr": 30.0
+  },
+  {
+   "id": "leek",
+   "name": "Leek",
+   "aliases": [],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 150.0
+  },
+  {
+   "id": "amla",
+   "name": "Amla",
+   "aliases": [
+    "gooseberry",
+    "indian gooseberry"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "kg",
+   "price_inr": 100.0
+  },
+  {
+   "id": "lettuce",
+   "name": "Lettuce",
+   "aliases": [
+    "salad leaves"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "piece",
+   "price_inr": 40.0
+  },
+  {
+   "id": "avocado",
+   "name": "Avocado",
+   "aliases": [],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "piece",
+   "price_inr": 80.0
+  },
+  {
+   "id": "spring_garlic",
+   "name": "Spring garlic",
+   "aliases": [
+    "hara lahsun"
+   ],
+   "category": "vegetables",
+   "subcategory": "vegetable",
+   "unit": "bunch",
+   "price_inr": 25.0
+  },
+  {
+   "id": "spinach",
+   "name": "Spinach",
+   "aliases": [
+    "palak"
+   ],
+   "category": "vegetables",
+   "subcategory": "leafy",
+   "unit": "bunch",
+   "price_inr": 20.0,
+   "bunch_kg": 0.25
+  },
+  {
+   "id": "fenugreek_leaves",
+   "name": "Fenugreek leaves",
+   "aliases": [
+    "methi leaves",
+    "methi"
+   ],
+   "category": "vegetables",
+   "subcategory": "leafy",
+   "unit": "bunch",
+   "price_inr": 20.0,
+   "bunch_kg": 0.15
+  },
+  {
+   "id": "coriander_leaves",
+   "name": "Coriander leaves",
+   "aliases": [
+    "dhania patta",
+    "cilantro",
+    "coriander",
+    "fresh coriander"
+   ],
+   "category": "vegetables",
+   "subcategory": "leafy",
+   "unit": "bunch",
+   "price_inr": 15.0,
+   "bunch_kg": 0.1
+  },
+  {
+   "id": "mint_leaves",
+   "name": "Mint leaves",
+   "aliases": [
+    "pudina",
+    "mint"
+   ],
+   "category": "vegetables",
+   "subcategory": "leafy",
+   "unit": "bunch",
+   "price_inr": 15.0,
+   "bunch_kg": 0.1
+  },
+  {
+   "id": "curry_leaves",
+   "name": "Curry leaves",
+   "aliases": [
+    "kadi patta",
+    "kari patta"
+   ],
+   "category": "vegetables",
+   "subcategory": "leafy",
+   "unit": "bunch",
+   "price_inr": 10.0,
+   "bunch_kg": 0.03
+  },
+  {
+   "id": "dill_leaves",
+   "name": "Dill leaves",
+   "aliases": [
+    "suva",
+    "shepu"
+   ],
+   "category": "vegetables",
+   "subcategory": "leafy",
+   "unit": "bunch",
+   "price_inr": 20.0,
+   "bunch_kg": 0.15
+  },
+  {
+   "id": "amaranth_leaves",
+   "name": "Amaranth leaves",
+   "aliases": [
+    "chaulai",
+    "thotakura",
+    "keerai"
+   ],
+   "category": "vegetables",
+   "subcategory": "leafy",
+   "unit": "bunch",
+   "price_inr": 20.0,
+   "bunch_kg": 0.25
+  },
+  {
+   "id": "spring_onion",
+   "name": "Spring onion",
+   "aliases": [
+    "green onion"
+   ],
+   "category": "vegetables",
+   "subcategory": "leafy",
+   "unit": "bunch",
+   "price_inr": 25.0,
+   "bunch_kg": 0.2
+  },
+  {
+   "id": "sorrel_leaves",
+   "name": "Sorrel leaves",
+   "aliases": [
+    "gongura",
+    "ambadi"
+   ],
+   "category": "vegetables",
+   "subcategory": "leafy",
+   "unit": "bunch",
+   "price_inr": 20.0,
+   "bunch_kg": 0.2
+  },
+  {
+   "id": "mustard_greens",
+   "name": "Mustard greens",
+   "aliases": [
+    "sarson ka saag"
+   ],
+   "category": "vegetables",
+   "subcategory": "leafy",
+   "unit": "bunch",
+   "price_inr": 20.0,
+   "bunch_kg": 0.25
+  },
+  {
+   "id": "bathua",
+   "name": "Bathua",
+   "aliases": [
+    "chenopodium"
+   ],
+   "category": "vegetables",
+   "subcategory": "leafy",
+   "unit": "bunch",
+   "price_inr": 15.0
+  },
+  {
+   "id": "drumstick_leaves",
+   "name": "Drumstick leaves",
+   "aliases": [
+    "moringa leaves",
+    "murungai keerai"
+   ],
+   "category": "vegetables",
+   "subcategory": "leafy",
+   "unit": "bunch",
+   "price_inr": 15.0,
+   "bunch_kg": 0.1
+  },
+  {
+   "id": "banana",
+   "name": "Banana",
+   "aliases": [
+    "kela",
+    "vazhaipazham"
+   ],
+   "category": "vegetables",
+   "subcategory": "fruit",
+   "unit": "dozen",
+   "price_inr": 60.0,
+   "piece_kg": 0.12
+  },
+  {
+   "id": "apple",
+   "name": "Apple",
+   "aliases": [
+    "seb"
+   ],
+   "category": "vegetables",
+   "subcategory": "fruit",
+   "unit": "kg",
+   "price_inr": 180.0,
+   "piece_kg": 0.18
+  },
+  {
+   "id": "orange",
+   "name": "Orange",
+   "aliases": [
+    "santra"
+   ],
+   "category": "vegetables",
+   "subcategory": "fruit",
+   "unit": "kg",
+   "price_inr": 80.0,
+   "piece_kg": 0.15
+  },
+  {
+   "id": "sweet_lime",
+   "name": "Sweet lime",
+   "aliases": [
+    "mosambi"
+   ],
+   "category": "vegetables",
+   "subcategory": "fruit",
+   "unit": "kg",
+   "price_inr": 80.0,
+   "piece_kg": 0.2
+  },
+  {
+   "id": "papaya",
+   "name": "Papaya",
+   "aliases": [
+    "papita"
+   ],
+   "category": "vegetables",
+   "subcategory": "fruit",
+   "unit": "kg",
+   "price_inr": 50.0
+  },
+  {
+   "id": "pomegranate",
+   "name": "Pomegranate",
+   "aliases": [
+    "anar"
+   ],
+   "category": "vegetables",
+   "subcategory": "fruit",
+   "unit": "kg",
+   "price_inr": 180.0,
+   "piece_kg": 0.3
+  },
+  {
+   "id": "green_grapes",
+   "name": "Green grapes",
+   "aliases": [
+    "angoor"
+   ],
+   "category": "vegetables",
+   "subcategory": "fruit",
+   "unit": "kg",
+   "price_inr": 100.0
+  },
+  {
+   "id": "black_grapes",
+   "name": "Black grapes",
+   "aliases": [],
+   "category": "vegetables",
+   "subcategory": "fruit",
+   "unit": "kg",
+   "price_inr": 120.0
+  },
+  {
+   "id": "watermelon",
+   "name": "Watermelon",
+   "aliases": [
+    "tarbooz"
+   ],
+   "category": "vegetables",
+   "subcategory": "fruit",
+   "unit": "kg",
+   "price_inr": 25.0
+  },
+  {
+   "id": "muskmelon",
+   "name": "Muskmelon",
+   "aliases": [
+    "kharbuja"
+   ],
+   "category": "vegetables",
+   "subcategory": "fruit",
+   "unit": "kg",
+   "price_inr": 50.0
+  },
+  {
+   "id": "guava",
+   "name": "Guava",
+   "aliases": [
+    "amrud"
+   ],
+   "category": "vegetables",
+   "subcategory": "fruit",
+   "unit": "kg",
+   "price_inr": 70.0,
+   "piece_kg": 0.15
+  },
+  {
+   "id": "pineapple",
+   "name": "Pineapple",
+   "aliases": [
+    "ananas"
+   ],
+   "category": "vegetables",
+   "subcategory": "fruit",
+   "unit": "piece",
+   "price_inr": 60.0,
+   "piece_kg": 1.2
+  },
+  {
+   "id": "ripe_mango",
+   "name": "Ripe mango",
+   "aliases": [
+    "aam",
+    "mango"
+   ],
+   "category": "vegetables",
+   "subcategory": "fruit",
+   "unit": "kg",
+   "price_inr": 120.0,
+   "piece_kg": 0.3
+  },
+  {
+   "id": "sapota",
+   "name": "Sapota",
+   "aliases": [
+    "chikoo"
+   ],
+   "category": "vegetables",
+   "subcategory": "fruit",
+   "unit": "kg",
+   "price_inr": 80.0,
+   "piece_kg": 0.08
+  },
+  {
+   "id": "pear",
+   "name": "Pear",
+   "aliases": [
+    "nashpati"
+   ],
+   "category": "vegetables",
+   "subcategory": "fruit",
+   "unit": "kg",
+   "price_inr": 150.0,
+   "piece_kg": 0.2
+  },
+  {
+   "id": "kiwi",
+   "name": "Kiwi",
+   "aliases": [],
+   "category": "vegetables",
+   "subcategory": "fruit",
+   "unit": "piece",
+   "price_inr": 25.0,
+   "piece_kg": 0.08
+  },
+  {
+   "id": "strawberry",
+   "name": "Strawberry",
+   "aliases": [],
+   "category": "vegetables",
+   "subcategory": "fruit",
+   "unit": "kg",
+   "price_inr": 300.0
+  },
+  {
+   "id": "dragon_fruit",
+   "name": "Dragon fruit",
+   "aliases": [],
+   "category": "vegetables",
+   "subcategory": "fruit",
+   "unit": "piece",
+   "price_inr": 60.0
+  },
+  {
+   "id": "custard_apple",
+   "name": "Custard apple",
+   "aliases": [
+    "sitaphal"
+   ],
+   "category": "vegetables",
+   "subcategory": "fruit",
+   "unit": "kg",
+   "price_inr": 120.0
+  },
+  {
+   "id": "lychee",
+   "name": "Lychee",
+   "aliases": [],
+   "category": "vegetables",
+   "subcategory": "fruit",
+   "unit": "kg",
+   "price_inr": 200.0
+  },
+  {
+   "id": "plum",
+   "name": "Plum",
+   "aliases": [
+    "aloo bukhara"
+   ],
+   "category": "vegetables",
+   "subcategory": "fruit",
+   "unit": "kg",
+   "price_inr": 180.0
+  },
+  {
+   "id": "fresh_fig",
+   "name": "Fresh fig",
+   "aliases": [
+    "anjeer fresh"
+   ],
+   "category": "vegetables",
+   "subcategory": "fruit",
+   "unit": "kg",
+   "price_inr": 400.0
+  },
+  {
+   "id": "cherries",
+   "name": "Cherries",
+   "aliases": [],
+   "category": "vegetables",
+   "subcategory": "fruit",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "jamun",
+   "name": "Jamun",
+   "aliases": [
+    "java plum"
+   ],
+   "category": "vegetables",
+   "subcategory": "fruit",
+   "unit": "kg",
+   "price_inr": 200.0
+  },
+  {
+   "id": "ber",
+   "name": "Ber",
+   "aliases": [
+    "jujube"
+   ],
+   "category": "vegetables",
+   "subcategory": "fruit",
+   "unit": "kg",
+   "price_inr": 80.0
+  },
+  {
+   "id": "sona_masoori_rice",
+   "name": "Sona masoori rice",
+   "aliases": [
+    "rice",
+    "cooked rice",
+    "steamed rice"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "rice",
+   "unit": "kg",
+   "price_inr": 60.0
+  },
+  {
+   "id": "basmati_rice",
+   "name": "Basmati rice",
+   "aliases": [],
+   "category": "grains_pulses",
+   "subcategory": "rice",
+   "unit": "kg",
+   "price_inr": 120.0
+  },
+  {
+   "id": "ponni_rice",
+   "name": "Ponni rice",
+   "aliases": [
+    "raw rice"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "rice",
+   "unit": "kg",
+   "price_inr": 55.0
+  },
+  {
+   "id": "idli_rice",
+   "name": "Idli rice",
+   "aliases": [],
+   "category": "grains_pulses",
+   "subcategory": "rice",
+   "unit": "kg",
+   "price_inr": 50.0
+  },
+  {
+   "id": "parboiled_rice",
+   "name": "Parboiled rice",
+   "aliases": [
+    "boiled rice",
+    "ushna rice"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "rice",
+   "unit": "kg",
+   "price_inr": 55.0
+  },
+  {
+   "id": "brown_rice",
+   "name": "Brown rice",
+   "aliases": [],
+   "category": "grains_pulses",
+   "subcategory": "rice",
+   "unit": "kg",
+   "price_inr": 90.0
+  },
+  {
+   "id": "red_rice",
+   "name": "Red rice",
+   "aliases": [
+    "matta rice"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "rice",
+   "unit": "kg",
+   "price_inr": 90.0
+  },
+  {
+   "id": "black_rice",
+   "name": "Black rice",
+   "aliases": [],
+   "category": "grains_pulses",
+   "subcategory": "rice",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "thick_poha",
+   "name": "Thick poha",
+   "aliases": [
+    "rice flakes",
+    "aval",
+    "poha",
+    "flattened rice",
+    "beaten rice"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "rice",
+   "unit": "kg",
+   "price_inr": 60.0
+  },
+  {
+   "id": "thin_poha",
+   "name": "Thin poha",
+   "aliases": [],
+   "category": "grains_pulses",
+   "subcategory": "rice",
+   "unit": "kg",
+   "price_inr": 65.0
+  },
+  {
+   "id": "puffed_rice",
+   "name": "Puffed rice",
+   "aliases": [
+    "murmura",
+    "mamra",
+    "pori"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "rice",
+   "unit": "kg",
+   "price_inr": 90.0
+  },
+  {
+   "id": "rice_flour",
+   "name": "Rice flour",
+   "aliases": [
+    "arisi maavu"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "rice",
+   "unit": "kg",
+   "price_inr": 60.0
+  },
+  {
+   "id": "rice_rava",
+   "name": "Rice rava",
+   "aliases": [
+    "rice semolina"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "rice",
+   "unit": "kg",
+   "price_inr": 70.0
+  },
+  {
+   "id": "idli_rava",
+   "name": "Idli rava",
+   "aliases": [],
+   "category": "grains_pulses",
+   "subcategory": "rice",
+   "unit": "kg",
+   "price_inr": 60.0
+  },
+  {
+   "id": "broken_rice",
+   "name": "Broken rice",
+   "aliases": [
+    "nukka"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "rice",
+   "unit": "kg",
+   "price_inr": 40.0
+  },
+  {
+   "id": "sticky_rice",
+   "name": "Sticky rice",
+   "aliases": [],
+   "category": "grains_pulses",
+   "subcategory": "rice",
+   "unit": "kg",
+   "price_inr": 120.0
+  },
+  {
+   "id": "whole_wheat",
+   "name": "Whole wheat",
+   "aliases": [
+    "gehun",
+    "wheat grain"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "wheat and flour",
+   "unit": "kg",
+   "price_inr": 40.0
+  },
+  {
+   "id": "whole_wheat_flour",
+   "name": "Whole wheat flour",
+   "aliases": [
+    "atta",
+    "godhumai maavu",
+    "wheat flour"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "wheat and flour",
+   "unit": "kg",
+   "price_inr": 48.0
+  },
+  {
+   "id": "maida",
+   "name": "Maida",
+   "aliases": [
+    "refined flour",
+    "all purpose flour"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "wheat and flour",
+   "unit": "kg",
+   "price_inr": 45.0
+  },
+  {
+   "id": "semolina",
+   "name": "Semolina",
+   "aliases": [
+    "sooji",
+    "rava",
+    "suji"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "wheat and flour",
+   "unit": "kg",
+   "price_inr": 55.0
+  },
+  {
+   "id": "wheat_rava",
+   "name": "Wheat rava",
+   "aliases": [
+    "dalia",
+    "broken wheat"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "wheat and flour",
+   "unit": "kg",
+   "price_inr": 60.0
+  },
+  {
+   "id": "gram_flour",
+   "name": "Gram flour",
+   "aliases": [
+    "besan",
+    "kadalai maavu"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "wheat and flour",
+   "unit": "kg",
+   "price_inr": 90.0
+  },
+  {
+   "id": "corn_flour",
+   "name": "Corn flour",
+   "aliases": [
+    "makki ka atta",
+    "maize flour",
+    "makki flour",
+    "cornmeal"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "wheat and flour",
+   "unit": "kg",
+   "price_inr": 55.0
+  },
+  {
+   "id": "cornstarch",
+   "name": "Cornstarch",
+   "aliases": [
+    "corn starch"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "wheat and flour",
+   "unit": "kg",
+   "price_inr": 100.0
+  },
+  {
+   "id": "sattu",
+   "name": "Sattu",
+   "aliases": [
+    "roasted gram flour"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "wheat and flour",
+   "unit": "kg",
+   "price_inr": 110.0
+  },
+  {
+   "id": "multigrain_atta",
+   "name": "Multigrain atta",
+   "aliases": [],
+   "category": "grains_pulses",
+   "subcategory": "wheat and flour",
+   "unit": "kg",
+   "price_inr": 70.0
+  },
+  {
+   "id": "rye_flour",
+   "name": "Rye flour",
+   "aliases": [],
+   "category": "grains_pulses",
+   "subcategory": "wheat and flour",
+   "unit": "kg",
+   "price_inr": 180.0
+  },
+  {
+   "id": "almond_flour",
+   "name": "Almond flour",
+   "aliases": [],
+   "category": "grains_pulses",
+   "subcategory": "wheat and flour",
+   "unit": "kg",
+   "price_inr": 900.0
+  },
+  {
+   "id": "coconut_flour",
+   "name": "Coconut flour",
+   "aliases": [],
+   "category": "grains_pulses",
+   "subcategory": "wheat and flour",
+   "unit": "kg",
+   "price_inr": 350.0
+  },
+  {
+   "id": "finger_millet",
+   "name": "Finger millet",
+   "aliases": [
+    "ragi",
+    "nachni"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "millet and other grains",
+   "unit": "kg",
+   "price_inr": 70.0
+  },
+  {
+   "id": "ragi_flour",
+   "name": "Ragi flour",
+   "aliases": [
+    "finger millet flour"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "millet and other grains",
+   "unit": "kg",
+   "price_inr": 75.0
+  },
+  {
+   "id": "sorghum",
+   "name": "Sorghum",
+   "aliases": [
+    "jowar",
+    "cholam"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "millet and other grains",
+   "unit": "kg",
+   "price_inr": 60.0
+  },
+  {
+   "id": "jowar_flour",
+   "name": "Jowar flour",
+   "aliases": [
+    "sorghum flour"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "millet and other grains",
+   "unit": "kg",
+   "price_inr": 65.0
+  },
+  {
+   "id": "pearl_millet",
+   "name": "Pearl millet",
+   "aliases": [
+    "bajra",
+    "kambu"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "millet and other grains",
+   "unit": "kg",
+   "price_inr": 55.0
+  },
+  {
+   "id": "bajra_flour",
+   "name": "Bajra flour",
+   "aliases": [],
+   "category": "grains_pulses",
+   "subcategory": "millet and other grains",
+   "unit": "kg",
+   "price_inr": 60.0
+  },
+  {
+   "id": "foxtail_millet",
+   "name": "Foxtail millet",
+   "aliases": [
+    "kangni",
+    "thinai",
+    "navane"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "millet and other grains",
+   "unit": "kg",
+   "price_inr": 100.0
+  },
+  {
+   "id": "little_millet",
+   "name": "Little millet",
+   "aliases": [
+    "kutki",
+    "samai"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "millet and other grains",
+   "unit": "kg",
+   "price_inr": 110.0
+  },
+  {
+   "id": "barnyard_millet",
+   "name": "Barnyard millet",
+   "aliases": [
+    "sanwa",
+    "kuthiraivali"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "millet and other grains",
+   "unit": "kg",
+   "price_inr": 120.0
+  },
+  {
+   "id": "kodo_millet",
+   "name": "Kodo millet",
+   "aliases": [
+    "varagu"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "millet and other grains",
+   "unit": "kg",
+   "price_inr": 100.0
+  },
+  {
+   "id": "proso_millet",
+   "name": "Proso millet",
+   "aliases": [
+    "chena",
+    "panivaragu"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "millet and other grains",
+   "unit": "kg",
+   "price_inr": 110.0
+  },
+  {
+   "id": "oats",
+   "name": "Oats",
+   "aliases": [
+    "rolled oats"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "millet and other grains",
+   "unit": "kg",
+   "price_inr": 110.0
+  },
+  {
+   "id": "quinoa",
+   "name": "Quinoa",
+   "aliases": [],
+   "category": "grains_pulses",
+   "subcategory": "millet and other grains",
+   "unit": "kg",
+   "price_inr": 400.0
+  },
+  {
+   "id": "barley",
+   "name": "Barley",
+   "aliases": [
+    "jau"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "millet and other grains",
+   "unit": "kg",
+   "price_inr": 70.0
+  },
+  {
+   "id": "buckwheat_flour",
+   "name": "Buckwheat flour",
+   "aliases": [
+    "kuttu atta"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "millet and other grains",
+   "unit": "kg",
+   "price_inr": 130.0
+  },
+  {
+   "id": "water_chestnut_flour",
+   "name": "Water chestnut flour",
+   "aliases": [
+    "singhara atta"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "millet and other grains",
+   "unit": "kg",
+   "price_inr": 180.0
+  },
+  {
+   "id": "amaranth_flour",
+   "name": "Amaranth flour",
+   "aliases": [
+    "rajgira atta"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "millet and other grains",
+   "unit": "kg",
+   "price_inr": 150.0
+  },
+  {
+   "id": "vermicelli",
+   "name": "Vermicelli",
+   "aliases": [
+    "semiya",
+    "sevai"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "millet and other grains",
+   "unit": "kg",
+   "price_inr": 80.0
+  },
+  {
+   "id": "sabudana",
+   "name": "Sabudana",
+   "aliases": [
+    "tapioca pearls",
+    "sago"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "millet and other grains",
+   "unit": "kg",
+   "price_inr": 90.0
+  },
+  {
+   "id": "pasta",
+   "name": "Pasta",
+   "aliases": [
+    "penne",
+    "fusilli"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "millet and other grains",
+   "unit": "kg",
+   "price_inr": 150.0
+  },
+  {
+   "id": "macaroni",
+   "name": "Macaroni",
+   "aliases": [],
+   "category": "grains_pulses",
+   "subcategory": "millet and other grains",
+   "unit": "kg",
+   "price_inr": 100.0
+  },
+  {
+   "id": "spaghetti",
+   "name": "Spaghetti",
+   "aliases": [],
+   "category": "grains_pulses",
+   "subcategory": "millet and other grains",
+   "unit": "kg",
+   "price_inr": 150.0
+  },
+  {
+   "id": "corn_grits",
+   "name": "Corn grits",
+   "aliases": [
+    "makai dalia"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "millet and other grains",
+   "unit": "kg",
+   "price_inr": 60.0
+  },
+  {
+   "id": "cornflakes",
+   "name": "Cornflakes",
+   "aliases": [],
+   "category": "grains_pulses",
+   "subcategory": "millet and other grains",
+   "unit": "kg",
+   "price_inr": 350.0
+  },
+  {
+   "id": "muesli",
+   "name": "Muesli",
+   "aliases": [],
+   "category": "grains_pulses",
+   "subcategory": "millet and other grains",
+   "unit": "kg",
+   "price_inr": 350.0
+  },
+  {
+   "id": "toor_dal",
+   "name": "Toor dal",
+   "aliases": [
+    "arhar dal",
+    "pigeon pea",
+    "tuvaram paruppu",
+    "toor",
+    "tur dal",
+    "arhar",
+    "pigeon peas"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "pulses",
+   "unit": "kg",
+   "price_inr": 160.0
+  },
+  {
+   "id": "chana_dal",
+   "name": "Chana dal",
+   "aliases": [
+    "bengal gram split",
+    "kadalai paruppu",
+    "chana"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "pulses",
+   "unit": "kg",
+   "price_inr": 100.0
+  },
+  {
+   "id": "moong_dal",
+   "name": "Moong dal",
+   "aliases": [
+    "yellow moong",
+    "split green gram",
+    "pasi paruppu",
+    "moong"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "pulses",
+   "unit": "kg",
+   "price_inr": 120.0
+  },
+  {
+   "id": "whole_moong",
+   "name": "Whole moong",
+   "aliases": [
+    "green gram",
+    "sabut moong",
+    "pachai payaru"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "pulses",
+   "unit": "kg",
+   "price_inr": 110.0
+  },
+  {
+   "id": "moong_dal_with_skin",
+   "name": "Moong dal with skin",
+   "aliases": [
+    "chilka moong"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "pulses",
+   "unit": "kg",
+   "price_inr": 110.0
+  },
+  {
+   "id": "urad_dal",
+   "name": "Urad dal",
+   "aliases": [
+    "white urad dal",
+    "ulutham paruppu",
+    "urad",
+    "split urad dal"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "pulses",
+   "unit": "kg",
+   "price_inr": 130.0
+  },
+  {
+   "id": "whole_urad",
+   "name": "Whole urad",
+   "aliases": [
+    "black urad",
+    "sabut urad",
+    "kali dal"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "pulses",
+   "unit": "kg",
+   "price_inr": 120.0
+  },
+  {
+   "id": "masoor_dal",
+   "name": "Masoor dal",
+   "aliases": [
+    "red lentil",
+    "mysore dal"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "pulses",
+   "unit": "kg",
+   "price_inr": 100.0
+  },
+  {
+   "id": "whole_masoor",
+   "name": "Whole masoor",
+   "aliases": [
+    "brown lentil"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "pulses",
+   "unit": "kg",
+   "price_inr": 100.0
+  },
+  {
+   "id": "kabuli_chana",
+   "name": "Kabuli chana",
+   "aliases": [
+    "white chickpea",
+    "chole",
+    "kondakadalai",
+    "chickpeas",
+    "chickpea",
+    "garbanzo beans",
+    "chole"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "pulses",
+   "unit": "kg",
+   "price_inr": 120.0
+  },
+  {
+   "id": "kala_chana",
+   "name": "Kala chana",
+   "aliases": [
+    "black chickpea",
+    "desi chana"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "pulses",
+   "unit": "kg",
+   "price_inr": 90.0
+  },
+  {
+   "id": "rajma",
+   "name": "Rajma",
+   "aliases": [
+    "kidney beans"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "pulses",
+   "unit": "kg",
+   "price_inr": 140.0
+  },
+  {
+   "id": "red_rajma",
+   "name": "Red rajma",
+   "aliases": [
+    "red kidney beans"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "pulses",
+   "unit": "kg",
+   "price_inr": 140.0
+  },
+  {
+   "id": "lobia",
+   "name": "Lobia",
+   "aliases": [
+    "black eyed peas",
+    "karamani",
+    "chawli"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "pulses",
+   "unit": "kg",
+   "price_inr": 110.0
+  },
+  {
+   "id": "dried_green_peas",
+   "name": "Dried green peas",
+   "aliases": [
+    "sukha matar"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "pulses",
+   "unit": "kg",
+   "price_inr": 90.0
+  },
+  {
+   "id": "white_peas",
+   "name": "White peas",
+   "aliases": [
+    "vatana",
+    "safed vatana"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "pulses",
+   "unit": "kg",
+   "price_inr": 90.0
+  },
+  {
+   "id": "horse_gram",
+   "name": "Horse gram",
+   "aliases": [
+    "kulthi",
+    "kollu",
+    "ulavalu"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "pulses",
+   "unit": "kg",
+   "price_inr": 100.0
+  },
+  {
+   "id": "moth_beans",
+   "name": "Moth beans",
+   "aliases": [
+    "matki",
+    "moth"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "pulses",
+   "unit": "kg",
+   "price_inr": 110.0
+  },
+  {
+   "id": "soya_chunks",
+   "name": "Soya chunks",
+   "aliases": [
+    "soya nuggets",
+    "meal maker"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "pulses",
+   "unit": "kg",
+   "price_inr": 140.0
+  },
+  {
+   "id": "soybean",
+   "name": "Soybean",
+   "aliases": [],
+   "category": "grains_pulses",
+   "subcategory": "pulses",
+   "unit": "kg",
+   "price_inr": 100.0
+  },
+  {
+   "id": "val_beans",
+   "name": "Val beans",
+   "aliases": [
+    "field beans",
+    "avarekalu"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "pulses",
+   "unit": "kg",
+   "price_inr": 130.0
+  },
+  {
+   "id": "roasted_chana",
+   "name": "Roasted chana",
+   "aliases": [
+    "bhuna chana",
+    "pottukadalai",
+    "roasted gram"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "pulses",
+   "unit": "kg",
+   "price_inr": 120.0
+  },
+  {
+   "id": "raw_peanuts",
+   "name": "Raw peanuts",
+   "aliases": [
+    "groundnut",
+    "moongfali",
+    "verkadalai",
+    "peanuts",
+    "peanut"
+   ],
+   "category": "grains_pulses",
+   "subcategory": "pulses",
+   "unit": "kg",
+   "price_inr": 130.0
+  },
+  {
+   "id": "full_cream_milk",
+   "name": "Full cream milk",
+   "aliases": [
+    "whole milk",
+    "doodh",
+    "milk"
+   ],
+   "category": "dairy",
+   "subcategory": "milk and curd",
+   "unit": "litre",
+   "price_inr": 66.0
+  },
+  {
+   "id": "toned_milk",
+   "name": "Toned milk",
+   "aliases": [],
+   "category": "dairy",
+   "subcategory": "milk and curd",
+   "unit": "litre",
+   "price_inr": 56.0
+  },
+  {
+   "id": "double_toned_milk",
+   "name": "Double toned milk",
+   "aliases": [],
+   "category": "dairy",
+   "subcategory": "milk and curd",
+   "unit": "litre",
+   "price_inr": 50.0
+  },
+  {
+   "id": "curd",
+   "name": "Curd",
+   "aliases": [
+    "dahi",
+    "yogurt",
+    "thayir"
+   ],
+   "category": "dairy",
+   "subcategory": "milk and curd",
+   "unit": "kg",
+   "price_inr": 80.0
+  },
+  {
+   "id": "toned_curd",
+   "name": "Toned curd",
+   "aliases": [],
+   "category": "dairy",
+   "subcategory": "milk and curd",
+   "unit": "kg",
+   "price_inr": 70.0
+  },
+  {
+   "id": "buttermilk",
+   "name": "Buttermilk",
+   "aliases": [
+    "chaas",
+    "mor",
+    "majjiga"
+   ],
+   "category": "dairy",
+   "subcategory": "milk and curd",
+   "unit": "litre",
+   "price_inr": 30.0
+  },
+  {
+   "id": "lassi",
+   "name": "Lassi",
+   "aliases": [],
+   "category": "dairy",
+   "subcategory": "milk and curd",
+   "unit": "litre",
+   "price_inr": 80.0
+  },
+  {
+   "id": "greek_yogurt",
+   "name": "Greek yogurt",
+   "aliases": [],
+   "category": "dairy",
+   "subcategory": "milk and curd",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "fresh_cream",
+   "name": "Fresh cream",
+   "aliases": [
+    "malai",
+    "cream",
+    "cooking cream"
+   ],
+   "category": "dairy",
+   "subcategory": "milk and curd",
+   "unit": "litre",
+   "price_inr": 220.0
+  },
+  {
+   "id": "milk_powder",
+   "name": "Milk powder",
+   "aliases": [],
+   "category": "dairy",
+   "subcategory": "milk and curd",
+   "unit": "kg",
+   "price_inr": 400.0
+  },
+  {
+   "id": "condensed_milk",
+   "name": "Condensed milk",
+   "aliases": [],
+   "category": "dairy",
+   "subcategory": "milk and curd",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "khoya",
+   "name": "Khoya",
+   "aliases": [
+    "mawa",
+    "khova"
+   ],
+   "category": "dairy",
+   "subcategory": "milk and curd",
+   "unit": "kg",
+   "price_inr": 450.0
+  },
+  {
+   "id": "skimmed_milk",
+   "name": "Skimmed milk",
+   "aliases": [],
+   "category": "dairy",
+   "subcategory": "milk and curd",
+   "unit": "litre",
+   "price_inr": 55.0
+  },
+  {
+   "id": "flavoured_milk",
+   "name": "Flavoured milk",
+   "aliases": [],
+   "category": "dairy",
+   "subcategory": "milk and curd",
+   "unit": "litre",
+   "price_inr": 90.0
+  },
+  {
+   "id": "paneer",
+   "name": "Paneer",
+   "aliases": [
+    "cottage cheese"
+   ],
+   "category": "dairy",
+   "subcategory": "paneer, ghee and cheese",
+   "unit": "kg",
+   "price_inr": 380.0
+  },
+  {
+   "id": "ghee",
+   "name": "Ghee",
+   "aliases": [
+    "clarified butter",
+    "cow ghee"
+   ],
+   "category": "dairy",
+   "subcategory": "paneer, ghee and cheese",
+   "unit": "kg",
+   "price_inr": 650.0
+  },
+  {
+   "id": "buffalo_ghee",
+   "name": "Buffalo ghee",
+   "aliases": [],
+   "category": "dairy",
+   "subcategory": "paneer, ghee and cheese",
+   "unit": "kg",
+   "price_inr": 700.0
+  },
+  {
+   "id": "butter",
+   "name": "Butter",
+   "aliases": [
+    "white butter",
+    "makhan"
+   ],
+   "category": "dairy",
+   "subcategory": "paneer, ghee and cheese",
+   "unit": "kg",
+   "price_inr": 550.0
+  },
+  {
+   "id": "salted_butter",
+   "name": "Salted butter",
+   "aliases": [],
+   "category": "dairy",
+   "subcategory": "paneer, ghee and cheese",
+   "unit": "kg",
+   "price_inr": 550.0
+  },
+  {
+   "id": "cheese_slices",
+   "name": "Cheese slices",
+   "aliases": [
+    "processed cheese slices"
+   ],
+   "category": "dairy",
+   "subcategory": "paneer, ghee and cheese",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "processed_cheese_block",
+   "name": "Processed cheese block",
+   "aliases": [
+    "cheddar"
+   ],
+   "category": "dairy",
+   "subcategory": "paneer, ghee and cheese",
+   "unit": "kg",
+   "price_inr": 450.0
+  },
+  {
+   "id": "mozzarella",
+   "name": "Mozzarella",
+   "aliases": [
+    "pizza cheese"
+   ],
+   "category": "dairy",
+   "subcategory": "paneer, ghee and cheese",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "cheese_spread",
+   "name": "Cheese spread",
+   "aliases": [],
+   "category": "dairy",
+   "subcategory": "paneer, ghee and cheese",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "cream_cheese",
+   "name": "Cream cheese",
+   "aliases": [],
+   "category": "dairy",
+   "subcategory": "paneer, ghee and cheese",
+   "unit": "kg",
+   "price_inr": 700.0
+  },
+  {
+   "id": "parmesan",
+   "name": "Parmesan",
+   "aliases": [],
+   "category": "dairy",
+   "subcategory": "paneer, ghee and cheese",
+   "unit": "kg",
+   "price_inr": 1500.0
+  },
+  {
+   "id": "whey_protein",
+   "name": "Whey protein",
+   "aliases": [],
+   "category": "dairy",
+   "subcategory": "paneer, ghee and cheese",
+   "unit": "kg",
+   "price_inr": 2000.0
+  },
+  {
+   "id": "egg",
+   "name": "Egg",
+   "aliases": [
+    "anda",
+    "muttai"
+   ],
+   "category": "others",
+   "subcategory": "egg, meat and fish",
+   "unit": "piece",
+   "price_inr": 7.0
+  },
+  {
+   "id": "chicken_with_bone",
+   "name": "Chicken with bone",
+   "aliases": [
+    "chicken curry cut",
+    "chicken"
+   ],
+   "category": "others",
+   "subcategory": "egg, meat and fish",
+   "unit": "kg",
+   "price_inr": 220.0
+  },
+  {
+   "id": "boneless_chicken",
+   "name": "Boneless chicken",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "egg, meat and fish",
+   "unit": "kg",
+   "price_inr": 330.0
+  },
+  {
+   "id": "chicken_breast",
+   "name": "Chicken breast",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "egg, meat and fish",
+   "unit": "kg",
+   "price_inr": 350.0
+  },
+  {
+   "id": "chicken_liver",
+   "name": "Chicken liver",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "egg, meat and fish",
+   "unit": "kg",
+   "price_inr": 180.0
+  },
+  {
+   "id": "mutton",
+   "name": "Mutton",
+   "aliases": [
+    "goat meat"
+   ],
+   "category": "others",
+   "subcategory": "egg, meat and fish",
+   "unit": "kg",
+   "price_inr": 800.0
+  },
+  {
+   "id": "lamb",
+   "name": "Lamb",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "egg, meat and fish",
+   "unit": "kg",
+   "price_inr": 900.0
+  },
+  {
+   "id": "rohu",
+   "name": "Rohu",
+   "aliases": [
+    "rohu fish"
+   ],
+   "category": "others",
+   "subcategory": "egg, meat and fish",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "catla",
+   "name": "Catla",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "egg, meat and fish",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "pomfret",
+   "name": "Pomfret",
+   "aliases": [
+    "paplet"
+   ],
+   "category": "others",
+   "subcategory": "egg, meat and fish",
+   "unit": "kg",
+   "price_inr": 700.0
+  },
+  {
+   "id": "seer_fish",
+   "name": "Seer fish",
+   "aliases": [
+    "surmai",
+    "vanjaram",
+    "king fish"
+   ],
+   "category": "others",
+   "subcategory": "egg, meat and fish",
+   "unit": "kg",
+   "price_inr": 900.0
+  },
+  {
+   "id": "sardine",
+   "name": "Sardine",
+   "aliases": [
+    "mathi",
+    "tarli"
+   ],
+   "category": "others",
+   "subcategory": "egg, meat and fish",
+   "unit": "kg",
+   "price_inr": 200.0
+  },
+  {
+   "id": "mackerel",
+   "name": "Mackerel",
+   "aliases": [
+    "bangda",
+    "ayala",
+    "kanangeluthi"
+   ],
+   "category": "others",
+   "subcategory": "egg, meat and fish",
+   "unit": "kg",
+   "price_inr": 220.0
+  },
+  {
+   "id": "prawns",
+   "name": "Prawns",
+   "aliases": [
+    "shrimp",
+    "jhinga",
+    "eral"
+   ],
+   "category": "others",
+   "subcategory": "egg, meat and fish",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "crab",
+   "name": "Crab",
+   "aliases": [
+    "nandu"
+   ],
+   "category": "others",
+   "subcategory": "egg, meat and fish",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "tuna",
+   "name": "Tuna",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "egg, meat and fish",
+   "unit": "kg",
+   "price_inr": 400.0
+  },
+  {
+   "id": "basa",
+   "name": "Basa",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "egg, meat and fish",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "tilapia",
+   "name": "Tilapia",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "egg, meat and fish",
+   "unit": "kg",
+   "price_inr": 200.0
+  },
+  {
+   "id": "squid",
+   "name": "Squid",
+   "aliases": [
+    "calamari"
+   ],
+   "category": "others",
+   "subcategory": "egg, meat and fish",
+   "unit": "kg",
+   "price_inr": 400.0
+  },
+  {
+   "id": "anchovies",
+   "name": "Anchovies",
+   "aliases": [
+    "nethili",
+    "mandeli"
+   ],
+   "category": "others",
+   "subcategory": "egg, meat and fish",
+   "unit": "kg",
+   "price_inr": 300.0
+  },
+  {
+   "id": "hilsa",
+   "name": "Hilsa",
+   "aliases": [
+    "ilish"
+   ],
+   "category": "others",
+   "subcategory": "egg, meat and fish",
+   "unit": "kg",
+   "price_inr": 1500.0
+  },
+  {
+   "id": "salmon",
+   "name": "Salmon",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "egg, meat and fish",
+   "unit": "kg",
+   "price_inr": 1500.0
+  },
+  {
+   "id": "dry_fish",
+   "name": "Dry fish",
+   "aliases": [
+    "karuvadu",
+    "sukka bombil"
+   ],
+   "category": "others",
+   "subcategory": "egg, meat and fish",
+   "unit": "kg",
+   "price_inr": 800.0
+  },
+  {
+   "id": "duck_egg",
+   "name": "Duck egg",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "egg, meat and fish",
+   "unit": "piece",
+   "price_inr": 12.0
+  },
+  {
+   "id": "quail_egg",
+   "name": "Quail egg",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "egg, meat and fish",
+   "unit": "piece",
+   "price_inr": 4.0
+  },
+  {
+   "id": "cumin_seeds",
+   "name": "Cumin seeds",
+   "aliases": [
+    "jeera",
+    "seeragam",
+    "cumin",
+    "cumin seed"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "mustard_seeds",
+   "name": "Mustard seeds",
+   "aliases": [
+    "rai",
+    "sarson",
+    "kadugu",
+    "mustard"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 130.0
+  },
+  {
+   "id": "fenugreek_seeds",
+   "name": "Fenugreek seeds",
+   "aliases": [
+    "methi seeds",
+    "vendhayam",
+    "fenugreek"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 120.0
+  },
+  {
+   "id": "fennel_seeds",
+   "name": "Fennel seeds",
+   "aliases": [
+    "saunf",
+    "sombu",
+    "fennel"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 300.0
+  },
+  {
+   "id": "coriander_seeds",
+   "name": "Coriander seeds",
+   "aliases": [
+    "dhania",
+    "malli",
+    "coriander"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 200.0
+  },
+  {
+   "id": "black_pepper",
+   "name": "Black pepper",
+   "aliases": [
+    "kali mirch",
+    "milagu",
+    "pepper"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 800.0
+  },
+  {
+   "id": "white_pepper",
+   "name": "White pepper",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 1100.0
+  },
+  {
+   "id": "green_cardamom",
+   "name": "Green cardamom",
+   "aliases": [
+    "elaichi",
+    "yelakkai",
+    "cardamom",
+    "elaichi"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 3000.0
+  },
+  {
+   "id": "black_cardamom",
+   "name": "Black cardamom",
+   "aliases": [
+    "badi elaichi"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 1600.0
+  },
+  {
+   "id": "cloves",
+   "name": "Cloves",
+   "aliases": [
+    "laung",
+    "kirambu"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 1000.0
+  },
+  {
+   "id": "cinnamon_stick",
+   "name": "Cinnamon stick",
+   "aliases": [
+    "dalchini",
+    "pattai",
+    "cinnamon"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "cassia_bark",
+   "name": "Cassia bark",
+   "aliases": [
+    "taj"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "bay_leaf",
+   "name": "Bay leaf",
+   "aliases": [
+    "tej patta",
+    "biryani ilai"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 200.0,
+   "piece_kg": 0.0005
+  },
+  {
+   "id": "star_anise",
+   "name": "Star anise",
+   "aliases": [
+    "chakri phool",
+    "annasi poo"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 800.0
+  },
+  {
+   "id": "mace",
+   "name": "Mace",
+   "aliases": [
+    "javitri"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 3000.0
+  },
+  {
+   "id": "nutmeg",
+   "name": "Nutmeg",
+   "aliases": [
+    "jaiphal",
+    "jathikai"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 1500.0
+  },
+  {
+   "id": "dried_red_chilli",
+   "name": "Dried red chilli",
+   "aliases": [
+    "sabut lal mirch",
+    "vara milagai",
+    "red chilli",
+    "red chili",
+    "dry red chilli",
+    "dry red chili",
+    "whole red chilli"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 300.0,
+   "piece_kg": 0.003
+  },
+  {
+   "id": "byadgi_chilli",
+   "name": "Byadgi chilli",
+   "aliases": [
+    "byadgi mirch"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 450.0
+  },
+  {
+   "id": "guntur_chilli",
+   "name": "Guntur chilli",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 280.0
+  },
+  {
+   "id": "kashmiri_chilli",
+   "name": "Kashmiri chilli",
+   "aliases": [
+    "kashmiri mirch"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "poppy_seeds",
+   "name": "Poppy seeds",
+   "aliases": [
+    "khus khus",
+    "gasagasalu"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 1100.0
+  },
+  {
+   "id": "white_sesame_seeds",
+   "name": "White sesame seeds",
+   "aliases": [
+    "til",
+    "ellu",
+    "sesame",
+    "sesame seeds",
+    "gingelly seeds"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 220.0
+  },
+  {
+   "id": "black_sesame_seeds",
+   "name": "Black sesame seeds",
+   "aliases": [
+    "kala til"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "carom_seeds",
+   "name": "Carom seeds",
+   "aliases": [
+    "ajwain",
+    "omam"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 350.0
+  },
+  {
+   "id": "nigella_seeds",
+   "name": "Nigella seeds",
+   "aliases": [
+    "kalonji",
+    "karunjeeragam"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 400.0
+  },
+  {
+   "id": "asafoetida",
+   "name": "Asafoetida",
+   "aliases": [
+    "hing",
+    "perungayam",
+    "asafetida"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 2500.0
+  },
+  {
+   "id": "black_cumin",
+   "name": "Black cumin",
+   "aliases": [
+    "shahi jeera",
+    "kala jeera"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 1200.0
+  },
+  {
+   "id": "stone_flower",
+   "name": "Stone flower",
+   "aliases": [
+    "kalpasi",
+    "dagad phool"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 800.0
+  },
+  {
+   "id": "dried_mango_powder",
+   "name": "Dried mango powder",
+   "aliases": [
+    "amchur"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 400.0
+  },
+  {
+   "id": "dried_pomegranate_seeds",
+   "name": "Dried pomegranate seeds",
+   "aliases": [
+    "anardana"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "tamarind",
+   "name": "Tamarind",
+   "aliases": [
+    "imli",
+    "puli",
+    "tamarind pulp"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 200.0
+  },
+  {
+   "id": "kokum",
+   "name": "Kokum",
+   "aliases": [
+    "kokam",
+    "punarpuli"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "dried_fenugreek_leaves",
+   "name": "Dried fenugreek leaves",
+   "aliases": [
+    "kasuri methi"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "dry_ginger",
+   "name": "Dry ginger",
+   "aliases": [
+    "sonth",
+    "sukku"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 400.0
+  },
+  {
+   "id": "saffron",
+   "name": "Saffron",
+   "aliases": [
+    "kesar"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "gram",
+   "price_inr": 350.0
+  },
+  {
+   "id": "dried_amla",
+   "name": "Dried amla",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 400.0
+  },
+  {
+   "id": "long_pepper",
+   "name": "Long pepper",
+   "aliases": [
+    "pippali",
+    "thippili"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 900.0
+  },
+  {
+   "id": "cubeb_pepper",
+   "name": "Cubeb pepper",
+   "aliases": [
+    "kabab chini"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 1500.0
+  },
+  {
+   "id": "marathi_moggu",
+   "name": "Marathi moggu",
+   "aliases": [
+    "kapok buds"
+   ],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 1500.0
+  },
+  {
+   "id": "dried_curry_leaves",
+   "name": "Dried curry leaves",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 400.0
+  },
+  {
+   "id": "dried_mint",
+   "name": "Dried mint",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "whole spices",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "turmeric_powder",
+   "name": "Turmeric powder",
+   "aliases": [
+    "haldi",
+    "manjal podi",
+    "turmeric"
+   ],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 220.0
+  },
+  {
+   "id": "raw_turmeric",
+   "name": "Raw turmeric",
+   "aliases": [
+    "kachi haldi"
+   ],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 100.0
+  },
+  {
+   "id": "turmeric_whole",
+   "name": "Turmeric whole",
+   "aliases": [
+    "haldi gaanth"
+   ],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 200.0
+  },
+  {
+   "id": "red_chilli_powder",
+   "name": "Red chilli powder",
+   "aliases": [
+    "lal mirch powder",
+    "milagai thool",
+    "chili powder",
+    "chilli powder",
+    "red chili powder"
+   ],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 350.0
+  },
+  {
+   "id": "kashmiri_chilli_powder",
+   "name": "Kashmiri chilli powder",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "coriander_powder",
+   "name": "Coriander powder",
+   "aliases": [
+    "dhania powder",
+    "malli thool"
+   ],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 200.0
+  },
+  {
+   "id": "cumin_powder",
+   "name": "Cumin powder",
+   "aliases": [
+    "jeera powder"
+   ],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 650.0
+  },
+  {
+   "id": "black_pepper_powder",
+   "name": "Black pepper powder",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 900.0
+  },
+  {
+   "id": "garam_masala",
+   "name": "Garam masala",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "sambar_powder",
+   "name": "Sambar powder",
+   "aliases": [
+    "sambhar powder"
+   ],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 400.0
+  },
+  {
+   "id": "rasam_powder",
+   "name": "Rasam powder",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 400.0
+  },
+  {
+   "id": "curry_powder",
+   "name": "Curry powder",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 400.0
+  },
+  {
+   "id": "chaat_masala",
+   "name": "Chaat masala",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "chana_masala",
+   "name": "Chana masala",
+   "aliases": [
+    "chole masala"
+   ],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "rajma_masala",
+   "name": "Rajma masala",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "pav_bhaji_masala",
+   "name": "Pav bhaji masala",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "biryani_masala",
+   "name": "Biryani masala",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "kitchen_king_masala",
+   "name": "Kitchen king masala",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "tandoori_masala",
+   "name": "Tandoori masala",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "meat_masala",
+   "name": "Meat masala",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "chicken_masala",
+   "name": "Chicken masala",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "fish_masala",
+   "name": "Fish masala",
+   "aliases": [
+    "fish curry masala"
+   ],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "bisi_bele_bath_powder",
+   "name": "Bisi bele bath powder",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 450.0
+  },
+  {
+   "id": "vangi_bath_powder",
+   "name": "Vangi bath powder",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 450.0
+  },
+  {
+   "id": "puliyogare_powder",
+   "name": "Puliyogare powder",
+   "aliases": [
+    "tamarind rice powder"
+   ],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 450.0
+  },
+  {
+   "id": "idli_podi",
+   "name": "Idli podi",
+   "aliases": [
+    "gunpowder",
+    "milagai podi"
+   ],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 450.0
+  },
+  {
+   "id": "kerala_sambar_masala",
+   "name": "Kerala sambar masala",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 450.0
+  },
+  {
+   "id": "chettinad_masala",
+   "name": "Chettinad masala",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 550.0
+  },
+  {
+   "id": "goda_masala",
+   "name": "Goda masala",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 550.0
+  },
+  {
+   "id": "kolhapuri_masala",
+   "name": "Kolhapuri masala",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 550.0
+  },
+  {
+   "id": "dabeli_masala",
+   "name": "Dabeli masala",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "tea_masala",
+   "name": "Tea masala",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "milk_masala",
+   "name": "Milk masala",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 900.0
+  },
+  {
+   "id": "jaljeera_powder",
+   "name": "Jaljeera powder",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 450.0
+  },
+  {
+   "id": "sabzi_masala",
+   "name": "Sabzi masala",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 450.0
+  },
+  {
+   "id": "paneer_masala",
+   "name": "Paneer masala",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "dal_tadka_masala",
+   "name": "Dal tadka masala",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "garlic_powder",
+   "name": "Garlic powder",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 400.0
+  },
+  {
+   "id": "onion_powder",
+   "name": "Onion powder",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 350.0
+  },
+  {
+   "id": "ginger_powder",
+   "name": "Ginger powder",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 400.0
+  },
+  {
+   "id": "red_chilli_flakes",
+   "name": "Red chilli flakes",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 400.0
+  },
+  {
+   "id": "oregano",
+   "name": "Oregano",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "mixed_herbs",
+   "name": "Mixed herbs",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 800.0
+  },
+  {
+   "id": "italian_seasoning",
+   "name": "Italian seasoning",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 800.0
+  },
+  {
+   "id": "dried_basil",
+   "name": "Dried basil",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 800.0
+  },
+  {
+   "id": "paprika",
+   "name": "Paprika",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 700.0
+  },
+  {
+   "id": "cinnamon_powder",
+   "name": "Cinnamon powder",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 700.0
+  },
+  {
+   "id": "cardamom_powder",
+   "name": "Cardamom powder",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 3200.0
+  },
+  {
+   "id": "cloves_powder",
+   "name": "Cloves powder",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 1100.0
+  },
+  {
+   "id": "nutmeg_powder",
+   "name": "Nutmeg powder",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 1600.0
+  },
+  {
+   "id": "black_salt",
+   "name": "Black salt",
+   "aliases": [
+    "kala namak"
+   ],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 60.0
+  },
+  {
+   "id": "rock_salt",
+   "name": "Rock salt",
+   "aliases": [
+    "sendha namak"
+   ],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 60.0
+  },
+  {
+   "id": "iodized_salt",
+   "name": "Iodized salt",
+   "aliases": [
+    "salt",
+    "namak",
+    "uppu"
+   ],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 22.0
+  },
+  {
+   "id": "table_salt",
+   "name": "Table salt",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 22.0
+  },
+  {
+   "id": "sea_salt",
+   "name": "Sea salt",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 60.0
+  },
+  {
+   "id": "himalayan_pink_salt",
+   "name": "Himalayan pink salt",
+   "aliases": [],
+   "category": "spices",
+   "subcategory": "ground spices and masalas",
+   "unit": "kg",
+   "price_inr": 120.0
+  },
+  {
+   "id": "sunflower_oil",
+   "name": "Sunflower oil",
+   "aliases": [],
+   "category": "oils",
+   "subcategory": "cooking oil and fat",
+   "unit": "litre",
+   "price_inr": 130.0
+  },
+  {
+   "id": "groundnut_oil",
+   "name": "Groundnut oil",
+   "aliases": [
+    "peanut oil",
+    "kadalai ennai"
+   ],
+   "category": "oils",
+   "subcategory": "cooking oil and fat",
+   "unit": "litre",
+   "price_inr": 190.0
+  },
+  {
+   "id": "mustard_oil",
+   "name": "Mustard oil",
+   "aliases": [
+    "sarson ka tel",
+    "kadugu ennai"
+   ],
+   "category": "oils",
+   "subcategory": "cooking oil and fat",
+   "unit": "litre",
+   "price_inr": 160.0
+  },
+  {
+   "id": "kachi_ghani_mustard_oil",
+   "name": "Kachi ghani mustard oil",
+   "aliases": [],
+   "category": "oils",
+   "subcategory": "cooking oil and fat",
+   "unit": "litre",
+   "price_inr": 170.0
+  },
+  {
+   "id": "coconut_oil",
+   "name": "Coconut oil",
+   "aliases": [
+    "thengai ennai"
+   ],
+   "category": "oils",
+   "subcategory": "cooking oil and fat",
+   "unit": "litre",
+   "price_inr": 220.0
+  },
+  {
+   "id": "sesame_oil",
+   "name": "Sesame oil",
+   "aliases": [
+    "gingelly oil",
+    "til oil",
+    "nallennai"
+   ],
+   "category": "oils",
+   "subcategory": "cooking oil and fat",
+   "unit": "litre",
+   "price_inr": 380.0
+  },
+  {
+   "id": "rice_bran_oil",
+   "name": "Rice bran oil",
+   "aliases": [],
+   "category": "oils",
+   "subcategory": "cooking oil and fat",
+   "unit": "litre",
+   "price_inr": 140.0
+  },
+  {
+   "id": "palm_oil",
+   "name": "Palm oil",
+   "aliases": [],
+   "category": "oils",
+   "subcategory": "cooking oil and fat",
+   "unit": "litre",
+   "price_inr": 110.0
+  },
+  {
+   "id": "soybean_oil",
+   "name": "Soybean oil",
+   "aliases": [],
+   "category": "oils",
+   "subcategory": "cooking oil and fat",
+   "unit": "litre",
+   "price_inr": 120.0
+  },
+  {
+   "id": "corn_oil",
+   "name": "Corn oil",
+   "aliases": [],
+   "category": "oils",
+   "subcategory": "cooking oil and fat",
+   "unit": "litre",
+   "price_inr": 200.0
+  },
+  {
+   "id": "canola_oil",
+   "name": "Canola oil",
+   "aliases": [],
+   "category": "oils",
+   "subcategory": "cooking oil and fat",
+   "unit": "litre",
+   "price_inr": 180.0
+  },
+  {
+   "id": "safflower_oil",
+   "name": "Safflower oil",
+   "aliases": [],
+   "category": "oils",
+   "subcategory": "cooking oil and fat",
+   "unit": "litre",
+   "price_inr": 250.0
+  },
+  {
+   "id": "olive_oil",
+   "name": "Olive oil",
+   "aliases": [
+    "extra virgin olive oil"
+   ],
+   "category": "oils",
+   "subcategory": "cooking oil and fat",
+   "unit": "litre",
+   "price_inr": 900.0
+  },
+  {
+   "id": "pomace_olive_oil",
+   "name": "Pomace olive oil",
+   "aliases": [],
+   "category": "oils",
+   "subcategory": "cooking oil and fat",
+   "unit": "litre",
+   "price_inr": 700.0
+  },
+  {
+   "id": "vanaspati",
+   "name": "Vanaspati",
+   "aliases": [
+    "dalda",
+    "hydrogenated fat"
+   ],
+   "category": "oils",
+   "subcategory": "cooking oil and fat",
+   "unit": "kg",
+   "price_inr": 120.0
+  },
+  {
+   "id": "margarine",
+   "name": "Margarine",
+   "aliases": [],
+   "category": "oils",
+   "subcategory": "cooking oil and fat",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "cold_pressed_groundnut_oil",
+   "name": "Cold pressed groundnut oil",
+   "aliases": [],
+   "category": "oils",
+   "subcategory": "cooking oil and fat",
+   "unit": "litre",
+   "price_inr": 350.0
+  },
+  {
+   "id": "cold_pressed_coconut_oil",
+   "name": "Cold pressed coconut oil",
+   "aliases": [],
+   "category": "oils",
+   "subcategory": "cooking oil and fat",
+   "unit": "litre",
+   "price_inr": 400.0
+  },
+  {
+   "id": "cold_pressed_sesame_oil",
+   "name": "Cold pressed sesame oil",
+   "aliases": [],
+   "category": "oils",
+   "subcategory": "cooking oil and fat",
+   "unit": "litre",
+   "price_inr": 600.0
+  },
+  {
+   "id": "refined_oil",
+   "name": "Refined oil",
+   "aliases": [
+    "oil",
+    "cooking oil",
+    "vegetable oil"
+   ],
+   "category": "oils",
+   "subcategory": "cooking oil and fat",
+   "unit": "litre",
+   "price_inr": 130.0
+  },
+  {
+   "id": "cooking_spray",
+   "name": "Cooking spray",
+   "aliases": [],
+   "category": "oils",
+   "subcategory": "cooking oil and fat",
+   "unit": "piece",
+   "price_inr": 350.0
+  },
+  {
+   "id": "flaxseed_oil",
+   "name": "Flaxseed oil",
+   "aliases": [],
+   "category": "oils",
+   "subcategory": "cooking oil and fat",
+   "unit": "litre",
+   "price_inr": 600.0
+  },
+  {
+   "id": "avocado_oil",
+   "name": "Avocado oil",
+   "aliases": [],
+   "category": "oils",
+   "subcategory": "cooking oil and fat",
+   "unit": "litre",
+   "price_inr": 1200.0
+  },
+  {
+   "id": "sugar",
+   "name": "Sugar",
+   "aliases": [
+    "cheeni",
+    "sakkarai"
+   ],
+   "category": "others",
+   "subcategory": "sugar and sweeteners",
+   "unit": "kg",
+   "price_inr": 48.0
+  },
+  {
+   "id": "jaggery",
+   "name": "Jaggery",
+   "aliases": [
+    "gur",
+    "bellam",
+    "vellam"
+   ],
+   "category": "others",
+   "subcategory": "sugar and sweeteners",
+   "unit": "kg",
+   "price_inr": 70.0
+  },
+  {
+   "id": "jaggery_powder",
+   "name": "Jaggery powder",
+   "aliases": [
+    "gur powder"
+   ],
+   "category": "others",
+   "subcategory": "sugar and sweeteners",
+   "unit": "kg",
+   "price_inr": 90.0
+  },
+  {
+   "id": "palm_jaggery",
+   "name": "Palm jaggery",
+   "aliases": [
+    "karupatti",
+    "tadgola"
+   ],
+   "category": "others",
+   "subcategory": "sugar and sweeteners",
+   "unit": "kg",
+   "price_inr": 200.0
+  },
+  {
+   "id": "brown_sugar",
+   "name": "Brown sugar",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sugar and sweeteners",
+   "unit": "kg",
+   "price_inr": 80.0
+  },
+  {
+   "id": "icing_sugar",
+   "name": "Icing sugar",
+   "aliases": [
+    "powdered sugar"
+   ],
+   "category": "others",
+   "subcategory": "sugar and sweeteners",
+   "unit": "kg",
+   "price_inr": 70.0
+  },
+  {
+   "id": "rock_sugar",
+   "name": "Rock sugar",
+   "aliases": [
+    "mishri",
+    "kalkandu"
+   ],
+   "category": "others",
+   "subcategory": "sugar and sweeteners",
+   "unit": "kg",
+   "price_inr": 120.0
+  },
+  {
+   "id": "honey",
+   "name": "Honey",
+   "aliases": [
+    "shahad",
+    "then"
+   ],
+   "category": "others",
+   "subcategory": "sugar and sweeteners",
+   "unit": "kg",
+   "price_inr": 400.0
+  },
+  {
+   "id": "maple_syrup",
+   "name": "Maple syrup",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sugar and sweeteners",
+   "unit": "litre",
+   "price_inr": 1800.0
+  },
+  {
+   "id": "stevia",
+   "name": "Stevia",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sugar and sweeteners",
+   "unit": "piece",
+   "price_inr": 200.0
+  },
+  {
+   "id": "date_syrup",
+   "name": "Date syrup",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sugar and sweeteners",
+   "unit": "kg",
+   "price_inr": 450.0
+  },
+  {
+   "id": "glucose_powder",
+   "name": "Glucose powder",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sugar and sweeteners",
+   "unit": "kg",
+   "price_inr": 150.0
+  },
+  {
+   "id": "almonds",
+   "name": "Almonds",
+   "aliases": [
+    "badam"
+   ],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 900.0
+  },
+  {
+   "id": "cashew_nuts",
+   "name": "Cashew nuts",
+   "aliases": [
+    "kaju",
+    "mundiri",
+    "cashew",
+    "cashews"
+   ],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 900.0
+  },
+  {
+   "id": "walnuts",
+   "name": "Walnuts",
+   "aliases": [
+    "akhrot"
+   ],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 1200.0
+  },
+  {
+   "id": "pistachios",
+   "name": "Pistachios",
+   "aliases": [
+    "pista"
+   ],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 1500.0
+  },
+  {
+   "id": "raisins",
+   "name": "Raisins",
+   "aliases": [
+    "kishmish",
+    "dry grapes"
+   ],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 400.0
+  },
+  {
+   "id": "dates",
+   "name": "Dates",
+   "aliases": [
+    "khajoor",
+    "pericham pazham"
+   ],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 300.0
+  },
+  {
+   "id": "dried_figs",
+   "name": "Dried figs",
+   "aliases": [
+    "anjeer"
+   ],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 1200.0
+  },
+  {
+   "id": "dried_apricots",
+   "name": "Dried apricots",
+   "aliases": [
+    "khubani"
+   ],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 700.0
+  },
+  {
+   "id": "prunes",
+   "name": "Prunes",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 800.0
+  },
+  {
+   "id": "roasted_peanuts",
+   "name": "Roasted peanuts",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 140.0
+  },
+  {
+   "id": "pumpkin_seeds",
+   "name": "Pumpkin seeds",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 700.0
+  },
+  {
+   "id": "sunflower_seeds",
+   "name": "Sunflower seeds",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 400.0
+  },
+  {
+   "id": "flax_seeds",
+   "name": "Flax seeds",
+   "aliases": [
+    "alsi",
+    "ali vidai"
+   ],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 200.0
+  },
+  {
+   "id": "chia_seeds",
+   "name": "Chia seeds",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "melon_seeds",
+   "name": "Melon seeds",
+   "aliases": [
+    "magaz"
+   ],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "makhana",
+   "name": "Makhana",
+   "aliases": [
+    "fox nuts",
+    "lotus seeds"
+   ],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 1200.0
+  },
+  {
+   "id": "chironji",
+   "name": "Chironji",
+   "aliases": [
+    "charoli"
+   ],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 2000.0
+  },
+  {
+   "id": "mixed_dry_fruits",
+   "name": "Mixed dry fruits",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 900.0
+  },
+  {
+   "id": "dried_cranberries",
+   "name": "Dried cranberries",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 800.0
+  },
+  {
+   "id": "tutti_frutti",
+   "name": "Tutti frutti",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 200.0
+  },
+  {
+   "id": "dry_coconut",
+   "name": "Dry coconut",
+   "aliases": [
+    "copra",
+    "kobbari"
+   ],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 300.0
+  },
+  {
+   "id": "desiccated_coconut",
+   "name": "Desiccated coconut",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 350.0
+  },
+  {
+   "id": "hazelnuts",
+   "name": "Hazelnuts",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 1800.0
+  },
+  {
+   "id": "pecans",
+   "name": "Pecans",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 2500.0
+  },
+  {
+   "id": "brazil_nuts",
+   "name": "Brazil nuts",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 2500.0
+  },
+  {
+   "id": "macadamia",
+   "name": "Macadamia",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 3500.0
+  },
+  {
+   "id": "pine_nuts",
+   "name": "Pine nuts",
+   "aliases": [
+    "chilgoza"
+   ],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 6000.0
+  },
+  {
+   "id": "black_raisins",
+   "name": "Black raisins",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "dried_blueberries",
+   "name": "Dried blueberries",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 1200.0
+  },
+  {
+   "id": "coconut_chips",
+   "name": "Coconut chips",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "peanut_chikki",
+   "name": "Peanut chikki",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "til_chikki",
+   "name": "Til chikki",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "dry fruits and seeds",
+   "unit": "kg",
+   "price_inr": 300.0
+  },
+  {
+   "id": "tofu",
+   "name": "Tofu",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "plant-based and vegetarian proteins",
+   "unit": "kg",
+   "price_inr": 300.0
+  },
+  {
+   "id": "soy_milk",
+   "name": "Soy milk",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "plant-based and vegetarian proteins",
+   "unit": "litre",
+   "price_inr": 120.0
+  },
+  {
+   "id": "almond_milk",
+   "name": "Almond milk",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "plant-based and vegetarian proteins",
+   "unit": "litre",
+   "price_inr": 250.0
+  },
+  {
+   "id": "oat_milk",
+   "name": "Oat milk",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "plant-based and vegetarian proteins",
+   "unit": "litre",
+   "price_inr": 300.0
+  },
+  {
+   "id": "coconut_milk",
+   "name": "Coconut milk",
+   "aliases": [
+    "thengai paal"
+   ],
+   "category": "others",
+   "subcategory": "plant-based and vegetarian proteins",
+   "unit": "litre",
+   "price_inr": 200.0
+  },
+  {
+   "id": "coconut_cream",
+   "name": "Coconut cream",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "plant-based and vegetarian proteins",
+   "unit": "litre",
+   "price_inr": 300.0
+  },
+  {
+   "id": "coconut_milk_powder",
+   "name": "Coconut milk powder",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "plant-based and vegetarian proteins",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "tempeh",
+   "name": "Tempeh",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "plant-based and vegetarian proteins",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "seitan",
+   "name": "Seitan",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "plant-based and vegetarian proteins",
+   "unit": "kg",
+   "price_inr": 700.0
+  },
+  {
+   "id": "vegan_butter",
+   "name": "Vegan butter",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "plant-based and vegetarian proteins",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "vegan_cheese",
+   "name": "Vegan cheese",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "plant-based and vegetarian proteins",
+   "unit": "kg",
+   "price_inr": 900.0
+  },
+  {
+   "id": "nutritional_yeast",
+   "name": "Nutritional yeast",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "plant-based and vegetarian proteins",
+   "unit": "kg",
+   "price_inr": 2000.0
+  },
+  {
+   "id": "peanut_butter",
+   "name": "Peanut butter",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "plant-based and vegetarian proteins",
+   "unit": "kg",
+   "price_inr": 300.0
+  },
+  {
+   "id": "almond_butter",
+   "name": "Almond butter",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "plant-based and vegetarian proteins",
+   "unit": "kg",
+   "price_inr": 1200.0
+  },
+  {
+   "id": "tahini",
+   "name": "Tahini",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "plant-based and vegetarian proteins",
+   "unit": "kg",
+   "price_inr": 700.0
+  },
+  {
+   "id": "hummus",
+   "name": "Hummus",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "plant-based and vegetarian proteins",
+   "unit": "kg",
+   "price_inr": 400.0
+  },
+  {
+   "id": "tomato_ketchup",
+   "name": "Tomato ketchup",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 140.0
+  },
+  {
+   "id": "soy_sauce",
+   "name": "Soy sauce",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "litre",
+   "price_inr": 150.0
+  },
+  {
+   "id": "green_chilli_sauce",
+   "name": "Green chilli sauce",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 120.0
+  },
+  {
+   "id": "red_chilli_sauce",
+   "name": "Red chilli sauce",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 130.0
+  },
+  {
+   "id": "schezwan_sauce",
+   "name": "Schezwan sauce",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "vinegar",
+   "name": "Vinegar",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "litre",
+   "price_inr": 70.0
+  },
+  {
+   "id": "rice_vinegar",
+   "name": "Rice vinegar",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "litre",
+   "price_inr": 200.0
+  },
+  {
+   "id": "mayonnaise",
+   "name": "Mayonnaise",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 200.0
+  },
+  {
+   "id": "mustard_sauce",
+   "name": "Mustard sauce",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "mango_pickle",
+   "name": "Mango pickle",
+   "aliases": [
+    "aam ka achar",
+    "mavadu"
+   ],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "lemon_pickle",
+   "name": "Lemon pickle",
+   "aliases": [
+    "nimbu achar"
+   ],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "mixed_pickle",
+   "name": "Mixed pickle",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "garlic_pickle",
+   "name": "Garlic pickle",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 300.0
+  },
+  {
+   "id": "gongura_pickle",
+   "name": "Gongura pickle",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 400.0
+  },
+  {
+   "id": "tomato_puree",
+   "name": "Tomato puree",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 150.0
+  },
+  {
+   "id": "tomato_paste",
+   "name": "Tomato paste",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "tamarind_paste",
+   "name": "Tamarind paste",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "ginger_garlic_paste",
+   "name": "Ginger garlic paste",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 200.0
+  },
+  {
+   "id": "green_chilli_paste",
+   "name": "Green chilli paste",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 200.0
+  },
+  {
+   "id": "coriander_mint_chutney",
+   "name": "Coriander mint chutney",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "jam",
+   "name": "Jam",
+   "aliases": [
+    "fruit jam"
+   ],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 220.0
+  },
+  {
+   "id": "chocolate_syrup",
+   "name": "Chocolate syrup",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "pasta_sauce",
+   "name": "Pasta sauce",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 300.0
+  },
+  {
+   "id": "pizza_sauce",
+   "name": "Pizza sauce",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 300.0
+  },
+  {
+   "id": "barbecue_sauce",
+   "name": "Barbecue sauce",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 350.0
+  },
+  {
+   "id": "worcestershire_sauce",
+   "name": "Worcestershire sauce",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "litre",
+   "price_inr": 400.0
+  },
+  {
+   "id": "fish_sauce",
+   "name": "Fish sauce",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "litre",
+   "price_inr": 350.0
+  },
+  {
+   "id": "hot_sauce",
+   "name": "Hot sauce",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "litre",
+   "price_inr": 400.0
+  },
+  {
+   "id": "thokku",
+   "name": "Thokku",
+   "aliases": [
+    "pickle paste"
+   ],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 350.0
+  },
+  {
+   "id": "pickled_onion",
+   "name": "Pickled onion",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "pickled_jalapeno",
+   "name": "Pickled jalapeno",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 400.0
+  },
+  {
+   "id": "olives",
+   "name": "Olives",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "capers",
+   "name": "Capers",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 1500.0
+  },
+  {
+   "id": "gherkins",
+   "name": "Gherkins",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 350.0
+  },
+  {
+   "id": "sun_dried_tomatoes",
+   "name": "Sun dried tomatoes",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 900.0
+  },
+  {
+   "id": "kimchi",
+   "name": "Kimchi",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "sauces, pickles and pastes",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "papad",
+   "name": "Papad",
+   "aliases": [
+    "urad papad",
+    "appalam"
+   ],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 300.0,
+   "piece_kg": 0.01
+  },
+  {
+   "id": "rice_papad",
+   "name": "Rice papad",
+   "aliases": [
+    "sandige",
+    "vadam"
+   ],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 400.0
+  },
+  {
+   "id": "sago_papad",
+   "name": "Sago papad",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 350.0
+  },
+  {
+   "id": "biscuits",
+   "name": "Biscuits",
+   "aliases": [
+    "marie biscuit"
+   ],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 100.0
+  },
+  {
+   "id": "rusk",
+   "name": "Rusk",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 150.0
+  },
+  {
+   "id": "white_bread",
+   "name": "White bread",
+   "aliases": [
+    "bread"
+   ],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "piece",
+   "price_inr": 45.0,
+   "piece_kg": 0.4
+  },
+  {
+   "id": "brown_bread",
+   "name": "Brown bread",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "piece",
+   "price_inr": 55.0,
+   "piece_kg": 0.4
+  },
+  {
+   "id": "pav",
+   "name": "Pav",
+   "aliases": [
+    "ladi pav",
+    "dinner rolls"
+   ],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "piece",
+   "price_inr": 40.0,
+   "piece_kg": 0.04
+  },
+  {
+   "id": "burger_bun",
+   "name": "Burger bun",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "piece",
+   "price_inr": 10.0
+  },
+  {
+   "id": "pizza_base",
+   "name": "Pizza base",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "piece",
+   "price_inr": 40.0
+  },
+  {
+   "id": "whole_wheat_tortilla",
+   "name": "Whole wheat tortilla",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "piece",
+   "price_inr": 12.0
+  },
+  {
+   "id": "instant_noodles",
+   "name": "Instant noodles",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "piece",
+   "price_inr": 14.0
+  },
+  {
+   "id": "egg_noodles",
+   "name": "Egg noodles",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 150.0
+  },
+  {
+   "id": "rice_noodles",
+   "name": "Rice noodles",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 180.0
+  },
+  {
+   "id": "glass_noodles",
+   "name": "Glass noodles",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "khakhra",
+   "name": "Khakhra",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 350.0
+  },
+  {
+   "id": "namkeen_mixture",
+   "name": "Namkeen mixture",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "chips",
+   "name": "Chips",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 400.0
+  },
+  {
+   "id": "popcorn_kernels",
+   "name": "Popcorn kernels",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 120.0
+  },
+  {
+   "id": "poha_mix",
+   "name": "Poha mix",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 150.0
+  },
+  {
+   "id": "upma_mix",
+   "name": "Upma mix",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 150.0
+  },
+  {
+   "id": "idli_mix",
+   "name": "Idli mix",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 150.0
+  },
+  {
+   "id": "dosa_mix",
+   "name": "Dosa mix",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 150.0
+  },
+  {
+   "id": "idli_batter",
+   "name": "Idli batter",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 70.0
+  },
+  {
+   "id": "dosa_batter",
+   "name": "Dosa batter",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 70.0
+  },
+  {
+   "id": "ready_chapati",
+   "name": "Ready chapati",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "piece",
+   "price_inr": 8.0
+  },
+  {
+   "id": "ready_paratha",
+   "name": "Ready paratha",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "piece",
+   "price_inr": 15.0
+  },
+  {
+   "id": "frozen_peas",
+   "name": "Frozen peas",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 200.0
+  },
+  {
+   "id": "frozen_sweet_corn",
+   "name": "Frozen sweet corn",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 200.0
+  },
+  {
+   "id": "frozen_mixed_vegetables",
+   "name": "Frozen mixed vegetables",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 200.0
+  },
+  {
+   "id": "frozen_french_fries",
+   "name": "Frozen french fries",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "canned_chickpeas",
+   "name": "Canned chickpeas",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "piece",
+   "price_inr": 90.0
+  },
+  {
+   "id": "canned_sweet_corn",
+   "name": "Canned sweet corn",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "piece",
+   "price_inr": 80.0
+  },
+  {
+   "id": "canned_baked_beans",
+   "name": "Canned baked beans",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "piece",
+   "price_inr": 150.0
+  },
+  {
+   "id": "canned_tomatoes",
+   "name": "Canned tomatoes",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "piece",
+   "price_inr": 120.0
+  },
+  {
+   "id": "canned_kidney_beans",
+   "name": "Canned kidney beans",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "piece",
+   "price_inr": 100.0
+  },
+  {
+   "id": "canned_mushrooms",
+   "name": "Canned mushrooms",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "piece",
+   "price_inr": 120.0
+  },
+  {
+   "id": "canned_pineapple",
+   "name": "Canned pineapple",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "piece",
+   "price_inr": 130.0
+  },
+  {
+   "id": "boondi",
+   "name": "Boondi",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "sev",
+   "name": "Sev",
+   "aliases": [
+    "besan sev"
+   ],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "murukku",
+   "name": "Murukku",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 350.0
+  },
+  {
+   "id": "thattai",
+   "name": "Thattai",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 350.0
+  },
+  {
+   "id": "mysore_pak",
+   "name": "Mysore pak",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "rava_laddu",
+   "name": "Rava laddu",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 450.0
+  },
+  {
+   "id": "gulab_jamun_mix",
+   "name": "Gulab jamun mix",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "kheer_mix",
+   "name": "Kheer mix",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "bakery, snacks and packaged",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "tea_leaves",
+   "name": "Tea leaves",
+   "aliases": [
+    "chai patti",
+    "CTC tea",
+    "tea",
+    "tea powder"
+   ],
+   "category": "others",
+   "subcategory": "beverages and baking",
+   "unit": "kg",
+   "price_inr": 450.0
+  },
+  {
+   "id": "assam_tea",
+   "name": "Assam tea",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "beverages and baking",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "green_tea",
+   "name": "Green tea",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "beverages and baking",
+   "unit": "kg",
+   "price_inr": 1500.0
+  },
+  {
+   "id": "filter_coffee_powder",
+   "name": "Filter coffee powder",
+   "aliases": [
+    "coffee",
+    "coffee powder"
+   ],
+   "category": "others",
+   "subcategory": "beverages and baking",
+   "unit": "kg",
+   "price_inr": 700.0
+  },
+  {
+   "id": "instant_coffee",
+   "name": "Instant coffee",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "beverages and baking",
+   "unit": "kg",
+   "price_inr": 2000.0
+  },
+  {
+   "id": "cocoa_powder",
+   "name": "Cocoa powder",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "beverages and baking",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "malted_drink_powder",
+   "name": "Malted drink powder",
+   "aliases": [
+    "horlicks",
+    "bournvita"
+   ],
+   "category": "others",
+   "subcategory": "beverages and baking",
+   "unit": "kg",
+   "price_inr": 350.0
+  },
+  {
+   "id": "packaged_fruit_juice",
+   "name": "Packaged fruit juice",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "beverages and baking",
+   "unit": "litre",
+   "price_inr": 120.0
+  },
+  {
+   "id": "drinking_water",
+   "name": "Drinking water",
+   "aliases": [
+    "water"
+   ],
+   "category": "others",
+   "subcategory": "beverages and baking",
+   "unit": "litre",
+   "price_inr": 20.0
+  },
+  {
+   "id": "coconut_water_packaged",
+   "name": "Coconut water packaged",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "beverages and baking",
+   "unit": "litre",
+   "price_inr": 80.0
+  },
+  {
+   "id": "soda",
+   "name": "Soda",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "beverages and baking",
+   "unit": "litre",
+   "price_inr": 40.0
+  },
+  {
+   "id": "baking_powder",
+   "name": "Baking powder",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "beverages and baking",
+   "unit": "kg",
+   "price_inr": 200.0
+  },
+  {
+   "id": "baking_soda",
+   "name": "Baking soda",
+   "aliases": [
+    "sodium bicarbonate"
+   ],
+   "category": "others",
+   "subcategory": "beverages and baking",
+   "unit": "kg",
+   "price_inr": 80.0
+  },
+  {
+   "id": "dry_yeast",
+   "name": "Dry yeast",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "beverages and baking",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "custard_powder",
+   "name": "Custard powder",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "beverages and baking",
+   "unit": "kg",
+   "price_inr": 250.0
+  },
+  {
+   "id": "gelatin",
+   "name": "Gelatin",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "beverages and baking",
+   "unit": "kg",
+   "price_inr": 1200.0
+  },
+  {
+   "id": "agar_agar",
+   "name": "Agar agar",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "beverages and baking",
+   "unit": "kg",
+   "price_inr": 3000.0
+  },
+  {
+   "id": "vanilla_essence",
+   "name": "Vanilla essence",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "beverages and baking",
+   "unit": "piece",
+   "price_inr": 40.0
+  },
+  {
+   "id": "rose_water",
+   "name": "Rose water",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "beverages and baking",
+   "unit": "litre",
+   "price_inr": 200.0
+  },
+  {
+   "id": "kewra_water",
+   "name": "Kewra water",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "beverages and baking",
+   "unit": "litre",
+   "price_inr": 200.0
+  },
+  {
+   "id": "food_colour",
+   "name": "Food colour",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "beverages and baking",
+   "unit": "piece",
+   "price_inr": 30.0
+  },
+  {
+   "id": "chocolate_chips",
+   "name": "Chocolate chips",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "beverages and baking",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "dark_chocolate",
+   "name": "Dark chocolate",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "beverages and baking",
+   "unit": "kg",
+   "price_inr": 700.0
+  },
+  {
+   "id": "pectin",
+   "name": "Pectin",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "beverages and baking",
+   "unit": "kg",
+   "price_inr": 1500.0
+  },
+  {
+   "id": "sprinkles",
+   "name": "Sprinkles",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "beverages and baking",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "urad_flour",
+   "name": "Urad flour",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 130.0
+  },
+  {
+   "id": "moong_flour",
+   "name": "Moong flour",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 130.0
+  },
+  {
+   "id": "chickpea_flour_coarse",
+   "name": "Chickpea flour coarse",
+   "aliases": [
+    "ladoo besan"
+   ],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 95.0
+  },
+  {
+   "id": "idiyappam_flour",
+   "name": "Idiyappam flour",
+   "aliases": [
+    "string hopper flour"
+   ],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 70.0
+  },
+  {
+   "id": "puttu_flour",
+   "name": "Puttu flour",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 70.0
+  },
+  {
+   "id": "appam_flour",
+   "name": "Appam flour",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 70.0
+  },
+  {
+   "id": "banana_chips",
+   "name": "Banana chips",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 350.0
+  },
+  {
+   "id": "jackfruit_chips",
+   "name": "Jackfruit chips",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 450.0
+  },
+  {
+   "id": "tapioca_chips",
+   "name": "Tapioca chips",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 300.0
+  },
+  {
+   "id": "coconut_jaggery",
+   "name": "Coconut jaggery",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 200.0
+  },
+  {
+   "id": "fish_tamarind",
+   "name": "Fish tamarind",
+   "aliases": [
+    "kudampuli",
+    "malabar tamarind"
+   ],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "moringa_powder",
+   "name": "Moringa powder",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "curry_leaf_powder",
+   "name": "Curry leaf powder",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "neem_flowers",
+   "name": "Neem flowers",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 300.0
+  },
+  {
+   "id": "dried_sundakkai",
+   "name": "Dried sundakkai",
+   "aliases": [
+    "turkey berry"
+   ],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "dried_manathakkali",
+   "name": "Dried manathakkali",
+   "aliases": [
+    "black nightshade"
+   ],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 600.0
+  },
+  {
+   "id": "sun_dried_chilli",
+   "name": "Sun dried chilli",
+   "aliases": [
+    "mor milagai"
+   ],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "curd_chilli",
+   "name": "Curd chilli",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "panch_phoron",
+   "name": "Panch phoron",
+   "aliases": [
+    "five spice"
+   ],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "bengali_mustard_paste",
+   "name": "Bengali mustard paste",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 300.0
+  },
+  {
+   "id": "poppy_seed_paste",
+   "name": "Poppy seed paste",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 1200.0
+  },
+  {
+   "id": "dried_lotus_seeds",
+   "name": "Dried lotus seeds",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 1200.0
+  },
+  {
+   "id": "sarson_ka_saag_mix",
+   "name": "Sarson ka saag mix",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 100.0
+  },
+  {
+   "id": "makki_atta",
+   "name": "Makki atta",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 55.0
+  },
+  {
+   "id": "kadhi_pakora_mix",
+   "name": "Kadhi pakora mix",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 200.0
+  },
+  {
+   "id": "bhatura_mix",
+   "name": "Bhatura mix",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 150.0
+  },
+  {
+   "id": "dhokla_mix",
+   "name": "Dhokla mix",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 180.0
+  },
+  {
+   "id": "thepla_mix",
+   "name": "Thepla mix",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 150.0
+  },
+  {
+   "id": "misal_masala",
+   "name": "Misal masala",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 500.0
+  },
+  {
+   "id": "kasundi",
+   "name": "Kasundi",
+   "aliases": [],
+   "category": "others",
+   "subcategory": "regional ingredients",
+   "unit": "kg",
+   "price_inr": 400.0
+  }
+ ]
+}

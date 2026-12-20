@@ -1,0 +1,1158 @@
+/* Task 21: mobile-first styles. Base rules target phone width; the media
+   queries below scale up for tablets and desktop (FR-WEB-11). All text is
+   English (NFR-USE-02). */
+
+:root {
+  --ink: #1c2434;
+  --muted: #4c5670;
+  --line: #e4e8f1;
+  --surface: #ffffff;
+  --background: #f4f6fb;
+  --accent: #2e7d4f;
+  --accent-dark: #22633d;
+  --accent-soft: #e7f3ec;
+  --gold: #d97a2b;
+  --radius: 14px;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: ui-rounded, 'SF Pro Rounded', system-ui, 'Segoe UI', sans-serif;
+  color: var(--ink);
+  background: var(--background);
+  background-image:
+    radial-gradient(900px 420px at 85% -10%, rgb(46 125 79 / 0.10), transparent 65%),
+    radial-gradient(700px 380px at -10% 0%, rgb(217 122 43 / 0.08), transparent 60%);
+  background-repeat: no-repeat;
+  line-height: 1.55;
+}
+
+/* --- Fullscreen background video ----------------------------------------- */
+
+.bg-video {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.bg-video video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* A very light veil at the bottom only, so footer text stays readable while
+   the video stays clearly visible everywhere else. */
+.bg-video-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgb(244 246 251 / 0.10) 0%,
+    rgb(244 246 251 / 0.14) 65%,
+    rgb(244 246 251 / 0.32) 100%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bg-video video { display: none; }  /* falls back to the gradient background */
+}
+
+/* --- Layout: header, content, footer ------------------------------------ */
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  display: flex;
+  flex-direction: column;   /* stacked on phones */
+  gap: 10px;
+  padding: 14px 16px;
+  background: rgb(255 255 255 / 0.75);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgb(255 255 255 / 0.6);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.app-title {
+  font-weight: 800;
+  font-size: 1.2rem;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.app-logo {
+  height: 34px;
+  width: auto;
+  display: block;
+}
+
+.app-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.app-nav a,
+.link-button {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 600;
+  padding: 7px 14px;
+  border-radius: 999px;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.app-nav a:hover,
+.link-button:hover {
+  color: var(--accent-dark);
+  background: var(--accent-soft);
+}
+
+.app-nav a.active {
+  color: #fff;
+  background: var(--accent);
+}
+
+.link-button {
+  background: none;
+  border: none;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+  flex: 1;                  /* pushes the disclaimer to the bottom on short pages */
+}
+
+.app-footer {
+  padding: 8px 16px 10px;
+  border-top: 1px solid rgb(255 255 255 / 0.6);
+  background: rgb(255 255 255 / 0.75);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* The medical disclaimer, visible on every page (FR-WEB-09). */
+.disclaimer {
+  margin: 0 auto;
+  max-width: 900px;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+/* --- Common elements ------------------------------------------------------ */
+
+h1 {
+  font-size: 1.6rem;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin: 0 0 12px;
+}
+
+h2 {
+  font-size: 1.15rem;
+  letter-spacing: -0.01em;
+  margin: 32px 0 12px;
+}
+
+p { margin: 0 0 12px; }
+
+a { color: var(--accent-dark); }
+
+.button {
+  display: inline-block;
+  padding: 7px 14px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%);
+  color: #fff;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+}
+
+.button.secondary {
+  background: rgb(255 255 255 / 0.85);
+  color: var(--accent-dark);
+  border: 1.5px solid var(--line);
+}
+
+.button.secondary:hover {
+  border-color: var(--accent);
+}
+
+/* --- Hero and cards (home page) ------------------------------------------- */
+
+.hero {
+  background: rgb(255 255 255 / 0.5);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgb(255 255 255 / 0.65);
+  border-radius: var(--radius);
+  padding: 28px 20px;
+}
+
+.hero h1 { margin-bottom: 8px; }
+.hero .lede { font-size: 1.05rem; color: var(--muted); }
+.hero .actions { margin-top: 18px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+
+/* Centered card variant (login, sign-up, and later the auth forms) */
+.hero.center {
+  max-width: 420px;
+  margin: 48px auto 0;
+  text-align: center;
+}
+
+/* --- Auth forms (Task 22) -------------------------------------------------- */
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 18px;
+  text-align: left;
+}
+
+.auth-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.auth-form input {
+  font: inherit;
+  padding: 10px 12px;
+  border: 1.5px solid var(--line);
+  border-radius: 10px;
+  background: rgb(255 255 255 / 0.9);
+  color: var(--ink);
+}
+
+.auth-form input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+  border-color: var(--accent);
+}
+
+.auth-form small { font-weight: 400; }
+
+.auth-form .button { width: 100%; }
+
+.form-error {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #fdecea;
+  color: #a13024;
+  font-size: 0.9rem;
+}
+
+.form-notice {
+  margin: 0 0 4px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-size: 0.9rem;
+}
+
+.auth-alt { margin-top: 16px; font-size: 0.92rem; color: var(--muted); }
+
+/* --- Family profile form (Task 23) ---------------------------------------- */
+
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 20px;
+  text-align: left;
+}
+
+.profile-form h2 { margin: 8px 0 0; }
+
+.hint { font-size: 0.9rem; font-weight: 400; color: var(--muted); }
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.profile-form input[type='text'],
+.profile-form input[type='number'],
+.auth-form input,
+.auth-form select,
+.profile-form select {
+  font: inherit;
+  font-weight: 400;
+  padding: 10px 12px;
+  border: 1.5px solid var(--line);
+  border-radius: 10px;
+  background: rgb(255 255 255 / 0.9);
+  color: var(--ink);
+}
+
+.profile-form input:focus,
+.profile-form select:focus,
+.auth-form input:focus,
+.auth-form select:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+  border-color: var(--accent);
+}
+
+.member-card {
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius);
+  padding: 14px;
+  background: rgb(255 255 255 / 0.5);
+}
+
+.member-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.member-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 1fr;   /* stacked on phones */
+}
+
+@media (min-width: 560px) {
+  .member-grid { grid-template-columns: 2fr 1fr 1fr; }
+}
+
+.allergy-set {
+  border: none;
+  padding: 0;
+  margin: 12px 0 0;
+}
+
+.allergy-set legend {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--muted);
+  padding: 0;
+  margin-bottom: 6px;
+}
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1.5px solid var(--line);
+  background: rgb(255 255 255 / 0.7);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--muted);
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.chip input { accent-color: var(--accent); margin: 0; }
+
+.chip.on {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent-dark);
+}
+
+.link-button.danger { color: #a13024; }
+.link-button.danger:hover { color: #7c241b; background: #fdecea; }
+
+.button.danger-outline {
+  background: rgb(255 255 255 / 0.85);
+  color: #a13024;
+  border: 1.5px solid #e5b6b0;
+  box-shadow: none;
+}
+
+.button.danger-outline:hover { border-color: #a13024; }
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+/* --- Plan generation progress (Task 24) ------------------------------------ */
+
+.progress-box {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.progress-stage {
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+
+.progress-bar {
+  height: 12px;
+  border-radius: 999px;
+  background: rgb(28 36 52 / 0.08);
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent), #56a974);
+  transition: width 0.8s ease;
+}
+
+.progress-hint {
+  margin: 10px 0 0;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.progress-box.failed .progress-bar { display: none; }
+.progress-box.failed .form-error { margin-top: 4px; }
+
+/* --- Saved plans list (Task 25) -------------------------------------------- */
+
+.plan-list {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.plan-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1.5px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: rgb(255 255 255 / 0.9);
+}
+
+.plan-list li.new { border-color: var(--accent); }
+
+.plan-line {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-align: left;
+  background: none;
+  border: none;
+  font: inherit;
+  color: var(--ink);
+  cursor: pointer;
+  padding: 8px 10px;
+  border-radius: 9px;
+}
+
+.plan-line:hover { background: var(--accent-soft); }
+
+.plan-name { font-weight: 700; display: flex; align-items: center; gap: 8px; }
+
+.plan-meta { font-size: 0.93rem; color: var(--muted); }
+
+.tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  background: var(--gold);
+  color: #fff;
+  border-radius: 6px;
+  padding: 2px 7px;
+}
+
+/* --- Plan detail: tabs and head (Task 25) ---------------------------------- */
+
+.plan-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.plan-total { text-align: right; }
+
+.plan-total-amount {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--accent-dark);
+}
+
+.plan-total-label { font-size: 0.87rem; color: var(--muted); }
+
+.notices { margin: 12px 0 0; display: grid; gap: 8px; }
+
+.notice {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #fff7e8;
+  color: #8a5a12;
+  font-size: 0.9rem;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-top: 18px;
+  flex-wrap: wrap;
+}
+
+.tab {
+  font: inherit;
+  font-weight: 700;
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1.5px solid var(--line);
+  background: rgb(255 255 255 / 0.8);
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.tab.on {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+/* --- 7-day plan grid -------------------------------------------------------- */
+
+.plan-week {
+  display: grid;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+@media (min-width: 720px) {
+  .plan-week { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 1080px) {
+  .plan-week { grid-template-columns: repeat(4, 1fr); }
+  .plan-week .day-card:nth-child(7) { grid-column: span 2; }
+}
+
+.day-card {
+  background: rgb(255 255 255 / 0.94);
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+
+.day-card h2 { margin: 0 0 10px; font-size: 1.05rem; color: var(--accent-dark); }
+
+.meal {
+  border-top: 1px solid var(--line);
+  padding: 10px 0;
+}
+
+.meal.empty { color: var(--muted); font-size: 0.9rem; }
+
+.meal-top { display: flex; justify-content: space-between; align-items: center; }
+
+.meal-slot {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+}
+
+.meal-name { margin: 3px 0 2px; font-weight: 600; }
+
+.meal-cost { margin: 0 0 4px; font-size: 0.9rem; color: var(--muted); }
+
+.meal-note { margin: 0 0 4px; font-size: 0.9rem; color: var(--accent-dark); font-style: italic; }
+
+/* --- Edit controls (Task 27) ------------------------------------------------ */
+
+.edit-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+  padding: 10px 16px;
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius);
+  background: rgb(255 255 255 / 0.9);
+}
+
+.edit-bar-title { font-weight: 700; margin-right: 2px; }
+
+.button.small { padding: 7px 12px; font-size: 0.88rem; }
+
+.link-button.tiny { padding: 3px 8px; font-size: 0.8rem; }
+
+.link-button:disabled { opacity: 0.45; cursor: default; }
+.link-button:disabled:hover { background: none; color: var(--muted); }
+
+.day-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.day-head h2 { margin: 0; }
+
+.meal-actions { display: flex; align-items: center; gap: 2px; }
+
+@keyframes meal-flash {
+  0% { background: var(--accent-soft); }
+  70% { background: var(--accent-soft); }
+  100% { background: transparent; }
+}
+
+.meal.flash { animation: meal-flash 4s ease-out; border-radius: 8px; }
+
+/* --- Shopping list ----------------------------------------------------------- */
+
+.shopping { display: grid; gap: 14px; margin-top: 18px; }
+
+.shop-card {
+  background: rgb(255 255 255 / 0.94);
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+
+.shop-card h2 { margin: 0 0 8px; font-size: 1.05rem; color: var(--accent-dark); }
+
+.shop-table { width: 100%; border-collapse: collapse; }
+
+.shop-table td {
+  padding: 7px 4px;
+  border-top: 1px solid var(--line);
+  font-size: 0.95rem;
+}
+
+.shop-table tr:first-child td { border-top: none; }
+
+.shop-table .num { text-align: right; white-space: nowrap; }
+
+.shop-total {
+  text-align: right;
+  background: rgb(255 255 255 / 0.94);
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+}
+
+.shop-total .plan-total-label { margin: 0; }
+
+/* --- Recipes ------------------------------------------------------------------ */
+
+.recipes { display: grid; gap: 12px; margin-top: 18px; }
+
+.recipe-card {
+  background: rgb(255 255 255 / 0.94);
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.recipe-head {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  background: none;
+  border: none;
+  font: inherit;
+  color: var(--ink);
+  cursor: pointer;
+  text-align: left;
+}
+
+.recipe-head:hover { background: var(--accent-soft); }
+
+.recipe-meta { display: block; font-size: 0.9rem; color: var(--muted); margin-top: 2px; }
+
+.chev { font-size: 1.1rem; color: var(--muted); }
+
+.recipe-body { padding: 4px 16px 16px; border-top: 1px solid var(--line); }
+
+.recipe-cols { display: grid; gap: 16px; }
+
+@media (min-width: 640px) {
+  .recipe-cols { grid-template-columns: 1fr 1.4fr; }
+}
+
+.recipe-body h3 { font-size: 0.95rem; margin: 12px 0 6px; }
+
+.recipe-ingredients, .recipe-steps, .recipe-tips ul {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 0.93rem;
+  display: grid;
+  gap: 4px;
+}
+
+.recipe-tips { margin-top: 8px; }
+
+.recipe-tips li { color: var(--muted); }
+
+/* App pages after login: soft green gradient wash over off-white. */
+.app.no-video {
+  background-color: #fdfdfb;
+  background-image:
+    radial-gradient(1400px 650px at 50% -10%, rgb(46 125 79 / 0.16), transparent 72%),
+    radial-gradient(1400px 650px at 50% 110%, rgb(46 125 79 / 0.13), transparent 72%);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.app.no-video .hero,
+.app.no-video .steps li,
+.app.no-video .member-card {
+  background: rgb(255 255 255 / 0.97);
+}
+
+/* Lift header, footer and content cards off the pattern background. */
+.app.no-video .app-header {
+  background: rgb(255 255 255 / 0.93);
+  border-bottom: 1px solid rgb(46 125 79 / 0.1);
+  box-shadow: 0 3px 20px rgb(20 45 30 / 0.12);
+}
+
+.app.no-video .app-footer {
+  background: rgb(255 255 255 / 0.93);
+  border-top: 1px solid rgb(46 125 79 / 0.1);
+  box-shadow: 0 -3px 20px rgb(20 45 30 / 0.12);
+}
+
+.app.no-video .hero,
+.app.no-video .steps li,
+.app.no-video .member-card,
+.app.no-video .plan-list li,
+.app.no-video .day-card,
+.app.no-video .recipe-card {
+  background: rgb(255 255 255 / 0.9);   /* faintly lets the green wash through */
+  box-shadow: 0 16px 40px rgb(20 45 30 / 0.16), 0 4px 10px rgb(20 45 30 / 0.08);
+}
+
+.steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+  counter-reset: step;
+}
+
+.steps li {
+  counter-increment: step;
+  position: relative;
+  background: rgb(255 255 255 / 0.5);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgb(255 255 255 / 0.65);
+  border-radius: var(--radius);
+  padding: 16px 16px 16px 58px;
+}
+
+.steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 16px;
+  top: 16px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  font-size: 0.9rem;
+  color: #fff;
+  background: var(--accent);
+}
+
+/* --- Scales up from tablet width ----------------------------------------- */
+
+@media (min-width: 640px) {
+  .app-header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 24px;
+  }
+
+  .container { padding: 36px 24px 56px; }
+
+  h1 { font-size: 2rem; }
+  .hero { padding: 36px 32px; }
+
+  .steps { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* --- Print and download (Task 28) ------------------------------------------- */
+
+.screen.off { display: none; }
+
+.print-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+@media print {
+  @page { margin: 14mm; }
+
+  /* Drop everything that only makes sense on screen. */
+  .app-header, .app-footer, .bg-video, .bg-video-overlay, .tabs, .print-actions,
+  .edit-bar, .meal-actions, .link-button, .auth-alt, .button,
+  .notice, .form-error, .form-notice { display: none !important; }
+
+  /* Plain white paper: no pattern, no video tint, no shadows or color blocks. */
+  body, .app, .app.no-video {
+    background: #fff !important;
+    background-image: none !important;
+    backdrop-filter: none !important;
+  }
+
+
+  .hero, .day-card, .member-card, .steps li, .plan-list li,
+  .recipe-card, .shop-card, .plan-head {
+    background: #fff !important;
+    box-shadow: none !important;
+    border: 1px solid #d8d8d8;
+    break-inside: avoid;
+  }
+
+  /* All three tabs print, in order, whatever is on screen. */
+  .screen.off { display: block !important; }
+
+  .container { max-width: none; padding: 0; }
+
+  a { color: inherit; text-decoration: none; }
+
+  .plan-total-amount, .meal-cost, .num { color: #000; }
+
+  .meal.flash { animation: none; }
+}
+
+/* --- Profile wizard --------------------------------------------------------- */
+
+.wizard-steps {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 18px;
+  padding: 0;
+}
+
+.wizard-step {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--muted);
+  padding: 7px 12px 7px 7px;
+  border-radius: 999px;
+  border: 1.5px solid var(--line);
+  background: #fff;
+}
+
+.wizard-step.on {
+  color: #fff;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.wizard-step.done {
+  color: var(--accent-dark);
+  border-color: var(--accent);
+}
+
+.wizard-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  font-weight: 800;
+  font-size: 0.8rem;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+}
+
+.wizard-step.on .wizard-num { background: rgb(255 255 255 / 0.25); color: #fff; }
+.wizard-step.done .wizard-num { background: var(--accent); color: #fff; }
+
+.wizard-nav { margin-top: 20px; }
+
+.wizard-review {
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius);
+  padding: 4px 16px 14px;
+  background: #fff;
+}
+
+.wizard-review h2 { margin-top: 14px; }
+
+/* --- Member accordion -------------------------------------------------------- */
+
+.member-card.accordion { padding: 0; overflow: hidden; }
+
+.member-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+}
+
+.member-card.accordion.open .member-bar {
+  border-bottom: 1px solid var(--line);
+}
+
+.member-toggle {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: none;
+  background: none;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--ink);
+  cursor: pointer;
+  padding: 4px 0;
+  text-align: left;
+}
+
+.member-caret {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-size: 0.75rem;
+  flex-shrink: 0;
+}
+
+.member-summary {
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.member-body { padding: 14px; }
+
+/* --- Profile page: give the wizard more room than the default column --------- */
+
+.profile-page .member-grid { grid-template-columns: 1.4fr 0.8fr 1fr; }
+
+@media (min-width: 720px) {
+  .profile-page .wizard-pane .chips { gap: 10px; }
+}
+
+/* --- Profile page spacing pass ---------------------------------------------- */
+
+/* Headings inside the compact wizard panes: the page-wide 32px top margin
+   was designed for the old single-scroll layout. */
+.profile-page h2 { margin: 16px 0 10px; }
+
+/* The panes are plain divs, so stacked items need explicit spacing. */
+.profile-page .member-card.accordion + .member-card.accordion { margin-top: 10px; }
+.profile-page .wizard-pane > .button { margin-top: 12px; }
+
+/* The step list and nav row sit inside the form's 16px gap — their own
+   extra margins doubled the space. */
+.profile-page .wizard-steps { margin: 0; }
+.profile-page .wizard-nav { margin-top: 0; }
+
+/* Notices above the form: one rhythm whether one shows or both. */
+.profile-page .form-notice,
+.profile-page .form-error { margin: 0 0 8px; }
+.profile-page .profile-form { margin-top: 16px; }
+
+/* Roomier chips rows in the diet/region step. */
+.profile-page .wizard-pane .chips { gap: 10px; }
+
+
+
+/* --- Dropdown: custom chevron, inset from the right border --- */
+
+.profile-form select,
+.auth-form select {
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' fill='none' stroke='%232e7d4f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;   /* inset from the border */
+  padding-right: 34px;   /* keep text clear of the arrow */
+
+  cursor: pointer;
+}
+
+/* --- Budget & review step: even spacing -------------------------------------- */
+
+/* The review card follows the budget field inside a plain div — give it
+   the same 16px+ rhythm the form gap provides elsewhere. */
+.profile-page .wizard-review { margin-top: 18px; }
+
+/* Review lines: consistent 8px, no dangling bottom margin on the last one. */
+.profile-page .wizard-review p { margin: 0 0 8px; }
+.profile-page .wizard-review p:last-child { margin-bottom: 0; }
+
+/* --- Custom dropdown (Select component) -------------------------------------- */
+
+.cselect { position: relative; }
+
+.cselect-button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font: inherit;
+  font-weight: 400;
+  padding: 10px 34px 10px 12px;
+  border: 1.5px solid var(--line);
+  border-radius: 10px;
+  background: rgb(255 255 255 / 0.9);
+  color: var(--ink);
+  cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' fill='none' stroke='%232e7d4f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  transition: border-color 0.15s ease;
+}
+
+.cselect.open .cselect-button,
+.cselect-button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+  border-color: var(--accent);
+}
+
+.cselect.open .cselect-button {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 6.5L6 1.5L11 6.5' fill='none' stroke='%232e7d4f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+.cselect-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  background: #fff;
+  border: 1.5px solid var(--line);
+  border-radius: 10px;
+  box-shadow: 0 14px 34px rgb(20 45 30 / 0.18), 0 3px 8px rgb(20 45 30 / 0.08);
+  max-height: 240px;
+  overflow-y: auto;
+  z-index: 30;
+}
+
+.cselect-option {
+  padding: 9px 12px;
+  border-radius: 7px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.cselect-option.hl { background: var(--accent-soft); }
+
+.cselect-option.selected {
+  color: var(--accent-dark);
+  font-weight: 700;
+}
+
+.cselect-option.selected::after { content: ' ✓'; }
+
+/* --- Saved plans: centered text, left-aligned rows --------------------------- */
+
+/* --- Stable header and footer: both stay on screen while scrolling ----------- */
+
+/* Header is already sticky; give the footer the same treatment. */
+.app-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9;
+}
+
+/* Room so content never hides behind the fixed footer. */
+.container { padding-bottom: 76px; }
+
+@media (max-width: 560px) {
+  .container { padding-bottom: 104px; }   /* footer wraps taller on phones */
+}
+
+/* --- Plan templates polish ---------------------------------------------------- */
+
+/* Create-plan page: the profile picker shouldn't stretch across 1100px. */
+.app.no-video .hero > .field {
+  width: 100%;
+  max-width: 560px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Shopping list: two columns on wide screens, total row spans both. */
+@media (min-width: 720px) {
+  .shopping { grid-template-columns: repeat(2, 1fr); align-items: start; }
+  .shop-total { grid-column: 1 / -1; }
+}
+
+/* Day cards: consistent inner rhythm with the wider layout. */
+.day-card .meal { padding: 8px 0; }
